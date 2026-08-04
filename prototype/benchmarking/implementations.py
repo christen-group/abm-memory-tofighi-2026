@@ -7,6 +7,12 @@ from prototype.variants.selective_history import (
     SelectiveHistoryFirms,
 )
 
+from prototype.variants.rolling_history import (
+    RollingHistoryFirms,
+    RollingHistoryHouseholds,
+    RollingHistoryIndividuals,
+)
+
 
 @dataclass(frozen=True)
 class ImplementationSpec:
@@ -30,6 +36,12 @@ IMPLEMENTATIONS: dict[str, ImplementationSpec] = {
         household_class=Households,
         firm_class=SelectiveHistoryFirms,
         individual_class=Individuals,
+    ),
+    "rolling_history": ImplementationSpec(
+        name="rolling_history",
+        household_class=RollingHistoryHouseholds,
+        firm_class=RollingHistoryFirms,
+        individual_class=RollingHistoryIndividuals,
     ),
 }
 
