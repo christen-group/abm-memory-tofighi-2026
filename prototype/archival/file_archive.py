@@ -1,10 +1,12 @@
 from __future__ import annotations
+from collections.abc import Iterator
 
 from dataclasses import asdict, dataclass
 import json
 from pathlib import Path
 from typing import Any
 import zlib
+import time
 
 import numpy as np
 
@@ -61,6 +63,37 @@ def _xor_bytes(
         left_array,
         right_array,
     ).tobytes()
+
+def _replace_with_retry(
+    source_path: Path,
+    target_path: Path,
+    attempts: int = 20,
+    initial_delay_seconds: float = 0.05,
+) -> None:
+    """Replace a file, retrying transient Windows access failures."""
+
+    delay_seconds = initial_delay_seconds
+
+    for attempt in range(attempts):
+        try:
+            source_path.replace(
+                target_path
+            )
+
+            return
+
+        except PermissionError:
+            if attempt == attempts - 1:
+                raise
+
+            time.sleep(
+                delay_seconds
+            )
+
+            delay_seconds = min(
+                delay_seconds * 1.5,
+                0.5,
+            )
 
 
 @dataclass(frozen=True)
@@ -570,6 +603,93 @@ class IncrementalFileArchive:
             raw_payload
         )
 
+    def iter_reconstructed(
+        self,
+    ) -> Iterator[
+        tuple[
+            int,
+            dict[str, np.ndarray],
+        ]
+    ]:
+        """Reconstruct the complete trajectory sequentially.
+
+        Each stored entry is read and decoded exactly once. This avoids
+        repeatedly replaying the same delta chain when reconstructing
+        the full historical trajectory.
+        """
+
+        if self.dynamic_layout is None:
+            raise ValueError(
+                "The archive contains no "
+                "dynamic layout."
+            )
+
+        current_raw_payload: (
+            bytes | None
+        ) = None
+
+        for entry_index, entry in enumerate(
+            self._index
+        ):
+            stored_payload = self._read_entry(
+                entry_index
+            )
+
+            if self.strategy == RAW_SNAPSHOT:
+                current_raw_payload = (
+                    stored_payload
+                )
+
+            elif (
+                self.strategy
+                == COMPRESSED_SNAPSHOT
+            ):
+                current_raw_payload = (
+                    self._decompress(
+                        stored_payload
+                    )
+                )
+
+            else:
+                decoded_payload = (
+                    self._decompress(
+                        stored_payload
+                    )
+                )
+
+                if entry.kind == SNAPSHOT_KIND:
+                    current_raw_payload = (
+                        decoded_payload
+                    )
+
+                else:
+                    if current_raw_payload is None:
+                        raise RuntimeError(
+                            "A delta entry cannot be "
+                            "decoded without a preceding "
+                            "snapshot."
+                        )
+
+                    current_raw_payload = (
+                        _xor_bytes(
+                            current_raw_payload,
+                            decoded_payload,
+                        )
+                    )
+
+            if current_raw_payload is None:
+                raise RuntimeError(
+                    "Archive reconstruction did not "
+                    "produce a raw payload."
+                )
+
+            yield (
+                entry.month,
+                self.dynamic_layout.decode(
+                    current_raw_payload
+                ),
+            )
+
     def reconstruct_static(
         self,
     ) -> dict[str, np.ndarray]:
@@ -736,6 +856,7 @@ class IncrementalFileArchive:
             encoding="utf-8",
         )
 
-        temporary_path.replace(
-            manifest_path
+        _replace_with_retry(
+            source_path=temporary_path,
+            target_path=manifest_path,
         )

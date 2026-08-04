@@ -318,3 +318,74 @@ def test_checkpointed_file_archive_pattern(
         "delta",
         "snapshot",
     )
+@pytest.mark.parametrize(
+    "strategy",
+    ARCHIVE_STRATEGIES,
+)
+def test_incremental_archive_reconstructs_sequentially(
+    tmp_path: Path,
+    strategy: str,
+) -> None:
+    """Sequential decoding must reproduce the full trajectory exactly."""
+
+    model = create_test_model()
+
+    archive_directory = (
+        tmp_path
+        / f"sequential_{strategy}"
+    )
+
+    archive = IncrementalFileArchive(
+        directory=archive_directory,
+        strategy=strategy,
+        checkpoint_interval=3,
+    )
+
+    expected_dynamic: dict[
+        int,
+        dict[str, np.ndarray],
+    ] = {}
+
+    archive.record(model)
+
+    expected_dynamic[0] = (
+        capture_dynamic_state(model)
+    )
+
+    for _ in range(
+        model.config.n_months
+    ):
+        model.step()
+        archive.record(model)
+
+        expected_dynamic[
+            model.month
+        ] = capture_dynamic_state(
+            model
+        )
+
+    reopened = (
+        IncrementalFileArchive.open(
+            archive_directory
+        )
+    )
+
+    reconstructed_months = []
+
+    for month, reconstructed in (
+        reopened.iter_reconstructed()
+    ):
+        reconstructed_months.append(
+            month
+        )
+
+        assert_snapshots_exact(
+            expected=expected_dynamic[month],
+            actual=reconstructed,
+        )
+
+    assert reconstructed_months == list(
+        range(
+            model.config.n_months + 1
+        )
+    )
