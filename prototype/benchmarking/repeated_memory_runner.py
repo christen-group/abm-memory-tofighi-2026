@@ -171,14 +171,20 @@ def flatten_result(
 def validate_results(
     results: list[dict[str, Any]],
 ) -> None:
-    """Verify output equivalence and retained-memory consistency."""
+    """Verify output equivalence and memory consistency.
+
+    Economic outputs must match across all implementations and
+    repetitions. Retained array memory must remain consistent within
+    each implementation.
+
+    Baseline and selective-history storage must remain identical.
+    Rolling history may retain less memory, but never more.
+    """
 
     if not results:
         raise ValueError(
             "No memory measurements were produced."
         )
-
-    reference = results[0]
 
     output_fields = (
         "final_total_consumption",
@@ -186,11 +192,14 @@ def validate_results(
         "final_average_reservation_wage",
     )
 
+    output_reference = results[0]
+
+    # All implementations must produce the same economic outputs.
     for result in results[1:]:
         for field in output_fields:
             np.testing.assert_allclose(
                 result[field],
-                reference[field],
+                output_reference[field],
                 rtol=1e-12,
                 atol=1e-9,
                 err_msg=(
@@ -200,17 +209,92 @@ def validate_results(
                 ),
             )
 
+    retained_memory_by_implementation: dict[
+        str,
+        float,
+    ] = {}
+
+    # Retained array payload must be stable across repetitions
+    # of the same implementation.
+    for result in results:
+        implementation = result[
+            "implementation"
+        ]
+
+        retained_memory = float(
+            result["retained_array_memory_mb"]
+        )
+
+        if implementation not in (
+            retained_memory_by_implementation
+        ):
+            retained_memory_by_implementation[
+                implementation
+            ] = retained_memory
+            continue
+
         np.testing.assert_allclose(
-            result["retained_array_memory_mb"],
-            reference["retained_array_memory_mb"],
+            retained_memory,
+            retained_memory_by_implementation[
+                implementation
+            ],
             rtol=1e-12,
             atol=1e-9,
             err_msg=(
-                "Retained array payload changed "
-                "between implementations or repetitions."
+                "Retained array payload changed between "
+                f"repetitions of {implementation}."
             ),
         )
 
+    baseline_retained = (
+        retained_memory_by_implementation.get(
+            "baseline"
+        )
+    )
+
+    selective_retained = (
+        retained_memory_by_implementation.get(
+            "selective_history"
+        )
+    )
+
+    rolling_retained = (
+        retained_memory_by_implementation.get(
+            "rolling_history"
+        )
+    )
+
+    # Experiment 1 changes access only, so retained storage
+    # must remain identical to the baseline.
+    if (
+        baseline_retained is not None
+        and selective_retained is not None
+    ):
+        np.testing.assert_allclose(
+            selective_retained,
+            baseline_retained,
+            rtol=1e-12,
+            atol=1e-9,
+            err_msg=(
+                "Selective-history retained memory differs "
+                "from the baseline."
+            ),
+        )
+
+    # Experiment 2 is allowed to retain less memory, but it
+    # should not retain more than selective historical access.
+    if (
+        rolling_retained is not None
+        and selective_retained is not None
+        and rolling_retained
+        > selective_retained + 1e-9
+    ):
+        raise AssertionError(
+            "Rolling-history retained memory exceeds "
+            "selective-history retained memory: "
+            f"{rolling_retained:.6f} MiB versus "
+            f"{selective_retained:.6f} MiB."
+        )
 
 def save_rows(
     rows: list[dict[str, Any]],
@@ -364,7 +448,7 @@ def main() -> None:
 
         print(
             f"\nMemory repetition {repetition}: "
-            + " → ".join(execution_order)
+            + " -> ".join(execution_order)
         )
 
         for implementation in execution_order:
