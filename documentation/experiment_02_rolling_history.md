@@ -3,45 +3,32 @@
 ## Objective and theoretical basis
 
 The baseline time-series implementation stores every value appended during the
-simulation in a Python list. Because many time-series fields contain NumPy
-arrays whose dimensions depend on the number of agents and industries, retained
-memory grows with the number of simulated months.
-
-Several model calculations, however, require only:
-
-- the current value;
-- the previous value;
-- a bounded recent window;
-- or a fixed delayed value.
+simulation in a Python list. Many fields contain NumPy arrays whose dimensions
+depend on the number of agents and industries. Retained memory therefore grows
+with simulation duration even when calculations require only the current value,
+the previous value, a bounded recent window, or one fixed delayed value.
 
 Experiment 2 tests whether field-specific bounded working histories can reduce
 retained memory and duration-dependent runtime while preserving the simulated
 economic trajectory.
 
-The experiment focuses on **active computational history in memory**. It does
-not attempt to preserve a complete in-memory archive for later reporting.
-Complete result storage would require a separate selective or disk-backed
-archival mechanism.
+The experiment reflects the central storage pattern of the Oxford model. Its
+`TimeSeries` class stores named series as lists in a dictionary, appends new
+values over time, and provides access through methods such as `initial()`,
+`current()`, `prev()`, and `historic()`. Complete histories are also converted
+into NumPy arrays for output.
 
-## Relationship to the Oxford model
-
-The Oxford model's `TimeSeries` class stores named time series as lists in a
-dictionary. New values are appended over time, and methods such as
-`initial()`, `current()`, `prev()`, and `historic()` access values based on
-their list positions. Complete histories are also converted into NumPy arrays
-for HDF5 output.
-
-The prototype reproduces the central memory-growth mechanism relevant to this
-experiment:
+The prototype reproduces the relevant memory-growth mechanism:
 
 ```python
 self.data[name] = [initial_value]
 self.data[name].append(new_value)
 ```
 
-This makes the prototype suitable for testing bounded computational histories,
-although it does not reproduce the complete Oxford output and lifecycle
-infrastructure.
+The experiment focuses on active computational history in memory. It does not
+attempt to retain a complete in-memory archive for later reporting. Complete
+result storage would require a separate selective or disk-backed archival
+mechanism.
 
 ## Observed baseline behaviour
 
@@ -65,40 +52,17 @@ memory.
 
 ## Hypothesis
 
-Bounded rolling histories were expected to:
+Bounded rolling histories should:
 
 - preserve all tested current economic outputs;
 - preserve initial-value and absolute-length semantics;
 - retain only the recent values required by each calculation;
 - make retained array memory approximately independent of simulation duration;
 - substantially reduce peak and final process memory;
-- improve runtime by preventing calculations from traversing increasingly long
-  histories.
+- improve runtime by preventing calculations from operating on increasingly
+  long histories.
 
-## Retention requirements
-
-A source-code audit identified every historical access in the prototype. Each
-field received a retention limit based on its computational dependency.
-
-| Population | Field | Active retention requirement |
-|---|---|---:|
-| Households | `income` | 2 values |
-| Households | `consumption` | `max(2, consumption_window)` |
-| Households | `target_consumption` | 2 values |
-| Firms | `capital_stock` | 2 values |
-| Firms | `used_capital` | 2 values |
-| Firms | `capital_purchases` | `max(2, maximum capital delay + 1)` |
-| Firms | `desired_labour_inputs` | `max(2, wage_markup_window)` |
-| Firms | `labour_inputs` | `max(2, wage_markup_window)` |
-| Firms | `wage_markup` | 2 values |
-| Individuals | `employee_income` | `max(2, reservation_wage_window)` |
-| Individuals | `reservation_wage` | 2 values |
-
-A minimum of two values was retained to preserve current/previous semantics.
-Original initial values were stored separately and therefore remained
-available after older active-history entries had been removed.
-
-## Implemented changes
+## Implemented change
 
 ### Rolling time-series storage
 
@@ -131,54 +95,63 @@ The class provides:
 - `override_current()` and `reset()`.
 
 Separating absolute length from retained length prevents bounded storage from
-changing the model's interpretation of elapsed simulation time.
+changing the interpretation of elapsed simulation time.
+
+### Retention requirements
+
+A source-code audit identified every historical access in the prototype. Each
+field received a retention limit based on its computational dependency.
+
+| Population | Field | Active retention requirement |
+|---|---|---:|
+| Households | `income` | 2 values |
+| Households | `consumption` | `max(2, consumption_window)` |
+| Households | `target_consumption` | 2 values |
+| Firms | `capital_stock` | 2 values |
+| Firms | `used_capital` | 2 values |
+| Firms | `capital_purchases` | `max(2, maximum capital delay + 1)` |
+| Firms | `desired_labour_inputs` | `max(2, wage_markup_window)` |
+| Firms | `labour_inputs` | `max(2, wage_markup_window)` |
+| Firms | `wage_markup` | 2 values |
+| Individuals | `employee_income` | `max(2, reservation_wage_window)` |
+| Individuals | `reservation_wage` | 2 values |
+
+A minimum of two values was retained to preserve current/previous semantics.
+Original initial values were stored separately and remained available after
+older active-history entries had been removed.
 
 ### Rolling agent variants
 
-Three new agent classes inherit from the existing implementations:
+Three agent subclasses use the new storage:
 
 - `RollingHistoryHouseholds`;
 - `RollingHistoryFirms`;
 - `RollingHistoryIndividuals`.
 
-The rolling firm implementation inherits from Experiment 1's
-`SelectiveHistoryFirms`. It therefore combines:
+`RollingHistoryFirms` inherits from Experiment 1's
+`SelectiveHistoryFirms`. It therefore combines selective delayed-purchase
+access with bounded working history.
 
-1. selective access to delayed capital purchases; and
-2. bounded retention of the underlying working histories.
-
-This makes `selective_history` versus `rolling_history` the most direct
-comparison for isolating the effect of bounded storage.
-
-### Shared benchmark integration
-
-The rolling implementation was registered as:
+The benchmark registers the combined implementation as:
 
 ```text
 rolling_history
 ```
 
-The runtime and memory runners compare:
+and compares it with:
 
 - `baseline`;
-- `selective_history`;
-- `rolling_history`.
+- `selective_history`.
 
-The shared memory validator was extended so that:
-
-- economic outputs must match across all implementations;
-- retained memory must remain stable across repetitions of the same
-  implementation;
-- baseline and selective-history retained payloads must remain equal;
-- rolling history may retain less memory, but not more.
+The `selective_history` versus `rolling_history` comparison isolates the
+additional effect of bounded storage because both implementations use the
+Experiment 1 capital-history access optimisation.
 
 ## Correctness validation
 
 Correctness was validated at both storage and model levels.
 
-### Storage semantics
-
-Dedicated tests confirmed that `RollingTimeSeries`:
+Dedicated storage tests confirmed that `RollingTimeSeries`:
 
 - preserves the original initial value;
 - maintains the absolute number of appended values;
@@ -187,21 +160,25 @@ Dedicated tests confirmed that `RollingTimeSeries`:
 - supports current-value replacement without increasing length;
 - resets to the permanent initial value.
 
-### Month-by-month model equivalence
-
-A baseline and rolling model were advanced side by side for 36 months. After
-every month, the tests compared the current arrays of all relevant household,
-firm, and individual fields using `numpy.testing.assert_allclose`.
+A baseline and rolling model were then advanced side by side for 36 months.
+After every month, the current arrays of all relevant household, firm, and
+individual fields were compared using `numpy.testing.assert_allclose`.
 
 The retained rolling windows were also compared with the corresponding tails
-of the complete baseline histories.
+of the complete baseline histories. All nine automated project tests passed,
+and no differences were observed in the tested economic trajectory.
 
-All nine automated project tests passed. No differences were observed in the
-tested economic trajectory.
+The shared memory validator additionally requires:
+
+- equal economic outputs across implementations and repetitions;
+- stable retained memory within each implementation;
+- equal retained payloads for baseline and selective historical access;
+- rolling-history retained memory not to exceed selective-history retained
+  memory.
 
 ## Experimental design
 
-### Benchmark configuration
+### Model configuration
 
 All benchmark scenarios used the same fixed model dimensions and parameters.
 
@@ -240,11 +217,29 @@ The analysis retained:
 - final process-memory increase;
 - deduplicated retained NumPy-array payload.
 
-The retained-array measure directly reflects the model arrays kept alive at the
-end of the simulation. It does not represent the complete Python-process
-footprint.
+The retained-array measure reflects the model arrays kept alive at the end of
+the simulation. It does not represent the complete Python-process footprint.
+
+### Measurement environment
+
+The benchmark used the same environment as Experiment 1:
+
+- Python 3.12.10;
+- NumPy 2.5.1;
+- Windows 11;
+- an Intel x64 system with 14 physical and 20 logical CPU cores;
+- approximately 15.73 GiB of total system memory.
 
 ## Results
+
+### Correctness
+
+All deterministic output summaries matched across the baseline,
+selective-history, and rolling-history implementations. The month-by-month
+correctness tests also confirmed equality of the tested current model state.
+
+The differing history lengths were intentional and did not alter the simulated
+economic trajectory.
 
 ### Runtime
 
@@ -257,21 +252,22 @@ footprint.
 | 240 | 2.401048 | 1.857467 | 0.257348 | 86.15% | 7.218× |
 
 The rolling implementation was faster at every tested duration. The difference
-was modest at 12 months and increased strongly as the retained complete
-histories grew.
+was modest at 12 months and increased strongly as the complete histories grew.
 
 At 240 months, median runtime decreased from approximately 1.857 seconds for
 selective historical access to 0.257 seconds for rolling history. This
 corresponds to an 86.15% reduction and a 7.22-times speedup.
 
-Compared with the original baseline at 240 months, rolling history reduced
-median runtime by 89.28% and achieved a 9.33-times speedup.
+Compared with the original baseline at the same duration, rolling history
+reduced median runtime by 89.28% and achieved a 9.33-times speedup.
 
 ![Experiment 2 runtime comparison](../results/experiment_02_rolling_history/figures/runtime_comparison.png)
 
 *Figure 1: Median runtime across the baseline, selective-history, and rolling-history implementations.*
 
-### Retained NumPy-array memory
+### Measured memory
+
+#### Retained NumPy-array payload
 
 | Months | Baseline retained (MiB) | Selective retained (MiB) | Rolling retained (MiB) | Rolling reduction vs selective |
 |---:|---:|---:|---:|---:|
@@ -288,7 +284,7 @@ Rolling-history retained memory remained constant at approximately 1.396 MiB
 for every tested duration. At 240 months, this represented a reduction of
 approximately 120.88 MiB, or 98.86%, relative to selective historical access.
 
-### Sampled peak process memory
+#### Sampled peak process memory
 
 | Months | Baseline peak increase (MiB) | Selective peak increase (MiB) | Rolling peak increase (MiB) | Rolling reduction vs selective |
 |---:|---:|---:|---:|---:|
@@ -303,13 +299,11 @@ approximately 2.86 MiB at 12 months to 4.00 MiB at 240 months. In contrast,
 the complete-history implementations reached approximately 157–158 MiB at
 240 months.
 
-### Final process memory
+At 240 months, final process-memory increase was:
 
-At 240 months:
-
-- baseline final process-memory increase: 124.76 MiB;
-- selective-history final increase: 124.71 MiB;
-- rolling-history final increase: 3.77 MiB.
+- 124.76 MiB for the baseline;
+- 124.71 MiB for selective historical access;
+- 3.77 MiB for rolling history.
 
 Relative to selective historical access, rolling history reduced final
 process-memory increase by approximately 96.98%.
@@ -320,7 +314,7 @@ process-memory increase by approximately 96.98%.
 
 ## Interpretation
 
-The results strongly support the experiment's hypothesis.
+The results support the experiment's hypothesis.
 
 The baseline and selective-history implementations retain one array per field
 and timestep. Their retained memory therefore grows approximately linearly with
@@ -329,32 +323,27 @@ simulation duration.
 The rolling implementation retains only fixed field-specific working windows.
 Once those windows are filled, additional simulation months replace older
 entries instead of increasing the number of stored arrays. This explains why
-its retained NumPy payload remained exactly constant across all tested
-durations.
+its retained NumPy payload remained constant across all tested durations.
 
 The runtime result follows the same structural distinction. Complete-history
-implementations operate on Python lists that continue to grow. Several model
+implementations operate on lists that continue to grow, and several model
 calculations construct or slice histories whose size depends on the number of
 stored periods. The rolling implementation bounds this work, so its runtime
 grew much more slowly as duration increased.
 
 The comparison between `selective_history` and `rolling_history` is especially
 important. Both avoid rebuilding the complete capital-purchase cube. Their
-large remaining difference therefore reflects the broader effect of bounded
-working histories rather than the Experiment 1 access optimisation alone.
+remaining difference therefore reflects the broader effect of bounded working
+histories rather than the Experiment 1 access optimisation alone.
 
-The process-level memory measurements also support the retained-array result.
-Unlike Experiment 1, the peak and final memory reductions were large and
-increased consistently with duration. The deterministic retained-array payload
-provides the most direct evidence, while sampled process memory shows that the
-benefit also appears at the operating-system level.
+Unlike Experiment 1, the peak and final process-memory reductions were large
+and increased consistently with duration. The deterministic retained-array
+payload provides the most direct evidence, while sampled process memory shows
+that the benefit also appears at the operating-system level.
 
-## Architectural implication
-
-The experiment indicates that computational state and result archival should
-be treated as separate concerns.
-
-A memory-efficient production design could use:
+The findings also indicate that computational state and result archival should
+be treated as separate concerns. A memory-efficient production architecture
+could combine:
 
 ```text
 Permanent initial state
@@ -366,10 +355,8 @@ Optional selective or disk-backed result archive
 
 Complete result histories could be streamed incrementally to HDF5, retained
 only for selected reporting variables, sampled at a lower frequency, or
-disabled for intermediate computational fields.
-
-Keeping a second complete archive in RAM would remove most of the memory
-benefit demonstrated here.
+disabled for intermediate computational fields. Keeping a second complete
+archive in RAM would remove most of the demonstrated memory benefit.
 
 ## Limitations
 
@@ -377,23 +364,21 @@ The benchmark uses a simplified Oxford-inspired prototype rather than the
 complete Oxford model. The exact runtime and memory percentages therefore
 apply to the tested implementation and configuration.
 
-The prototype includes the Oxford model's central list-of-arrays storage
-pattern but not its complete HDF5, reset, equality, aggregation, and output
-workflow. The experiment therefore demonstrates the effect of bounded active
-history, not a complete production-ready replacement for Oxford's
-`TimeSeries`.
+The prototype reproduces the Oxford model's central list-of-arrays storage
+pattern but not its complete HDF5, equality, aggregation, and output workflow.
+The experiment demonstrates the effect of bounded active history, not a
+complete production-ready replacement for Oxford's `TimeSeries`.
 
 The rolling implementation removes old values using Python-list slicing. A
 production implementation could use a ring buffer or `collections.deque` to
-make bounded retention more explicit and avoid moving list references during
-trimming.
+avoid moving list references during trimming.
 
 Complete in-memory historical output is intentionally not preserved. Models
 that require all past values for post-simulation analysis need a separate
 archive.
 
-The retained limits were derived from the prototype's current equations.
-Additional Oxford fields or future model calculations would require their own
+The retention limits were derived from the prototype's current equations.
+Additional Oxford fields or future calculations would require their own
 dependency audit before safe limits could be assigned.
 
 Finally, the correctness tests cover the model fields and scenarios implemented
@@ -448,7 +433,7 @@ Median runtime decreased from approximately 1.857 seconds for selective
 historical access to 0.257 seconds for rolling history. This corresponds to an
 86.15% reduction and a 7.22-times speedup.
 
-Experiment 2 therefore demonstrates that the unbounded retention of active
+Experiment 2 therefore demonstrates that unbounded retention of active
 time-series histories can be a major source of both memory growth and
 duration-dependent runtime in an Oxford-inspired economic ABM. Separating
 bounded computational history from optional long-term result storage is a
