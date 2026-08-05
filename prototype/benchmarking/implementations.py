@@ -13,6 +13,12 @@ from prototype.variants.rolling_history import (
     RollingHistoryIndividuals,
 )
 
+from prototype.variants.compact_representation import (
+    CompactIntegerFirms,
+    CompactIntegerHouseholds,
+    CompactIntegerIndividuals,
+)
+
 
 @dataclass(frozen=True)
 class ImplementationSpec:
@@ -42,6 +48,16 @@ IMPLEMENTATIONS: dict[str, ImplementationSpec] = {
         household_class=RollingHistoryHouseholds,
         firm_class=RollingHistoryFirms,
         individual_class=RollingHistoryIndividuals,
+    ),
+    "compact_integer": ImplementationSpec(
+        name="compact_integer",
+        household_class=(
+            CompactIntegerHouseholds
+        ),
+        firm_class=CompactIntegerFirms,
+        individual_class=(
+            CompactIntegerIndividuals
+        ),
     ),
 }
 
