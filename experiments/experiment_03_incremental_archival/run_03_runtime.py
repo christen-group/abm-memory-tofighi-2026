@@ -12,7 +12,6 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 OUTPUT_ROOT = (
     PROJECT_ROOT
     / "results"
-    / "development"
     / "experiment_03_incremental_archival"
     / "repeated_duration_sweep"
 )
