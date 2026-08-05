@@ -1,0 +1,138 @@
+{
+  "configuration": {
+    "households": 2000,
+    "individuals": 4000,
+    "firms": 500,
+    "industries": 10,
+    "months": 240,
+    "consumption_window": 3,
+    "wage_markup_window": 6,
+    "reservation_wage_window": 6,
+    "random_seed": 42
+  },
+  "dynamic_snapshots_observed": 241,
+  "categories": {
+    "static": {
+      "field_count": 9,
+      "source_bytes_per_snapshot": 136160,
+      "candidate_bytes_per_snapshot": 41050,
+      "estimated_saving_bytes_per_snapshot": 95110,
+      "estimated_saving_percent": 69.85164512338426
+    },
+    "dynamic": {
+      "field_count": 11,
+      "source_bytes_per_snapshot": 532000,
+      "candidate_bytes_per_snapshot": 270000,
+      "estimated_saving_bytes_per_snapshot": 262000,
+      "estimated_saving_percent": 49.24812030075188
+    }
+  },
+  "candidate_field_counts": {
+    "float32_candidate": 11,
+    "float64": 2,
+    "int8": 2,
+    "int16": 5
+  },
+  "float32_candidate_count": 11,
+  "float32_candidates_by_cast_error": [
+    {
+      "category": "dynamic",
+      "field_name": "firms.capital_stock",
+      "maximum_absolute": 342.64707793154344,
+      "minimum_nonzero_absolute": 46.09713070247941,
+      "float32_max_absolute_error": 1.5258763994552282e-05,
+      "float32_max_relative_error": 5.9577369908758316e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "households.consumption",
+      "maximum_absolute": 12709.175538384037,
+      "minimum_nonzero_absolute": 61.550045604413434,
+      "float32_max_absolute_error": 0.00048826547208591364,
+      "float32_max_relative_error": 5.9552972266771017e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "households.target_consumption",
+      "maximum_absolute": 12709.175538384037,
+      "minimum_nonzero_absolute": 61.550045604413434,
+      "float32_max_absolute_error": 0.00048826547208591364,
+      "float32_max_relative_error": 5.9552972266771017e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "firms.used_capital",
+      "maximum_absolute": 13.372325861428084,
+      "minimum_nonzero_absolute": 0.513240561478671,
+      "float32_max_absolute_error": 4.768356252071726e-07,
+      "float32_max_relative_error": 5.954886310774518e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "households.income",
+      "maximum_absolute": 106800.78373212181,
+      "minimum_nonzero_absolute": 1200.0,
+      "float32_max_absolute_error": 0.0039054834778653458,
+      "float32_max_relative_error": 5.9548800305489396e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "firms.capital_purchases",
+      "maximum_absolute": 11.999955455122743,
+      "minimum_nonzero_absolute": 1.0016954813965486,
+      "float32_max_absolute_error": 4.768362522611369e-07,
+      "float32_max_relative_error": 5.954478861688246e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "individuals.employee_income",
+      "maximum_absolute": 60251.66314380257,
+      "minimum_nonzero_absolute": 3000.238414819819,
+      "float32_max_absolute_error": 0.001953105856955517,
+      "float32_max_relative_error": 5.9543355705141075e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "individuals.reservation_wage",
+      "maximum_absolute": 60251.66314380257,
+      "minimum_nonzero_absolute": 1200.0,
+      "float32_max_absolute_error": 0.001953105856955517,
+      "float32_max_relative_error": 5.9543355705141075e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "firms.wage_markup",
+      "maximum_absolute": 0.011433450144175827,
+      "minimum_nonzero_absolute": 0.00013466095553955537,
+      "float32_max_absolute_error": 4.6565655151264984e-10,
+      "float32_max_relative_error": 5.943753867872927e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "static",
+      "field_name": "households.states.saving_rates",
+      "maximum_absolute": 0.24975692156136248,
+      "minimum_nonzero_absolute": 0.050052077869260185,
+      "float32_max_absolute_error": 7.449993899566465e-09,
+      "float32_max_relative_error": 5.8303273727126004e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "static",
+      "field_name": "households.states.consumption_weights",
+      "maximum_absolute": 0.13248837077656925,
+      "minimum_nonzero_absolute": 0.06610126039781321,
+      "float32_max_absolute_error": 3.6625242422205773e-09,
+      "float32_max_relative_error": 3.770406641163507e-08,
+      "float32_underflow_count": 0
+    }
+  ]
+}
