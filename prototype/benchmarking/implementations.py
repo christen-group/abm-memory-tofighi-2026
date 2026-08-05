@@ -3,20 +3,21 @@ from dataclasses import dataclass
 from prototype.agents.firms import Firms
 from prototype.agents.households import Households
 from prototype.agents.individuals import Individuals
-from prototype.variants.selective_history import (
-    SelectiveHistoryFirms,
+from prototype.variants.compact_representation import (
+    CompactIntegerFirms,
+    CompactIntegerHouseholds,
+    CompactIntegerIndividuals,
+    MixedPrecisionFirms,
+    MixedPrecisionHouseholds,
+    MixedPrecisionIndividuals,
 )
-
 from prototype.variants.rolling_history import (
     RollingHistoryFirms,
     RollingHistoryHouseholds,
     RollingHistoryIndividuals,
 )
-
-from prototype.variants.compact_representation import (
-    CompactIntegerFirms,
-    CompactIntegerHouseholds,
-    CompactIntegerIndividuals,
+from prototype.variants.selective_history import (
+    SelectiveHistoryFirms,
 )
 
 
@@ -51,13 +52,15 @@ IMPLEMENTATIONS: dict[str, ImplementationSpec] = {
     ),
     "compact_integer": ImplementationSpec(
         name="compact_integer",
-        household_class=(
-            CompactIntegerHouseholds
-        ),
+        household_class=CompactIntegerHouseholds,
         firm_class=CompactIntegerFirms,
-        individual_class=(
-            CompactIntegerIndividuals
-        ),
+        individual_class=CompactIntegerIndividuals,
+    ),
+    "mixed_precision": ImplementationSpec(
+        name="mixed_precision",
+        household_class=MixedPrecisionHouseholds,
+        firm_class=MixedPrecisionFirms,
+        individual_class=MixedPrecisionIndividuals,
     ),
 }
 
