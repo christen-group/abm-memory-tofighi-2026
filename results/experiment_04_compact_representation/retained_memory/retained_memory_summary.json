@@ -1,0 +1,59 @@
+{
+  "configuration": {
+    "n_households": 2000,
+    "n_individuals": 4000,
+    "n_firms": 500,
+    "n_industries": 10,
+    "n_months": 240,
+    "consumption_window": 3,
+    "wage_markup_window": 6,
+    "reservation_wage_window": 6,
+    "unemployment_benefit": 1200.0,
+    "random_seed": 42
+  },
+  "measurement_scope": "Unique representation-managed NumPy array payloads",
+  "final_results": [
+    {
+      "implementation": "rolling_history",
+      "month": 240,
+      "array_count": 57,
+      "total_bytes": 2132160,
+      "static_arrays": 9,
+      "static_bytes": 136160,
+      "permanent_initial_arrays": 11,
+      "permanent_initial_bytes": 532000,
+      "working_history_arrays": 37,
+      "working_history_bytes": 1464000,
+      "saving_vs_rolling_percent": 0.0,
+      "saving_vs_compact_integer_percent": -2.7997820731019387
+    },
+    {
+      "implementation": "compact_integer",
+      "month": 240,
+      "array_count": 57,
+      "total_bytes": 2074090,
+      "static_arrays": 9,
+      "static_bytes": 78090,
+      "permanent_initial_arrays": 11,
+      "permanent_initial_bytes": 532000,
+      "working_history_arrays": 37,
+      "working_history_bytes": 1464000,
+      "saving_vs_rolling_percent": 2.7235291910550803,
+      "saving_vs_compact_integer_percent": 0.0
+    },
+    {
+      "implementation": "mixed_precision",
+      "month": 240,
+      "array_count": 57,
+      "total_bytes": 1096050,
+      "static_arrays": 9,
+      "static_bytes": 70050,
+      "permanent_initial_arrays": 11,
+      "permanent_initial_bytes": 270000,
+      "working_history_arrays": 37,
+      "working_history_bytes": 756000,
+      "saving_vs_rolling_percent": 48.5943831607384,
+      "saving_vs_compact_integer_percent": 47.155137915905286
+    }
+  ]
+}
