@@ -4,20 +4,24 @@ import csv
 import json
 from pathlib import Path
 from typing import Any
-
+import matplotlib.pyplot as plt
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 EXPERIMENT_ROOT = (
     PROJECT_ROOT
     / "results"
-    / "development"
     / "experiment_04_compact_representation"
 )
 
 OUTPUT_ROOT = (
     EXPERIMENT_ROOT
     / "analysis"
+)
+
+PLOTS_ROOT = (
+    OUTPUT_ROOT
+    / "plots"
 )
 
 TRAJECTORY_SUMMARY_PATH = (
@@ -171,6 +175,67 @@ def write_csv(
             rows
         )
 
+def plot_retained_payload(
+    retained_rows: dict[str, dict[str, Any]],
+) -> None:
+    """Plot retained NumPy-array payload by implementation."""
+
+    implementations = [
+        "rolling_history",
+        "compact_integer",
+        "mixed_precision",
+    ]
+
+    labels = [
+        "Rolling history",
+        "Compact integers",
+        "Mixed precision",
+    ]
+
+    retained_mib = [
+        float(
+            retained_rows[implementation]["total_bytes"]
+        )
+        / (1024 ** 2)
+        for implementation in implementations
+    ]
+
+    PLOTS_ROOT.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    plt.figure(
+        figsize=(8, 5),
+    )
+
+    plt.bar(
+        labels,
+        retained_mib,
+    )
+
+    plt.ylabel(
+        "Retained NumPy-array payload (MiB)"
+    )
+
+    plt.title(
+        "Retained array payload by numeric representation"
+    )
+
+    plt.tight_layout()
+
+    plt.savefig(
+        PLOTS_ROOT
+        / "retained_payload_by_representation.png",
+        dpi=300,
+    )
+
+    plt.savefig(
+        PLOTS_ROOT
+        / "retained_payload_by_representation.pdf",
+    )
+
+    plt.close()
 
 def main() -> None:
     """Consolidate all Experiment 4 evidence."""
@@ -852,6 +917,10 @@ def main() -> None:
             lines
         ),
         encoding="utf-8",
+    )
+
+    plot_retained_payload(
+        retained_rows=retained_rows,
     )
 
     print(
