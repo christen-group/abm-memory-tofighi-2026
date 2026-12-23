@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Memory-aware programming patterns for agent-based economic models: prototype, benchmarks, and results"
+message: "If you use this software or data, please cite both the article and the archived release."
+type: software
+authors:
+  - given-names: Soheyla
+    family-names: Tofighi
+    affiliation: "Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland"
+  - given-names: Patrik
+    family-names: Christen
+    orcid: "https://orcid.org/0000-0001-8854-0682"
+    affiliation: "Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland"
+repository-code: "https://github.com/christen-group/abm-memory-tofighi-2026"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - memory-aware programming
+  - agent-based modelling
+  - simulation state management
+  - incremental checkpointing
+  - mixed precision
+  - INET Oxford macromodel
+preferred-citation:
+  type: article
+  title: "Separating Active State from Historical Output: Memory-Aware Programming Patterns for Agent-Based Economic Models"
+  authors:
+    - given-names: Soheyla
+      family-names: Tofighi
+    - given-names: Patrik
+      family-names: Christen
+  year: 2026
+  journal: "Submitted to The Art, Science, and Engineering of Programming"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.34836"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2612.34836"
