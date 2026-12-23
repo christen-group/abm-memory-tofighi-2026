@@ -4,7 +4,7 @@ Versions follow [Semantic Versioning](https://semver.org/). Each GitHub release 
 
 ## [1.0.0] – 2026-12
 
-First public release, accompanying the manuscript submitted to *The Art, Science, and Engineering of Programming* (and its arXiv preprint, arXiv:2612.34836).
+First public release, accompanying the arXiv preprint arXiv:2612.34836.
 
 ### Added
 - `README.md`, `LICENSE` (MIT), `CITATION.cff`, `CHANGELOG.md`.
