@@ -19,7 +19,7 @@
   "final_average_reservation_wage": 29624.63671875,
   "environment": {
     "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
-    "python_executable": "C:\\Users\\sohey\\PycharmProjects\\Thesis_Prototype\\.venv\\Scripts\\python.exe",
+    "python_executable": "python.exe",
     "numpy_version": "2.5.1",
     "operating_system": "Windows-11-10.0.26200-SP0",
     "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
