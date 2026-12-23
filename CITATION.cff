@@ -9,7 +9,7 @@ authors:
   - given-names: Patrik
     family-names: Christen
     orcid: "https://orcid.org/0000-0001-8854-0682"
-    affiliation: "Institute for Information Systems, FHNW University of Applied Sciences and Arts Northwestern Switzerland"
+    affiliation: "Institute for Information Systems, FHNW / Institute for New Economic Thinking at the Oxford Martin School, University of Oxford"
 repository-code: "https://github.com/christen-group/abm-memory-tofighi-2026"
 license: MIT
 version: "1.0.0"
