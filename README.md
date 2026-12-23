@@ -5,6 +5,8 @@ Prototype, validation suites, benchmark scripts, and results accompanying:
 > **Separating Active State from Historical Output: Memory-Aware Programming Patterns for Agent-Based Economic Models**
 > Soheyla Tofighi and Patrik Christen (2026). Preprint: [arXiv:2612.34836](https://arxiv.org/abs/2612.34836).
 
+Archived code and data: [doi:10.5281/zenodo.25582669](https://doi.org/10.5281/zenodo.25582669) (all versions).
+
 This repository is also the software companion to Soheyla Tofighi's bachelor's thesis, [*Memory-Aware Programming for Large-Scale Agent-Based Economic Models*](https://studierendenprojekte.wirtschaft.fhnw.ch/en/view/5094) (FHNW University of Applied Sciences and Arts Northwestern Switzerland, 2026).
 
 ---

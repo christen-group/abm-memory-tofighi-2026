@@ -1,6 +1,6 @@
 # Changelog
 
-Versions follow [Semantic Versioning](https://semver.org/). Each GitHub release is archived on Zenodo.
+Versions follow [Semantic Versioning](https://semver.org/). Each GitHub release is archived on Zenodo under the concept DOI [10.5281/zenodo.25582669](https://doi.org/10.5281/zenodo.25582669) (v1.0.0: [10.5281/zenodo.25582670](https://doi.org/10.5281/zenodo.25582670)).
 
 ## [1.0.0] – 2026-12
 
