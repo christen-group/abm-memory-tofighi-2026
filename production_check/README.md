@@ -17,6 +17,15 @@ uv run --project macro-main --with psutil python profile_macromodel.py --macro-m
 
 With the default data configuration one time step is 4 months, so 60 steps are 240 months.
 
+On an Intel Mac, `uv sync` fails because torch 2.6 (a dependency of macro-main) has no
+build for that platform. The model code does not import torch, so install without it and
+start the script with the model's Python:
+
+```
+(cd macro-main && uv sync --python 3.12 --frozen --no-install-package torch && uv pip install --python .venv psutil)
+macro-main/.venv/bin/python profile_macromodel.py --macro-main macro-main --steps 60 --out profile_out
+```
+
 ## Output (in `profile_out/`)
 
 - `per_step.csv`: step, months, step time, retained history (MiB), `historic()` calls and payload handed out, resident memory
