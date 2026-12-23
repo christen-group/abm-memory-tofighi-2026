@@ -1,0 +1,330 @@
+# macro-main 76ac000 dependencies (versions from its uv.lock) for macOS x86_64 (Intel Mac), Python 3.12.
+# Changed: numba 0.62.1, llvmlite 0.45.1, numpy 2.3.5 (the locked versions have no Intel Mac wheels); torch left out (not imported by the model).
+# Install with: uv pip install --python .venv --no-deps -r requirements-macos-x86_64.txt
+absl-py==2.4.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tensorboard
+annotated-types==0.7.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   pydantic
+blosc2==4.1.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tables
+certifi==2026.2.25
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   requests
+cffi==2.0.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   clarabel
+charset-normalizer==3.4.7
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   requests
+clarabel==0.11.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   cvxpy
+contourpy==1.3.3
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+cvxpy==1.8.2
+    # via -r /tmp/mm/lock_req.txt
+cycler==0.12.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+filelock==3.25.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   torch
+fonttools==4.62.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+fsspec==2026.3.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   torch
+grpcio==1.80.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tensorboard
+h5py==3.16.0
+    # via -r /tmp/mm/lock_req.txt
+highspy==1.14.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   cvxpy
+idna==3.11
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   requests
+jinja2==3.1.6
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   osqp
+    #   torch
+joblib==1.5.3
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   osqp
+    #   sbi
+    #   scikit-learn
+kiwisolver==1.5.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+llvmlite==0.45.1
+    # via
+    #   --override /tmp/mm/overrides.txt
+    #   -r /tmp/mm/lock_req.txt
+    #   numba
+markdown==3.10.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tensorboard
+markupsafe==3.0.3
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   jinja2
+    #   werkzeug
+matplotlib==3.10.8
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   nflows
+    #   sbi
+mpmath==1.3.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   sympy
+msgpack==1.1.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   blosc2
+ndindex==1.10.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   blosc2
+networkx==3.6.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   torch
+nflows==0.14
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   sbi
+numba==0.62.1
+    # via
+    #   --override /tmp/mm/overrides.txt
+    #   -r /tmp/mm/lock_req.txt
+numexpr==2.14.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   blosc2
+    #   tables
+numpy==2.3.5
+    # via
+    #   --override /tmp/mm/overrides.txt
+    #   -r /tmp/mm/lock_req.txt
+    #   blosc2
+    #   clarabel
+    #   contourpy
+    #   cvxpy
+    #   h5py
+    #   highspy
+    #   matplotlib
+    #   nflows
+    #   numba
+    #   numexpr
+    #   osqp
+    #   pandas
+    #   patsy
+    #   sbi
+    #   scikit-learn
+    #   scipy
+    #   scs
+    #   skops
+    #   skorch
+    #   statsmodels
+    #   tables
+    #   tensorboard
+    #   zuko
+osqp==1.1.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   cvxpy
+packaging==26.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+    #   skops
+    #   statsmodels
+    #   tables
+    #   tensorboard
+pandas==3.0.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   statsmodels
+patsy==1.0.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   statsmodels
+pillow==12.2.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+    #   sbi
+    #   tensorboard
+prettytable==3.17.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   skops
+protobuf==7.34.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tensorboard
+psutil==7.2.2
+    # via -r /tmp/mm/lock_req.txt
+py-cpuinfo==9.0.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tables
+pyarrow==23.0.1
+    # via -r /tmp/mm/lock_req.txt
+pycparser==3.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   cffi
+pydantic==2.12.5
+    # via -r /tmp/mm/lock_req.txt
+pydantic-core==2.41.5
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   pydantic
+pyparsing==3.3.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+python-dateutil==2.9.0.post0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   matplotlib
+    #   pandas
+pyyaml==6.0.3
+    # via -r /tmp/mm/lock_req.txt
+requests==2.33.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   blosc2
+sbi==0.26.1
+    # via -r /tmp/mm/lock_req.txt
+scikit-learn==1.8.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   sbi
+    #   skops
+    #   skorch
+scipy==1.17.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   clarabel
+    #   cvxpy
+    #   osqp
+    #   sbi
+    #   scikit-learn
+    #   scs
+    #   skops
+    #   skorch
+    #   statsmodels
+scs==3.2.11
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   cvxpy
+setuptools==82.0.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   osqp
+    #   tensorboard
+six==1.17.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   python-dateutil
+skops==0.13.0
+    # via -r /tmp/mm/lock_req.txt
+skorch==1.3.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   sbi
+statsmodels==0.14.6
+    # via -r /tmp/mm/lock_req.txt
+strenum==0.4.15
+    # via -r /tmp/mm/lock_req.txt
+sympy==1.13.1
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   torch
+tables==3.11.1
+    # via -r /tmp/mm/lock_req.txt
+tabulate==0.10.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   skorch
+tensorboard==2.20.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   nflows
+    #   sbi
+tensorboard-data-server==0.7.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tensorboard
+threadpoolctl==3.6.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   scikit-learn
+    # via
+    #   --override /tmp/mm/overrides.txt
+    #   -r /tmp/mm/lock_req.txt
+    #   nflows
+    #   sbi
+    #   zuko
+tqdm==4.67.3
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   nflows
+    #   sbi
+    #   skorch
+typing-extensions==4.15.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   grpcio
+    #   pydantic
+    #   pydantic-core
+    #   torch
+    #   typing-inspection
+typing-inspection==0.4.2
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   pydantic
+urllib3==2.6.3
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   requests
+wcwidth==0.6.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   prettytable
+werkzeug==3.1.8
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   tensorboard
+zuko==1.6.0
+    # via
+    #   -r /tmp/mm/lock_req.txt
+    #   sbi

@@ -17,12 +17,17 @@ uv run --project macro-main --with psutil python profile_macromodel.py --macro-m
 
 With the default data configuration one time step is 4 months, so 60 steps are 240 months.
 
-On an Intel Mac, `uv sync` fails because torch 2.6 (a dependency of macro-main) has no
-build for that platform. The model code does not import torch, so install without it and
-start the script with the model's Python:
+On an Intel Mac, `uv sync` fails: torch 2.6 and the locked numba/llvmlite have no builds
+for that platform. `requirements-macos-x86_64.txt` holds the locked versions with three
+changes (numba 0.62.1, llvmlite 0.45.1, numpy 2.3.5) and without torch, which the model
+does not import:
 
 ```
-(cd macro-main && uv sync --python 3.12 --frozen --no-install-package torch && uv pip install --python .venv psutil)
+cd macro-main
+rm -rf .venv
+uv venv --python 3.12
+uv pip install --python .venv --no-deps -r ../requirements-macos-x86_64.txt
+cd ..
 macro-main/.venv/bin/python profile_macromodel.py --macro-main macro-main --steps 60 --out profile_out
 ```
 
