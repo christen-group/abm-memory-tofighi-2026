@@ -14,18 +14,6 @@ repository-code: "https://github.com/christen-group/abm-memory-tofighi-2026"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-23"
-abstract: >-
-  Context: Large-scale agent-based economic models store evolving population states and extensive historical output, where retaining and repeatedly processing full trajectories increases runtime and memory requirements during long simulations.
-
-  Inquiry: How can memory-aware programming strategies reduce active memory consumption and runtime in array-based economic simulations while preserving the historical information required for computation and post-hoc analysis?
-
-  Approach: Informed by static inspection of the INET Oxford macromodel, we built a standalone prototype reproducing its data structures and access patterns, and conducted controlled comparisons across four strategies: selective historical access, bounded rolling histories, incremental archival, and compact numeric representations.
-
-  Knowledge: Bounding active histories to computational dependencies yields the largest combined gains, while separating active state from external incremental archival preserves full analytical trajectories at controlled storage and reconstruction trade-offs, and field-specific mixed precision halves remaining array footprints with trajectory deviations within the chosen tolerances.
-
-  Grounding: Across ten repetitions per scenario at 240 simulated months, selective access reduced logically required historical payload by 99.17% and median runtime by 18.94%; bounded rolling histories reduced retained history payload by 98.86% (from 122.27 MiB to 1.396 MiB) and achieved a 9.33x speedup over the baseline without archival; and mixed precision reduced retained array payload by 48.59% and peak resident-memory increase by 34.89%, with a maximum relative L2 deviation of 5.41 × 10^-6 over the full trajectory.
-
-  Importance: Matching state retention to computational dependencies and decoupling active execution state from analytical archival substantially lowers memory bottlenecks in agent-based simulations. The resulting design patterns, validated in a controlled prototype, are directly applicable to production economic models and inform future data-oriented simulation architectures.
 keywords:
   - memory-aware programming
   - agent-based modelling
