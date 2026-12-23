@@ -1,0 +1,25 @@
+# Production check: history growth in the INET Oxford macromodel
+
+`profile_macromodel.py` runs the unmodified INET Oxford macromodel at commit `76ac000`
+(the version inspected in the article) on the sample data shipped with it, and records
+per time step: step time, retained history payload in all `TimeSeries` objects,
+`historic()` calls with the payload they hand out, and process memory. The model code is
+not changed; `TimeSeries.historic` is wrapped to count calls.
+
+## Run
+
+```
+git clone https://github.com/INET-Complexity/macro-main.git macro-main
+git -C macro-main checkout 76ac000
+(cd macro-main && uv sync --python 3.12)
+uv run --project macro-main --with psutil python profile_macromodel.py --macro-main macro-main --steps 60 --out profile_out
+```
+
+With the default data configuration one time step is 4 months, so 60 steps are 240 months.
+
+## Output (in `profile_out/`)
+
+- `per_step.csv`: step, months, step time, retained history (MiB), `historic()` calls and payload handed out, resident memory
+- `historic_sites.csv`: every `historic()` call site with calls, payload handed out and longest history
+- `cprofile_top40.txt`, `profile.prof`: cProfile of the whole run
+- `summary.txt`

@@ -9,4 +9,5 @@ results/development/
 results/temp/
 
 # Local archives and duplicate copies
-*.zip
+*.zipproduction_check/macro-main/
+production_check/profile_out/
