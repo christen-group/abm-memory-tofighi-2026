@@ -34,6 +34,7 @@ macro-main/.venv/bin/python profile_macromodel.py --macro-main macro-main --step
 ## Output (in `profile_out/`)
 
 - `per_step.csv`: step, months, step time, retained history (MiB), `historic()` calls and payload handed out, resident memory
+- `retained_fields.csv`: retained history per agent type and field at the end, largest first
 - `historic_sites.csv`: every `historic()` call site with calls, payload handed out and longest history
 - `cprofile_top40.txt`, `profile.prof`: cProfile of the whole run
-- `summary.txt`
+- `summary.txt` (with Python and package versions)

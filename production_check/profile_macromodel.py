@@ -161,6 +161,32 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(rows)
 
+    # retained history per field at the end (largest first)
+    fields = []
+    for obj in gc.get_objects():
+        if issubclass(type(obj), TimeSeries):
+            owner = "unknown"
+            for d in gc.get_referrers(obj):
+                attrs = getattr(d, "__dict__", None)
+                if isinstance(attrs, dict) and not isinstance(d, type):  # owner object itself (inline attributes)
+                    key = next((k for k, v in attrs.items() if v is obj), None)
+                    if key is not None:
+                        owner = f"{type(d).__name__}.{key}"
+                        break
+                if isinstance(d, dict):
+                    key = next((k for k, v in d.items() if v is obj), None)
+                    holder = next((o for o in gc.get_referrers(d) if getattr(o, "__dict__", None) is d), None)
+                    if key is not None and holder is not None:
+                        owner = f"{type(holder).__name__}.{key}"
+                        break
+            for name, values in obj.dicts.items():
+                fields.append((owner, name, len(values), payload_bytes(values)))
+    with open(args.out / "retained_fields.csv", "w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["timeseries", "field", "values", "retained_mib"])
+        for owner, name, n, b in sorted(fields, key=lambda r: -r[3]):
+            writer.writerow([owner, name, n, b / 2**20])
+
     with open(args.out / "historic_sites.csv", "w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["call_site", "calls", "payload_handed_out_mib", "longest_history"])
@@ -175,6 +201,10 @@ def main() -> None:
 
     with open(args.out / "summary.txt", "w") as f:
         f.write(f"macro-main: {args.macro_main.resolve()}\n")
+        import platform
+        from importlib.metadata import version
+        f.write(f"python {platform.python_version()}, {platform.platform()}; "
+                + ", ".join(f"{p} {version(p)}" for p in ("numpy", "numba", "llvmlite", "pandas", "scipy")) + "\n")
         f.write(f"steps: {args.steps}, months per step: {months_per_step}, country: {args.country}, seed: {args.seed}\n")
         f.write(f"total run time (with profiler): {total_seconds:.2f} s\n")
         f.write(f"retained history at end: {rows[-1]['retained_history_mib']:.2f} MiB\n")
