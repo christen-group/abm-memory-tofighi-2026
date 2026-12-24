@@ -131,7 +131,11 @@ def main() -> None:
     parser.add_argument("--macro-main", type=Path, required=True, help="path to the macro-main clone")
     parser.add_argument("--steps", type=int, default=60)
     parser.add_argument("--country", default="FRA")
-    parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--seed", type=int, default=0, help="simulation seed")
+    parser.add_argument("--scale", type=int, default=10_000,
+                        help="real persons per synthetic agent (macro-main default 10000; smaller = more agents)")
+    parser.add_argument("--data-seed", type=int, default=0,
+                        help="seed for building the synthetic population (macro-main default: system time)")
     parser.add_argument("--out", type=Path, default=Path("profile_out"))
     parser.add_argument("--no-track-reads", dest="track_reads", action="store_false",
                         help="do not record read depths (plain lists, as in the model)")
@@ -149,7 +153,11 @@ def main() -> None:
 
     # --- data from the sample raw data shipped with the macromodel -------------
     sample = args.macro_main / "tests" / "test_macro_data" / "unit" / "sample_raw_data"
-    data_conf = default_data_configuration(countries=[args.country])
+    data_conf = default_data_configuration(
+        countries=[args.country],
+        scale=args.scale,
+        seed=args.data_seed,
+    )
     data_conf.prune_date = None
     data = DataWrapper.from_config(configuration=data_conf, raw_data_path=sample, single_hfcs_survey=True)
     months_per_step = getattr(data_conf, "time_unit", None)
@@ -327,7 +335,24 @@ def main() -> None:
         from importlib.metadata import version
         f.write(f"python {platform.python_version()}, {platform.platform()}; "
                 + ", ".join(f"{p} {version(p)}" for p in ("numpy", "numba", "llvmlite", "pandas", "scipy")) + "\n")
-        f.write(f"steps: {args.steps}, months per step: {months_per_step}, country: {args.country}, seed: {args.seed}\n")
+        f.write(f"steps: {args.steps}, months per step: {months_per_step}, country: {args.country}, seed: {args.seed}, "
+                f"scale: {args.scale}, data seed: {args.data_seed}\n")
+        pops = {}
+        try:
+            country = next(iter(simulation.countries.values()))
+            for name in ("individuals", "households", "firms", "banks"):
+                agent = getattr(country, name, None)
+                if agent is None:
+                    continue
+                n = max(getattr(agent, "n_transactors_buy", 0) or 0, getattr(agent, "n_transactors_sell", 0) or 0)
+                if not n and hasattr(agent, "ts"):
+                    n = max((len(raw(v)[-1]) for v in agent.ts.dicts.values()
+                             if len(raw(v)) and isinstance(raw(v)[-1], np.ndarray) and raw(v)[-1].ndim >= 1), default=None)
+                if n is not None:
+                    pops[name] = int(n)
+        except Exception as error:  # counts are informative only
+            pops["error"] = repr(error)
+        f.write(f"agents: {pops}\n")
         f.write(f"total run time (with profiler): {total_seconds:.2f} s\n")
         f.write(f"retained history at end: {rows[-1]['retained_history_mib']:.2f} MiB\n")
         f.write(f"historic() calls: {sum(s[0] for s in sites.values())}, "

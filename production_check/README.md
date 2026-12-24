@@ -34,6 +34,21 @@ macro-main/.venv/bin/python profile_macromodel.py --macro-main macro-main --step
 Read tracking (on by default) adds some overhead per step. For step times, run once more with
 `--no-track-reads --out profile_out_timing`.
 
+## Larger populations
+
+`--scale` sets how many real persons one synthetic agent represents (macro-main default
+10000; smaller means more agents). `--data-seed` fixes the random seed used to build the
+synthetic population (macro-main otherwise uses the system time, so repeated runs differ
+slightly). A sweep, without read tracking:
+
+```
+for s in 10000 5000 2000 1000 500 200 100; do
+  macro-main/.venv/bin/python profile_macromodel.py --macro-main macro-main --steps 60 --scale $s --no-track-reads --out scale_$s
+done
+```
+
+Memory grows with the population: at scale 1000 building the data alone needs more than 7 GB.
+
 ## Output (in `profile_out/`)
 
 - `per_step.csv`: step, months, step time, retained history (MiB), `historic()` calls and payload handed out, resident memory
