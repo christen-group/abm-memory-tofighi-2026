@@ -15,6 +15,14 @@ the article) on the sample data shipped with it, and records per time step:
 The model code is not changed: TimeSeries.historic is wrapped to count calls,
 and a pre-hook takes the measurements at the start of every step.
 
+With --track-reads (default), every history list is replaced by a sequence that
+records how far back it is read, through any access path (historic(), direct
+attribute access, indexing, slicing, iteration, conversion with np.array).
+initial() is recorded separately, because a rolling history keeps the initial
+value apart. The result, dependencies.csv, gives for each field the deepest
+lookback that any read reached; retention derived from it is the production
+counterpart of the rolling history in the article.
+
 Usage (from the folder that holds macro-main):
   uv run --project macro-main --with psutil python profile_macromodel.py \
       --macro-main macro-main --steps 60 --out profile_out
@@ -36,6 +44,8 @@ import sys
 import time
 from collections import defaultdict
 from pathlib import Path
+
+from collections.abc import MutableSequence
 
 import numpy as np
 
@@ -59,6 +69,63 @@ def payload_bytes(values) -> int:
     return total
 
 
+class TrackedHistory(MutableSequence):
+    """A history list that records the deepest lookback of every read."""
+
+    __slots__ = ("data", "record")
+
+    def __init__(self, data, record):
+        self.data = data
+        self.record = record  # dict: reads, max_lag, whole_reads
+
+    def _note(self, lag):
+        r = self.record
+        r["reads"] += 1
+        if lag > r["max_lag"]:
+            r["max_lag"] = lag
+        if lag >= len(self.data) - 1 and len(self.data) >= 10:
+            r["whole_reads"] += 1
+
+    def __len__(self):
+        return len(self.data)
+
+    def __getitem__(self, index):
+        n = len(self.data)
+        if isinstance(index, slice):
+            positions = range(*index.indices(n))
+            if len(positions):
+                self._note(n - 1 - min(positions))
+        else:
+            i = index + n if index < 0 else index
+            self._note(n - 1 - i)
+        return self.data[index]
+
+    def __iter__(self):
+        if self.data:
+            self._note(len(self.data) - 1)
+        return iter(self.data)
+
+    def __setitem__(self, index, value):
+        self.data[index] = value
+
+    def __delitem__(self, index):
+        del self.data[index]
+
+    def insert(self, index, value):
+        self.data.insert(index, value)
+
+    def append(self, value):
+        self.data.append(value)
+
+    def __repr__(self):
+        return repr(self.data)
+
+
+def raw(values):
+    """The underlying list, so that measuring does not count as a read."""
+    return values.data if isinstance(values, TrackedHistory) else values
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--macro-main", type=Path, required=True, help="path to the macro-main clone")
@@ -66,6 +133,8 @@ def main() -> None:
     parser.add_argument("--country", default="FRA")
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--out", type=Path, default=Path("profile_out"))
+    parser.add_argument("--no-track-reads", dest="track_reads", action="store_false",
+                        help="do not record read depths (plain lists, as in the model)")
     args = parser.parse_args()
 
     sys.path.insert(0, str(args.macro_main))
@@ -96,16 +165,39 @@ def main() -> None:
         values = original_historic(self, item)
         frame = sys._getframe(1)
         site = f"{Path(frame.f_code.co_filename).name}:{frame.f_lineno} {frame.f_code.co_name} [{item}]"
-        b = payload_bytes(values)
+        b = payload_bytes(raw(values))
         s = sites[site]
         s[0] += 1
         s[1] += b
-        s[2] = max(s[2], len(values))
+        s[2] = max(s[2], len(raw(values)))
         calls_per_step[state["step"]] += 1
         bytes_per_step[state["step"]] += b
         return values
 
     TimeSeries.historic = counted_historic
+
+    # --- read tracking ---------------------------------------------------------
+    records = {}  # (id of TimeSeries, field) -> record
+    initial_reads = defaultdict(int)
+
+    def record_for(ts_obj, field):
+        return records.setdefault((id(ts_obj), field), {"reads": 0, "max_lag": -1, "whole_reads": 0})
+
+    def wrap_all():
+        for obj in gc.get_objects():
+            if issubclass(type(obj), TimeSeries):
+                for field, values in list(obj.dicts.items()):
+                    if not isinstance(values, TrackedHistory):
+                        obj.dicts[field] = TrackedHistory(values, record_for(obj, field))
+
+    if args.track_reads:
+        original_initial = TimeSeries.initial
+
+        def tracked_initial(self, item):
+            initial_reads[(id(self), item)] += 1
+            return raw(self.dicts[item])[0]
+
+        TimeSeries.initial = tracked_initial
 
     # --- per-step measurements in a pre-hook -----------------------------------
     rows = []
@@ -118,11 +210,13 @@ def main() -> None:
             if issubclass(type(obj), TimeSeries):  # type(), not isinstance: weak proxies
                 n_series += 1
                 for values in obj.dicts.values():
-                    total += payload_bytes(values)
+                    total += payload_bytes(raw(values))
         return total, n_series
 
     def measure(simulation=None, year=None, month=None):
         now = time.perf_counter()
+        if args.track_reads:
+            wrap_all()  # also series created since the last step
         step = state["step"]
         retained, n_series = retained_history_bytes()
         rows.append({
@@ -146,6 +240,8 @@ def main() -> None:
     )
     simulation = Simulation.from_datawrapper(datawrapper=data, simulation_configuration=configuration)
     simulation.prehooks.append(measure)
+    if args.track_reads:
+        wrap_all()
 
     profiler = cProfile.Profile()
     t0 = time.perf_counter()
@@ -163,6 +259,7 @@ def main() -> None:
 
     # retained history per field at the end (largest first)
     fields = []
+    dependencies = []
     for obj in gc.get_objects():
         if issubclass(type(obj), TimeSeries):
             owner = "unknown"
@@ -180,12 +277,37 @@ def main() -> None:
                         owner = f"{type(holder).__name__}.{key}"
                         break
             for name, values in obj.dicts.items():
-                fields.append((owner, name, len(values), payload_bytes(values)))
+                plain = raw(values)
+                nbytes = payload_bytes(plain)
+                fields.append((owner, name, len(plain), nbytes))
+                if args.track_reads:
+                    r = records.get((id(obj), name), {"reads": 0, "max_lag": -1, "whole_reads": 0})
+                    n = len(plain)
+                    keep = max(2, r["max_lag"] + 1)  # current and previous, as in the article
+                    per_value = nbytes / n if n else 0.0
+                    dependencies.append({
+                        "timeseries": owner, "field": name, "values": n,
+                        "retained_mib": nbytes / 2**20,
+                        "reads": r["reads"], "deepest_lookback": r["max_lag"],
+                        "whole_history_reads": r["whole_reads"],
+                        "initial_reads": initial_reads.get((id(obj), name), 0),
+                        "read_via_historic": any(f"[{name}]" in site for site in sites),
+                        "values_needed": min(n, keep),
+                        "bounded_mib": min(n, keep) * per_value / 2**20,
+                    })
     with open(args.out / "retained_fields.csv", "w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["timeseries", "field", "values", "retained_mib"])
         for owner, name, n, b in sorted(fields, key=lambda r: -r[3]):
             writer.writerow([owner, name, n, b / 2**20])
+
+    if args.track_reads:
+        with open(args.out / "dependencies.csv", "w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=list(dependencies[0]))
+            writer.writeheader()
+            writer.writerows(sorted(dependencies, key=lambda d: -d["retained_mib"]))
+        bounded = sum(d["bounded_mib"] for d in dependencies)
+        whole = [d for d in dependencies if d["whole_history_reads"] > 0]
 
     with open(args.out / "historic_sites.csv", "w", newline="") as f:
         writer = csv.writer(f)
@@ -210,6 +332,10 @@ def main() -> None:
         f.write(f"retained history at end: {rows[-1]['retained_history_mib']:.2f} MiB\n")
         f.write(f"historic() calls: {sum(s[0] for s in sites.values())}, "
                 f"payload handed out: {sum(s[1] for s in sites.values()) / 2**20:.2f} MiB\n")
+        if args.track_reads:
+            f.write(f"read tracking: retention from deepest lookback (at least 2 values): {bounded:.2f} MiB; "
+                    f"fields read over their whole history: {len(whole)} "
+                    f"({sum(d['retained_mib'] for d in whole):.2f} MiB retained)\n")
     print((args.out / "summary.txt").read_text())
 
 

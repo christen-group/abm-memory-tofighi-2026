@@ -31,9 +31,13 @@ cd ..
 macro-main/.venv/bin/python profile_macromodel.py --macro-main macro-main --steps 60 --out profile_out
 ```
 
+Read tracking (on by default) adds some overhead per step. For step times, run once more with
+`--no-track-reads --out profile_out_timing`.
+
 ## Output (in `profile_out/`)
 
 - `per_step.csv`: step, months, step time, retained history (MiB), `historic()` calls and payload handed out, resident memory
+- `dependencies.csv`: for each field, the reads during the run and the deepest lookback any read reached (through any access path: `historic()`, attribute access, indexing, slicing, iteration); `initial()` counted separately; `values_needed` = max(2, deepest lookback + 1) and the retained payload that bounded retention would keep
 - `retained_fields.csv`: retained history per agent type and field at the end, largest first
 - `historic_sites.csv`: every `historic()` call site with calls, payload handed out and longest history
 - `cprofile_top40.txt`, `profile.prof`: cProfile of the whole run
