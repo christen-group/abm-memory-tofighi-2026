@@ -17,6 +17,7 @@ Cases
 Modes
   runtime   wall-clock time, no memory sampling
   memory    process resident memory sampled every 0.001 s (separate run)
+  traced    peak of the memory Python and NumPy allocate (tracemalloc; separate run)
 
 After the measured part, the archive is read back month by month and hashed,
 so that the runner can check that all output cases wrote identical histories.
@@ -32,6 +33,7 @@ import platform
 import shutil
 import sys
 import time
+import tracemalloc
 from pathlib import Path
 
 import numpy as np
@@ -131,7 +133,7 @@ def directory_bytes(directory: Path) -> int:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--case", required=True, choices=sorted(CASES))
-    parser.add_argument("--mode", required=True, choices=["runtime", "memory"])
+    parser.add_argument("--mode", required=True, choices=["runtime", "memory", "traced"])
     parser.add_argument("--months", type=int, default=240)
     parser.add_argument("--repetition", type=int, required=True)
     parser.add_argument("--archive-root", type=Path, required=True)
@@ -167,6 +169,11 @@ def main() -> None:
     if args.mode == "memory":
         monitor = PeakMemoryMonitor(process, interval_seconds=0.001)
         monitor.start()
+    traced_start = 0
+    if args.mode == "traced":
+        tracemalloc.start()
+        traced_start, _ = tracemalloc.get_traced_memory()
+        tracemalloc.reset_peak()
 
     model = create_model(
         config=config,
@@ -202,6 +209,11 @@ def main() -> None:
         output_seconds = time.perf_counter() - simulation_end
     end_to_end_seconds = time.perf_counter() - start
 
+    traced_peak = None
+    if args.mode == "traced":
+        _, peak = tracemalloc.get_traced_memory()
+        tracemalloc.stop()
+        traced_peak = (peak - traced_start) / MIB
     final_rss = process.memory_info().rss
     peak_rss = None
     if monitor is not None:
@@ -223,6 +235,7 @@ def main() -> None:
         "simulation_seconds": end_to_end_seconds - output_seconds,
         "peak_increase_mib": None if peak_rss is None else (peak_rss - reference_rss) / MIB,
         "final_increase_mib": (final_rss - reference_rss) / MIB,
+        "traced_peak_increase_mib": traced_peak,
         "retained_history_mib": retained_history / MIB,
         "archive_stored_dynamic_mib": None,
         "archive_directory_mib": None,

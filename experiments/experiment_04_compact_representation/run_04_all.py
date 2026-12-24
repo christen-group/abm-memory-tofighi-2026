@@ -135,6 +135,15 @@ def main() -> None:
         module_name,
         supports_force,
     ) in STEPS:
+        if module_name.endswith("run_04_analyse"):
+            # The measurement steps write to results/development/...; the analysis
+            # reads results/experiment_04_compact_representation/.
+            import shutil
+            shutil.copytree(
+                PROJECT_ROOT / "results" / "development" / "experiment_04_compact_representation",
+                PROJECT_ROOT / "results" / "experiment_04_compact_representation",
+                dirs_exist_ok=True,
+            )
         run_step(
             title=title,
             module_name=module_name,
