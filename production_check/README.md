@@ -15,7 +15,7 @@ git -C macro-main checkout 76ac000
 uv run --project macro-main --with psutil python profile_macromodel.py --macro-main macro-main --steps 60 --out profile_out
 ```
 
-With the default data configuration one time step is 4 months, so 60 steps are 240 months.
+The economic flows of the model are quarterly, so one time step is a quarter and 60 steps are 15 years.
 
 On an Intel Mac, `uv sync` fails: torch 2.6 and the locked numba/llvmlite have no builds
 for that platform. `requirements-macos-x86_64.txt` holds the locked versions with three

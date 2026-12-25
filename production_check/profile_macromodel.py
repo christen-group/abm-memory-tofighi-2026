@@ -27,8 +27,8 @@ Usage (from the folder that holds macro-main):
   uv run --project macro-main --with psutil python profile_macromodel.py \
       --macro-main macro-main --steps 60 --out profile_out
 
-With the default data configuration one time step is 4 months, so 60 steps are
-240 months, the longest duration in the article.
+The economic flows of the model are quarterly, so one time step is a quarter and
+60 steps are 15 years.
 """
 
 from __future__ import annotations
@@ -160,7 +160,7 @@ def main() -> None:
     )
     data_conf.prune_date = None
     data = DataWrapper.from_config(configuration=data_conf, raw_data_path=sample, single_hfcs_survey=True)
-    months_per_step = getattr(data_conf, "time_unit", None)
+    months_per_step = 3  # economic flows are quarterly; the calendar of macro-main itself advances by time_unit = 4 months
 
     # --- count historic() calls by call site and step --------------------------
     state = {"step": 0}

@@ -55,6 +55,9 @@ class Firms:
 
         self.wage_markup_scale = 0.05
 
+        # Demand relative to its initial level in the preceding month.
+        self.previous_demand_factor = 1.0
+
         self.states = {
             "firm_ids": firm_ids,
         }
@@ -205,9 +208,17 @@ class Firms:
             "desired_labour_inputs"
         )
 
+        # demand_factor is relative to the initial level of demand, so
+        # labour demand follows its change since the preceding month.
+        demand_change = (
+            demand_factor
+            / self.previous_demand_factor
+        )
+        self.previous_demand_factor = demand_factor
+
         new_desired_labour = (
             current_desired_labour
-            * demand_factor
+            * demand_change
             * self.inputs.firm_desired_labour_change(
                 month
             )
