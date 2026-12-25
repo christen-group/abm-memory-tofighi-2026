@@ -394,6 +394,8 @@ class MixedPrecisionFirms(
             "capital_stock",
             "used_capital",
             "capital_purchases",
+            "desired_labour_inputs",
+            "labour_inputs",
             "wage_markup",
         }
     )

@@ -6,6 +6,7 @@ Versions follow [Semantic Versioning](https://semver.org/). Each GitHub release 
 
 ### Fixed
 - Prototype: desired labour now follows the month-to-month change of demand. Before, demand relative to its *initial* level was multiplied in every month, so labour demand grew to about 10^38 within 240 months. Only `desired_labour_inputs` and `labour_inputs` are affected; the other nine dynamic fields agree with the previous version to a relative difference below 1e-14.
+- Mixed precision: `desired_labour_inputs` and `labour_inputs` are now stored as `float32` as well, because their values lie within its range after the correction. All 13 audited floating-point fields are `float32`.
 - Production check: one time step of the INET macromodel is a quarter, so 60 steps are 15 years (not 240 months).
 
 ## [1.0.0] – 2026-12

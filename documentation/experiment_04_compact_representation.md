@@ -48,6 +48,8 @@ The following fields were selected for `float32` storage:
 
 - `firms.capital_purchases`
 - `firms.capital_stock`
+- `firms.desired_labour_inputs`
+- `firms.labour_inputs`
 - `firms.used_capital`
 - `firms.wage_markup`
 - `households.consumption`
@@ -58,12 +60,9 @@ The following fields were selected for `float32` storage:
 - `individuals.employee_income`
 - `individuals.reservation_wage`
 
-The following fields remained `float64`:
+No floating-point field remained `float64`.
 
-- `firms.desired_labour_inputs`
-- `firms.labour_inputs`
-
-These two fields reached values of approximately \(10^{38}\), exceeding the finite range of `float32`.
+In version 1.0.0, the two labour fields remained `float64` because their values reached approximately \(10^{38}\). This was caused by an error in the update of labour demand, which is now corrected (see `CHANGELOG.md`). The measurements below were made with version 1.0.0.
 
 The implementation applied the dtype policy not only during initialization but also whenever a new value was appended to a rolling history. Explicit checks rejected non-finite values, overflow, and conversion of non-zero values to zero.
 

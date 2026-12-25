@@ -122,19 +122,17 @@ def assert_selected_dtypes(
         == np.dtype(np.float32)
     )
 
-    # These two fields exceeded the finite float32 range
-    # during the audit and must remain float64.
     assert (
         model.firms.ts.current(
             "desired_labour_inputs"
         ).dtype
-        == np.dtype(np.float64)
+        == np.dtype(np.float32)
     )
     assert (
         model.firms.ts.current(
             "labour_inputs"
         ).dtype
-        == np.dtype(np.float64)
+        == np.dtype(np.float32)
     )
 
     assert (

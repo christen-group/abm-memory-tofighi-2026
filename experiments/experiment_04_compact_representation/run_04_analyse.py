@@ -701,6 +701,8 @@ def main() -> None:
         "selected_float32_fields": [
             "firms.capital_purchases",
             "firms.capital_stock",
+            "firms.desired_labour_inputs",
+            "firms.labour_inputs",
             "firms.used_capital",
             "firms.wage_markup",
             "households.consumption",
@@ -711,10 +713,7 @@ def main() -> None:
             "individuals.employee_income",
             "individuals.reservation_wage",
         ],
-        "retained_float64_fields": [
-            "firms.desired_labour_inputs",
-            "firms.labour_inputs",
-        ],
+        "retained_float64_fields": [],
         "integer_policy": {
             "firms.capital_input_delays": "int8",
             "firms.states.firm_ids": "int32",
@@ -786,10 +785,9 @@ def main() -> None:
         "support for substantially larger simulations and negative sentinel "
         "values while halving their byte width relative to `int64`.",
         "",
-        "The mixed-precision implementation stored 11 audited fields as "
-        "`float32`. `firms.desired_labour_inputs` and `firms.labour_inputs` "
-        "remained `float64` because their observed values exceeded the finite "
-        "`float32` range.",
+        "The mixed-precision implementation stored all 13 audited "
+        "floating-point fields as `float32`, because every observed value lay "
+        "within the finite `float32` range.",
         "",
         "## Consolidated Results",
         "",
@@ -840,11 +838,6 @@ def main() -> None:
             "- Final average-reservation-wage relative error: "
             f"{float(final_aggregates['average_reservation_wage_relative_error']):.8g}."
         ),
-        "",
-        "The largest absolute errors occurred in the two labour fields that "
-        "remained float64. Their values grew to approximately 10^38, so the "
-        "relative trajectory error is the meaningful measure. Their divergence "
-        "was inherited from upstream float32 state rather than direct conversion.",
         "",
         "## Memory Interpretation",
         "",
