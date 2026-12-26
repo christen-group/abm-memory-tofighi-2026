@@ -6,14 +6,14 @@ Raw measurements, summaries and figures of the runs reported in the article. The
 
 | Folder | Content | Tables and figures in the article |
 |---|---|---|
-| `experiment_01_selective_history/` | Runtime, resident memory, materialised data | Tables 7–9 |
+| `experiment_01_selective_history/` | Runtime, resident memory, materialised data | Tables 3, 4 and 14 |
 | `experiment_02_rolling_history/` | Runtime, resident memory | Figure 2 |
-| `experiment_03_incremental_archival/` | Archive size, runtime, checkpoint intervals | Table 10, Figure 3 |
-| `experiment_04_compact_representation/` | Range audit, trajectories, memory, runtime | Tables 11 and 12 |
-| `experiment_05_equal_output/` | Runtime and memory at equal historical output | Table 13 |
-| `memory_traced/` | Peak allocated memory (tracemalloc) | Tables 8 and 11 |
-| `production_check/read_tracking/` | INET Oxford macromodel, deepest read per field, two population sizes | Table 14 |
-| `production_check/scale_sweep/` | INET Oxford macromodel, history and step time for six population sizes | Table 15 |
+| `experiment_03_incremental_archival/` | Archive size, runtime, checkpoint intervals | Table 5, Figure 3 |
+| `experiment_04_compact_representation/` | Range audit, trajectories, memory, runtime | Tables 6 and 15 |
+| `experiment_05_equal_output/` | Runtime and memory at equal historical output | Table 7 |
+| `memory_traced/` | Peak allocated memory (tracemalloc) | Tables 4 and 6 |
+| `production_check/read_tracking/` | INET Oxford macromodel, deepest read per field, two population sizes | Table 8 |
+| `production_check/scale_sweep/` | INET Oxford macromodel, history and step time for six population sizes | Table 9 |
 
 **Production check:** same machine, NumPy 2.3.5 and Numba 0.62.1. The read tracking was run on 26 December 2026, the scale sweep on 24 December 2026.
 
