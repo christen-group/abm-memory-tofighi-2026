@@ -9,3 +9,6 @@ dependencies = [
     "pandas",
     "pytest",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
