@@ -16,15 +16,15 @@
 
 | Implementation | Median s | Q1 s | Q3 s | IQR s | Change vs rolling | Speedup vs rolling |
 |---|---:|---:|---:|---:|---:|---:|
-| `rolling_history` | 0.299165 | 0.266382 | 0.344314 | 0.077932 | +0.00% | 1.000× |
-| `compact_integer` | 0.288241 | 0.266477 | 0.320027 | 0.053550 | -3.65% | 1.038× |
-| `mixed_precision` | 0.269257 | 0.245592 | 0.383387 | 0.137795 | -10.00% | 1.111× |
+| `rolling_history` | 0.201740 | 0.200468 | 0.202901 | 0.002434 | +0.00% | 1.000× |
+| `compact_integer` | 0.204236 | 0.203600 | 0.205531 | 0.001931 | +1.24% | 0.988× |
+| `mixed_precision` | 0.280433 | 0.280008 | 0.282255 | 0.002248 | +39.01% | 0.719× |
 
 ## Direct Variant Comparisons
 
-- Compact integers changed median simulation runtime by -3.65% relative to rolling history.
-- Mixed precision changed median simulation runtime by -10.00% relative to rolling history.
-- Mixed precision changed median simulation runtime by -6.59% relative to compact integers.
+- Compact integers changed median simulation runtime by +1.24% relative to rolling history.
+- Mixed precision changed median simulation runtime by +39.01% relative to rolling history.
+- Mixed precision changed median simulation runtime by +37.31% relative to compact integers.
 
 ## Interpretation Boundary
 

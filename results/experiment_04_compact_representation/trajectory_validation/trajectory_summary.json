@@ -21,16 +21,16 @@
   "final_aggregates": {
     "month": 240,
     "control_total_consumption": 100405809.30768546,
-    "candidate_total_consumption": 100405808.1256752,
+    "candidate_total_consumption": 100405808.19330215,
     "control_total_capital_stock": 1346789.8251317176,
     "candidate_total_capital_stock": 1346789.8259124756,
     "control_average_reservation_wage": 29624.63634674018,
-    "candidate_average_reservation_wage": 29624.636189941408,
-    "total_consumption_absolute_error": 1.1820102632045746,
-    "total_consumption_relative_error": 1.1772329423513732e-08,
+    "candidate_average_reservation_wage": 29624.63621875,
+    "total_consumption_absolute_error": 1.1143833100795746,
+    "total_consumption_relative_error": 1.1098793165091048e-08,
     "total_capital_stock_absolute_error": 0.0007807579822838306,
     "total_capital_stock_relative_error": 5.797177612382627e-10,
-    "average_reservation_wage_absolute_error": 0.0001567987710586749,
-    "average_reservation_wage_relative_error": 5.292850491848439e-09
+    "average_reservation_wage_absolute_error": 0.00012799017713405192,
+    "average_reservation_wage_relative_error": 4.320396565750102e-09
   }
 }

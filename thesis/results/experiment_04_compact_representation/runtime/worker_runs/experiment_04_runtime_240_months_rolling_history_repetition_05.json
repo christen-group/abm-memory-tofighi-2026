@@ -1,0 +1,28 @@
+{
+  "implementation": "rolling_history",
+  "scenario": "experiment_04_runtime_240_months",
+  "repetition": 5,
+  "households": 2000,
+  "individuals": 4000,
+  "firms": 500,
+  "industries": 10,
+  "months": 240,
+  "random_seed": 42,
+  "initialization_seconds": 0.006879399996250868,
+  "simulation_seconds": 1.9275553999468684,
+  "seconds_per_month": 0.008031480833111952,
+  "cpu_seconds": 0.90625,
+  "final_total_consumption": 100405809.30768546,
+  "final_total_capital_stock": 1346789.8251317176,
+  "final_average_reservation_wage": 29624.63634674018,
+  "environment": {
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "python_executable": "python.exe",
+    "numpy_version": "2.5.1",
+    "operating_system": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 20,
+    "physical_cpu_count": 14,
+    "total_memory_bytes": 16890978304
+  }
+}

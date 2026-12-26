@@ -1,0 +1,14 @@
+Experiment 5, equal historical output: 240 months, 10 repetitions
+started 2026-12-26 09:18:10, finished 2026-12-26 09:31:54
+Python 3.12.16, NumPy 2.5.5, macOS-26.7.5-x86_64-i386-64bit, 56 logical CPUs
+equal output across 4 output cases: YES (1 distinct digest(s), archived months [241])
+
+case                            end-to-end s  output s  RSS peak  traced peak  archive MiB  speedup traced ratio
+baseline_no_output                     3.345     0.000   2071.85       159.40         0.00     1.15         1.00
+rolling_no_output                      0.202     0.000     13.86         2.86         0.00    19.00        55.76
+baseline_export_at_end                 3.839     0.510   2072.87       159.40       122.44     1.00         1.00
+baseline_incremental_raw               3.999     0.554   2074.95       159.88       122.44     0.96         1.00
+rolling_incremental_raw                0.740     0.525     26.77         4.07       122.44     5.19        39.20
+rolling_incremental_delta12            7.636     7.421     41.69         6.34       103.08     0.50        25.15
+
+speedup and traced ratio: relative to baseline_export_at_end (same historical output); RSS peak: operating-system resident memory; traced peak: Python and NumPy allocations (tracemalloc)

@@ -1,0 +1,6 @@
+strategy,median_peak_memory_increase_mb,iqr_peak_memory_increase_mb,median_final_memory_increase_mb,median_retained_array_memory_mb,buffered_dynamic_memory_mb,buffered_snapshot_fraction
+No archive,3.87890625,0.2236328125,3.607421875,1.39617919921875,0.0,0.0
+Raw snapshots,5.919921875,0.5625,4.486328125,1.39617919921875,0.0,0.0
+Compressed snapshots,6.80859375,0.61328125,6.357421875,1.39617919921875,0.0,0.0
+Compressed XOR deltas,7.6953125,0.728515625,7.39453125,1.39617919921875,0.507354736328125,1.0
+Checkpointed XOR deltas,7.703125,0.455078125,6.583984375,1.39617919921875,0.507354736328125,1.0

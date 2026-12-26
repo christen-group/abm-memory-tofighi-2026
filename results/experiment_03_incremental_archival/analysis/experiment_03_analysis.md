@@ -15,29 +15,29 @@ the benchmark runners before these summaries were accepted.
 | Strategy | Stored dynamic history | Reduction vs raw |
 |---|---:|---:|
 | Raw snapshots | 122.272 MiB | 0.00% |
-| Compressed snapshots | 107.759 MiB | 11.87% |
-| Compressed XOR deltas | 102.534 MiB | 16.14% |
-| Checkpointed XOR deltas | 102.969 MiB | 15.79% |
+| Compressed snapshots | 107.728 MiB | 11.90% |
+| Compressed XOR deltas | 102.475 MiB | 16.19% |
+| Checkpointed XOR deltas | 102.912 MiB | 15.83% |
 
 Ordinary compression reduced stored dynamic history by
-11.87% relative to raw snapshots. Delta encoding
-reduced storage by 16.14% relative to raw snapshots, but
+11.90% relative to raw snapshots. Delta encoding
+reduced storage by 16.19% relative to raw snapshots, but
 its additional reduction beyond independently compressed snapshots was
-only 4.85%.
+only 4.88%.
 
 The main 12-month checkpoint strategy used
-0.424% more dynamic storage than pure
+0.426% more dynamic storage than pure
 delta encoding in the primary duration benchmark.
 
 ## 240-Month Runtime Results
 
 | Strategy | Median end-to-end time | Absolute overhead vs no archive |
 |---|---:|---:|
-| No archive | 0.277 s | 0.000 s |
-| Raw snapshots | 1.679 s | 1.401 s |
-| Compressed snapshots | 8.696 s | 8.419 s |
-| Compressed XOR deltas | 13.448 s | 13.171 s |
-| Checkpointed XOR deltas | 13.360 s | 13.082 s |
+| No archive | 0.204 s | 0.000 s |
+| Raw snapshots | 0.774 s | 0.570 s |
+| Compressed snapshots | 4.583 s | 4.379 s |
+| Compressed XOR deltas | 8.001 s | 7.797 s |
+| Checkpointed XOR deltas | 7.730 s | 7.526 s |
 
 Raw snapshots were the least expensive archival strategy. Compression
 and delta encoding exchanged additional execution time for smaller
@@ -50,10 +50,10 @@ seconds provide the clearer practical comparison.
 ## Reconstruction Results
 
 At 240 months, pure delta single-month access required
-2.238 seconds, while the 12-month checkpointed
-strategy required 0.133 seconds. The
+0.380 seconds, while the 12-month checkpointed
+strategy required 0.019 seconds. The
 checkpointed strategy was therefore approximately
-16.79 times faster for the selected late historical
+20.00 times faster for the selected late historical
 month.
 
 Efficient full sequential reconstruction reads every archive entry
@@ -64,11 +64,11 @@ random access rather than full sequential reconstruction.
 
 | Strategy | Peak RSS increase | Retained rolling arrays | Explicit archive buffer |
 |---|---:|---:|---:|
-| No archive | 3.879 MiB | 1.396 MiB | 0.000 MiB |
-| Raw snapshots | 5.920 MiB | 1.396 MiB | 0.000 MiB |
-| Compressed snapshots | 6.809 MiB | 1.396 MiB | 0.000 MiB |
-| Compressed XOR deltas | 7.695 MiB | 1.396 MiB | 0.507 MiB |
-| Checkpointed XOR deltas | 7.703 MiB | 1.396 MiB | 0.507 MiB |
+| No archive | 14.471 MiB | 1.396 MiB | 0.000 MiB |
+| Raw snapshots | 50.318 MiB | 1.396 MiB | 0.000 MiB |
+| Compressed snapshots | 35.994 MiB | 1.396 MiB | 0.000 MiB |
+| Compressed XOR deltas | 48.543 MiB | 1.396 MiB | 0.507 MiB |
+| Checkpointed XOR deltas | 44.408 MiB | 1.396 MiB | 0.507 MiB |
 
 Every strategy retained the same bounded rolling-history arrays. Raw and
 compressed snapshots retained no previous dynamic snapshot. Both delta
@@ -88,9 +88,9 @@ provide the clearer architectural measure.
 ## Checkpoint Trade-Off
 
 For the focused checkpoint sweep, the 12-month interval increased
-storage by 0.424%
+storage by 0.426%
 relative to pure delta and improved late single-month access by
-11.41 times.
+19.66 times.
 
 More frequent checkpoints improved random access further but increased
 storage. Less frequent checkpoints approached pure-delta storage but

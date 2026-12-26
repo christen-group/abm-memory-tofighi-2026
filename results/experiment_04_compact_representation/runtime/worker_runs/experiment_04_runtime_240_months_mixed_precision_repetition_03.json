@@ -8,21 +8,21 @@
   "industries": 10,
   "months": 240,
   "random_seed": 42,
-  "initialization_seconds": 0.005941999959759414,
-  "simulation_seconds": 0.45902780001051724,
-  "seconds_per_month": 0.0019126158333771552,
-  "cpu_seconds": 0.46875,
+  "initialization_seconds": 0.002435595990391448,
+  "simulation_seconds": 0.28061092700227164,
+  "seconds_per_month": 0.0011692121958427986,
+  "cpu_seconds": 0.28064234799999993,
   "final_total_consumption": 100405808.0,
   "final_total_capital_stock": 1346789.75,
   "final_average_reservation_wage": 29624.63671875,
   "environment": {
-    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
-    "python_executable": "python.exe",
-    "numpy_version": "2.5.1",
-    "operating_system": "Windows-11-10.0.26200-SP0",
-    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
-    "logical_cpu_count": 20,
-    "physical_cpu_count": 14,
-    "total_memory_bytes": 16890978304
+    "python_version": "3.12.16 (main, Dec 15 2026, 20:34:55) [Clang 23.1.3 ]",
+    "python_executable": ".venv/bin/python",
+    "numpy_version": "2.5.5",
+    "operating_system": "macOS-26.7.5-x86_64-i386-64bit",
+    "processor": "i386",
+    "logical_cpu_count": 56,
+    "physical_cpu_count": 28,
+    "total_memory_bytes": 1649267441664
   }
 }

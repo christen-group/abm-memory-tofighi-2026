@@ -1,0 +1,7 @@
+macro-main: production_check/macro-main
+python 3.12.16, macOS-26.7.5-x86_64-i386-64bit; numpy 2.3.5, numba 0.62.1, llvmlite 0.45.1, pandas 3.0.2, scipy 1.17.1
+steps: 60, months per step: 4, country: FRA, seed: 0, scale: 1000, data seed: 0
+agents: {'individuals': 63938, 'households': 28803, 'firms': 18, 'banks': 2}
+total run time (with profiler): 52.22 s
+retained history at end: 5885.42 MiB
+historic() calls: 1680, payload handed out: 1301.77 MiB

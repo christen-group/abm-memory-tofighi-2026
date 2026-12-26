@@ -339,17 +339,10 @@ def main() -> None:
                 f"scale: {args.scale}, data seed: {args.data_seed}\n")
         pops = {}
         try:
-            country = next(iter(simulation.countries.values()))
-            for name in ("individuals", "households", "firms", "banks"):
-                agent = getattr(country, name, None)
-                if agent is None:
-                    continue
-                n = max(getattr(agent, "n_transactors_buy", 0) or 0, getattr(agent, "n_transactors_sell", 0) or 0)
-                if not n and hasattr(agent, "ts"):
-                    n = max((len(raw(v)[-1]) for v in agent.ts.dicts.values()
-                             if len(raw(v)) and isinstance(raw(v)[-1], np.ndarray) and raw(v)[-1].ndim >= 1), default=None)
-                if n is not None:
-                    pops[name] = int(n)
+            synthetic = data.synthetic_countries[args.country]
+            pops = {"individuals": len(synthetic.population.individual_data),
+                    "households": len(synthetic.population.household_data),
+                    "firms": len(synthetic.firms.firm_data), "banks": len(synthetic.banks.bank_data)}
         except Exception as error:  # counts are informative only
             pops["error"] = repr(error)
         f.write(f"agents: {pops}\n")

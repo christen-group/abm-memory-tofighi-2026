@@ -175,6 +175,7 @@ def main() -> None:
     )
     print(
         PROJECT_ROOT
+        / "thesis"
         / "documentation"
         / "experiment_04_compact_representation.md"
     )

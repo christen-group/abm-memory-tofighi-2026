@@ -45,15 +45,15 @@
       "implementation": "mixed_precision",
       "month": 240,
       "array_count": 57,
-      "total_bytes": 1096050,
+      "total_bytes": 1068050,
       "static_arrays": 9,
       "static_bytes": 70050,
       "permanent_initial_arrays": 11,
-      "permanent_initial_bytes": 270000,
+      "permanent_initial_bytes": 266000,
       "working_history_arrays": 37,
-      "working_history_bytes": 756000,
-      "saving_vs_rolling_percent": 48.5943831607384,
-      "saving_vs_compact_integer_percent": 47.155137915905286
+      "working_history_bytes": 732000,
+      "saving_vs_rolling_percent": 49.90760543298814,
+      "saving_vs_compact_integer_percent": 48.50512754991345
     }
   ]
 }

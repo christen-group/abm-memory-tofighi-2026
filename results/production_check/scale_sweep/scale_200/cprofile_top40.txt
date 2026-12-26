@@ -1,0 +1,48 @@
+         105799401 function calls (105341622 primitive calls) in 225.895 seconds
+
+   Ordered by: cumulative time
+   List reduced from 3933 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000  225.906  225.906 production_check/macro-main/macromodel/simulation.py:400(run)
+       60    0.010    0.000  225.905    3.765 production_check/macro-main/macromodel/simulation.py:284(iterate)
+       60    0.001    0.000   84.195    1.403 production_check/macro-main/macromodel/markets/goods_market/goods_market.py:238(clear)
+       60    0.007    0.000   84.195    1.403 production_check/macro-main/macromodel/markets/goods_market/func/clearing.py:532(clear)
+      300    0.016    0.000   80.267    0.268 production_check/macro-main/macromodel/markets/goods_market/func/clearing.py:653(perform_clearing)
+      300   68.341    0.228   69.011    0.230 production_check/macro-main/macromodel/markets/goods_market/func/lib_water_bucket.py:485(clear_water_bucket)
+       60    0.001    0.000   33.771    0.563 production_check/macro-main/macromodel/simulation.py:253(run_prehooks)
+       60    0.002    0.000   33.769    0.563 production_check/profile_macromodel.py:224(measure)
+       60   20.582    0.343   33.761    0.563 production_check/profile_macromodel.py:215(retained_history_bytes)
+       60    0.000    0.000   27.192    0.453 production_check/macro-main/macromodel/markets/goods_market/goods_market.py:256(record)
+       60    0.001    0.000   27.192    0.453 production_check/macro-main/macromodel/markets/goods_market/func/clearing.py:257(record)
+      240   27.170    0.113   27.191    0.113 production_check/macro-main/macromodel/agents/agent/agent.py:239(record)
+       60    0.000    0.000   20.439    0.341 production_check/macro-main/macromodel/rest_of_the_world/rest_of_the_world.py:404(update_planning_metrics)
+       60    0.001    0.000   20.438    0.341 production_check/macro-main/macromodel/rest_of_the_world/rest_of_the_world.py:381(prepare_goods_market_clearing)
+       60   13.076    0.218   20.405    0.340 production_check/macro-main/macromodel/rest_of_the_world/rest_of_the_world.py:250(prepare_buying_goods)
+       60    0.100    0.002   19.905    0.332 production_check/macro-main/macromodel/country/country.py:970(update_realised_metrics)
+      480   14.171    0.030   19.843    0.041 production_check/macro-main/macromodel/markets/goods_market/func/lib_pro_rata.py:180(collect_buyer_info)
+    68875   14.625    0.000   14.625    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+       60    0.001    0.000   14.353    0.239 production_check/macro-main/macromodel/country/country.py:538(clear_labour_market)
+       60    5.456    0.091   14.351    0.239 production_check/macro-main/macromodel/markets/labour_market/labour_market.py:193(clear)
+    40804    0.046    0.000   13.847    0.000 {method 'sum' of 'numpy.ndarray' objects}
+    40804    0.025    0.000   13.801    0.000 production_check/macro-main/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:49(_sum)
+       60    0.019    0.000   10.267    0.171 production_check/macro-main/macromodel/country/country.py:552(update_planning_metrics)
+       60    1.811    0.030    8.735    0.146 production_check/macro-main/macromodel/markets/labour_market/func/clearing.py:891(clear)
+ 74693796    8.151    0.000    8.167    0.000 {built-in method builtins.issubclass}
+       20    0.000    0.000    6.810    0.341 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:344(_compile_for_args)
+   202/20    0.003    0.000    6.806    0.340 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:862(compile)
+     48/8    0.000    0.000    6.643    0.830 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:79(compile)
+     48/8    0.000    0.000    6.643    0.830 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:86(_compile_cached)
+     48/8    0.002    0.000    6.643    0.830 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:101(_compile_core)
+     48/8    0.000    0.000    6.641    0.830 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:713(compile_extra)
+     64/8    0.001    0.000    6.635    0.829 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:433(compile_extra)
+     64/8    0.000    0.000    6.630    0.829 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:500(_compile_bytecode)
+     64/8    0.001    0.000    6.630    0.829 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:456(_compile_core)
+     64/8    0.005    0.000    6.625    0.828 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_machinery.py:342(run)
+ 2064/236    0.009    0.000    6.624    0.028 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_lock.py:32(_acquire_compile_lock)
+ 1728/216    0.046    0.000    6.619    0.031 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_machinery.py:267(_runPass)
+ 5184/648    0.006    0.000    6.590    0.010 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_machinery.py:271(check)
+     2520    5.464    0.002    6.403    0.003 production_check/macro-main/.venv/lib/python3.12/site-packages/numpy/_core/shape_base.py:380(stack)
+       60    0.002    0.000    6.290    0.105 production_check/macro-main/macromodel/markets/goods_market/goods_market.py:211(prepare)
+
+

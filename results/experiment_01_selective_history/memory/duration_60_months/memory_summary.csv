@@ -1,3 +1,3 @@
 implementation,scenario,repetitions,months,median_peak_memory_increase_mb,q1_peak_memory_increase_mb,q3_peak_memory_increase_mb,iqr_peak_memory_increase_mb,minimum_peak_memory_increase_mb,maximum_peak_memory_increase_mb,median_final_memory_increase_mb,median_retained_array_memory_mb
-baseline,duration_60_months,10,60,36.669921875,34.435546875,37.8388671875,3.4033203125,32.515625,39.1484375,32.3984375,30.948638916015625
-selective_history,duration_60_months,10,60,36.236328125,35.1865234375,37.8876953125,2.701171875,32.1953125,39.0703125,32.185546875,30.948638916015625
+baseline,duration_60_months,10,60,156.482421875,147.9453125,168.1826171875,20.2373046875,138.71484375,177.08984375,156.482421875,30.948638916015625
+selective_history,duration_60_months,10,60,173.365234375,167.0654296875,177.375,10.3095703125,160.03125,181.32421875,173.359375,30.948638916015625

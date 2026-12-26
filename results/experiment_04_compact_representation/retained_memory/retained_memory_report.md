@@ -15,13 +15,13 @@
 |---|---:|---:|---:|---:|---:|
 | `rolling_history` | 0.1299 | 0.5074 | 1.3962 | 2.0334 | 0.00% |
 | `compact_integer` | 0.0745 | 0.5074 | 1.3962 | 1.9780 | 2.72% |
-| `mixed_precision` | 0.0668 | 0.2575 | 0.7210 | 1.0453 | 48.59% |
+| `mixed_precision` | 0.0668 | 0.2537 | 0.6981 | 1.0186 | 49.91% |
 
 ## Main Comparisons
 
 - Compact integer representation reduced the final retained payload by 2.72% relative to rolling history.
-- Mixed precision reduced the final retained payload by 48.59% relative to rolling history.
-- Mixed precision provided an additional reduction of 47.16% relative to compact integers alone.
+- Mixed precision reduced the final retained payload by 49.91% relative to rolling history.
+- Mixed precision provided an additional reduction of 48.51% relative to compact integers alone.
 
 ## Largest Field-Level Reductions
 

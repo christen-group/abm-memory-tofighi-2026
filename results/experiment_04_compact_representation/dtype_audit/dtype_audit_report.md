@@ -15,7 +15,7 @@
 | Category | Fields | Source bytes per snapshot | Candidate bytes per snapshot | Estimated saving |
 |---|---:|---:|---:|---:|
 | Static | 9 | 136,160 | 41,050 | 69.85% |
-| Dynamic | 11 | 532,000 | 270,000 | 49.25% |
+| Dynamic | 11 | 532,000 | 266,000 | 50.00% |
 
 The candidate representation is a theoretical upper-bound audit. Integer recommendations are based on observed ranges while preserving the signedness of signed source fields. Float fields are marked only as float32 candidates; they still require trajectory-level numerical validation before conversion.
 
@@ -24,7 +24,7 @@ The candidate representation is a theoretical upper-bound audit. Integer recomme
 - Integer fields audited: 7
 - Integer fields with a narrower observed-range candidate: 6
 - Float fields audited: 13
-- Float32 range-compatible candidate fields: 11
+- Float32 range-compatible candidate fields: 13
 
 ## Largest Estimated Per-Snapshot Savings
 
@@ -44,7 +44,7 @@ The candidate representation is a theoretical upper-bound audit. Integer recomme
 | dynamic | `households.income` | `<f8` | `float32_candidate` | 16,000 | 8,000 | 50.00% |
 | static | `households.states.saving_rates` | `<f8` | `float32_candidate` | 16,000 | 8,000 | 50.00% |
 | static | `firms.states.firm_ids` | `<i8` | `int16` | 4,000 | 1,000 | 75.00% |
-| dynamic | `firms.wage_markup` | `<f8` | `float32_candidate` | 4,000 | 2,000 | 50.00% |
+| dynamic | `firms.desired_labour_inputs` | `<f8` | `float32_candidate` | 4,000 | 2,000 | 50.00% |
 
 ## Highest Observed Float32 Cast Errors
 
@@ -58,7 +58,9 @@ The candidate representation is a theoretical upper-bound audit. Integer recomme
 | dynamic | `firms.capital_purchases` | 4.76836e-07 | 5.95448e-08 | 0 |
 | dynamic | `individuals.employee_income` | 0.00195311 | 5.95434e-08 | 0 |
 | dynamic | `individuals.reservation_wage` | 0.00195311 | 5.95434e-08 | 0 |
+| dynamic | `firms.desired_labour_inputs` | 7.62929e-06 | 5.94888e-08 | 0 |
 | dynamic | `firms.wage_markup` | 4.65657e-10 | 5.94375e-08 | 0 |
+| dynamic | `firms.labour_inputs` | 7.62934e-06 | 5.94325e-08 | 0 |
 | static | `households.states.saving_rates` | 7.44999e-09 | 5.83033e-08 | 0 |
 | static | `households.states.consumption_weights` | 3.66252e-09 | 3.77041e-08 | 0 |
 

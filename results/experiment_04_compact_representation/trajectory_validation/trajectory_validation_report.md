@@ -21,7 +21,7 @@
 | Category | Control bytes | Candidate bytes | Saving |
 |---|---:|---:|---:|
 | Static | 78,090 | 70,050 | 10.30% |
-| Dynamic | 532,000 | 270,000 | 49.25% |
+| Dynamic | 532,000 | 266,000 | 50.00% |
 
 These figures describe one captured current state. They do not yet include the different field-specific rolling-history lengths.
 
@@ -34,35 +34,35 @@ These figures describe one captured current state. They do not yet include the d
 
 | Field | Maximum absolute error | Maximum relative L2 error | Failed months |
 |---|---:|---:|---:|
-| `firms.desired_labour_inputs` | 4.2482799e+33 | 5.406087e-06 | 0 |
-| `firms.labour_inputs` | 3.9688568e+33 | 5.406087e-06 | 0 |
-| `households.income` | 0.079266035 | 2.9387579e-07 | 0 |
-| `individuals.employee_income` | 0.058893607 | 3.9345182e-07 | 0 |
-| `individuals.reservation_wage` | 0.058893607 | 3.934305e-07 | 0 |
-| `households.consumption` | 0.0090637957 | 2.9779605e-07 | 0 |
-| `households.target_consumption` | 0.0090637957 | 2.9779605e-07 | 0 |
-| `firms.capital_stock` | 0.00029155347 | 1.8460758e-07 | 0 |
+| `households.income` | 0.097857157 | 2.9708903e-07 | 0 |
+| `individuals.employee_income` | 0.070121889 | 3.9483481e-07 | 0 |
+| `individuals.reservation_wage` | 0.070121889 | 3.9481342e-07 | 0 |
+| `households.consumption` | 0.011344613 | 3.0176048e-07 | 0 |
+| `households.target_consumption` | 0.011344613 | 3.0176048e-07 | 0 |
+| `firms.capital_stock` | 0.00029155347 | 1.8461824e-07 | 0 |
+| `firms.desired_labour_inputs` | 0.00017799671 | 4.5621865e-07 | 0 |
+| `firms.labour_inputs` | 0.00017620708 | 4.5715402e-07 | 0 |
 
 ## Largest Relative Trajectory Deviations
 
 | Field | Maximum relative L2 error | Maximum relative element error | First failed month |
 |---|---:|---:|---:|
-| `firms.labour_inputs` | 5.406087e-06 | 5.406087e-06 | — |
-| `firms.desired_labour_inputs` | 5.406087e-06 | 5.406087e-06 | — |
-| `individuals.employee_income` | 3.9345182e-07 | 1.5628033e-06 | — |
-| `individuals.reservation_wage` | 3.934305e-07 | 1.5628033e-06 | — |
-| `households.consumption` | 2.9779605e-07 | 1.4205579e-06 | — |
-| `households.target_consumption` | 2.9779605e-07 | 1.4205579e-06 | — |
-| `households.income` | 2.9387579e-07 | 1.3575703e-06 | — |
-| `firms.capital_purchases` | 1.9164047e-07 | 2.4733865e-07 | — |
+| `firms.labour_inputs` | 4.5715402e-07 | 1.7349122e-06 | — |
+| `firms.desired_labour_inputs` | 4.5621865e-07 | 1.7147018e-06 | — |
+| `individuals.employee_income` | 3.9483481e-07 | 1.5628033e-06 | — |
+| `individuals.reservation_wage` | 3.9481342e-07 | 1.5628033e-06 | — |
+| `households.consumption` | 3.0176048e-07 | 1.4205579e-06 | — |
+| `households.target_consumption` | 3.0176048e-07 | 1.4205579e-06 | — |
+| `households.income` | 2.9708903e-07 | 1.3575703e-06 | — |
+| `firms.wage_markup` | 1.9616375e-07 | 4.1452721e-06 | — |
 
 ## Final Aggregates at Month 240
 
 | Output | Control | Candidate | Absolute error | Relative error |
 |---|---:|---:|---:|---:|
-| Total consumption | 100405809.3 | 100405808.1 | 1.1820103 | 1.1772329e-08 |
+| Total consumption | 100405809.3 | 100405808.2 | 1.1143833 | 1.1098793e-08 |
 | Total capital stock | 1346789.825 | 1346789.826 | 0.00078075798 | 5.7971776e-10 |
-| Average reservation wage | 29624.63635 | 29624.63619 | 0.00015679877 | 5.2928505e-09 |
+| Average reservation wage | 29624.63635 | 29624.63622 | 0.00012799018 | 4.3203966e-09 |
 
 ## Interpretation Boundary
 

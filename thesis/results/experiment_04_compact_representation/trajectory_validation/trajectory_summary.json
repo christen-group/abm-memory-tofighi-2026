@@ -1,0 +1,36 @@
+{
+  "configuration": {
+    "n_households": 2000,
+    "n_individuals": 4000,
+    "n_firms": 500,
+    "n_industries": 10,
+    "n_months": 240,
+    "consumption_window": 3,
+    "wage_markup_window": 6,
+    "reservation_wage_window": 6,
+    "unemployment_benefit": 1200.0,
+    "random_seed": 42
+  },
+  "control_implementation": "compact_integer",
+  "candidate_implementation": "mixed_precision",
+  "diagnostic_rtol": 1e-05,
+  "diagnostic_atol": 0.001,
+  "dynamic_fields": 11,
+  "dynamic_fields_with_diagnostic_failures": 0,
+  "dynamic_fields_with_nonfinite_issues": 0,
+  "final_aggregates": {
+    "month": 240,
+    "control_total_consumption": 100405809.30768546,
+    "candidate_total_consumption": 100405808.1256752,
+    "control_total_capital_stock": 1346789.8251317176,
+    "candidate_total_capital_stock": 1346789.8259124756,
+    "control_average_reservation_wage": 29624.63634674018,
+    "candidate_average_reservation_wage": 29624.636189941408,
+    "total_consumption_absolute_error": 1.1820102632045746,
+    "total_consumption_relative_error": 1.1772329423513732e-08,
+    "total_capital_stock_absolute_error": 0.0007807579822838306,
+    "total_capital_stock_relative_error": 5.797177612382627e-10,
+    "average_reservation_wage_absolute_error": 0.0001567987710586749,
+    "average_reservation_wage_relative_error": 5.292850491848439e-09
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "implementation": "mixed_precision",
+  "scenario": "experiment_04_process_memory_240_months",
+  "repetition": 4,
+  "households": 2000,
+  "individuals": 4000,
+  "firms": 500,
+  "industries": 10,
+  "months": 240,
+  "random_seed": 42,
+  "baseline_process_memory_bytes": 38846464,
+  "peak_process_memory_bytes": 41304064,
+  "final_process_memory_bytes": 41308160,
+  "peak_memory_increase_mb": 2.34375,
+  "final_memory_increase_mb": 2.34765625,
+  "retained_array_memory_mb": 0.720977783203125,
+  "final_total_consumption": 100405808.0,
+  "final_total_capital_stock": 1346789.75,
+  "final_average_reservation_wage": 29624.63671875,
+  "environment": {
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "python_executable": "python.exe",
+    "numpy_version": "2.5.1",
+    "operating_system": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 20,
+    "physical_cpu_count": 14,
+    "total_memory_bytes": 16890978304
+  }
+}

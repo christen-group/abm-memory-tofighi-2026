@@ -1,0 +1,20 @@
+Traced allocation peaks (tracemalloc), 5 repetitions
+
+history_strategies         12 months  baseline           peak      8.62 MiB [8.62, 8.62]  retained     6.60 MiB
+history_strategies         12 months  selective_history  peak      8.62 MiB [8.62, 8.62]  retained     6.60 MiB
+history_strategies         12 months  rolling_history    peak      2.85 MiB [2.85, 2.85]  retained     1.40 MiB
+history_strategies         24 months  baseline           peak     16.56 MiB [16.56, 16.56]  retained    12.68 MiB
+history_strategies         24 months  selective_history  peak     16.56 MiB [16.56, 16.56]  retained    12.68 MiB
+history_strategies         24 months  rolling_history    peak      2.85 MiB [2.85, 2.85]  retained     1.40 MiB
+history_strategies         60 months  baseline           peak     40.37 MiB [40.37, 40.37]  retained    30.95 MiB
+history_strategies         60 months  selective_history  peak     40.37 MiB [40.37, 40.37]  retained    30.95 MiB
+history_strategies         60 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+history_strategies        120 months  baseline           peak     80.05 MiB [80.05, 80.05]  retained    61.39 MiB
+history_strategies        120 months  selective_history  peak     80.05 MiB [80.05, 80.05]  retained    61.39 MiB
+history_strategies        120 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+history_strategies        240 months  baseline           peak    159.40 MiB [159.40, 159.40]  retained   122.27 MiB
+history_strategies        240 months  selective_history  peak    159.40 MiB [159.40, 159.40]  retained   122.27 MiB
+history_strategies        240 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+compact_representation    240 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+compact_representation    240 months  compact_integer    peak      2.80 MiB [2.80, 2.80]  retained     1.40 MiB
+compact_representation    240 months  mixed_precision    peak      1.47 MiB [1.47, 1.47]  retained     0.70 MiB

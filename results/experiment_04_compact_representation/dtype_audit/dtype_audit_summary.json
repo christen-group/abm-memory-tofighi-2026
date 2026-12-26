@@ -22,18 +22,17 @@
     "dynamic": {
       "field_count": 11,
       "source_bytes_per_snapshot": 532000,
-      "candidate_bytes_per_snapshot": 270000,
-      "estimated_saving_bytes_per_snapshot": 262000,
-      "estimated_saving_percent": 49.24812030075188
+      "candidate_bytes_per_snapshot": 266000,
+      "estimated_saving_bytes_per_snapshot": 266000,
+      "estimated_saving_percent": 50.0
     }
   },
   "candidate_field_counts": {
-    "float32_candidate": 11,
-    "float64": 2,
+    "float32_candidate": 13,
     "int8": 2,
     "int16": 5
   },
-  "float32_candidate_count": 11,
+  "float32_candidate_count": 13,
   "float32_candidates_by_cast_error": [
     {
       "category": "dynamic",
@@ -49,7 +48,7 @@
       "field_name": "households.consumption",
       "maximum_absolute": 12709.175538384037,
       "minimum_nonzero_absolute": 61.550045604413434,
-      "float32_max_absolute_error": 0.00048826547208591364,
+      "float32_max_absolute_error": 0.00048826547026692424,
       "float32_max_relative_error": 5.9552972266771017e-08,
       "float32_underflow_count": 0
     },
@@ -58,7 +57,7 @@
       "field_name": "households.target_consumption",
       "maximum_absolute": 12709.175538384037,
       "minimum_nonzero_absolute": 61.550045604413434,
-      "float32_max_absolute_error": 0.00048826547208591364,
+      "float32_max_absolute_error": 0.00048826547026692424,
       "float32_max_relative_error": 5.9552972266771017e-08,
       "float32_underflow_count": 0
     },
@@ -76,8 +75,8 @@
       "field_name": "households.income",
       "maximum_absolute": 106800.78373212181,
       "minimum_nonzero_absolute": 1200.0,
-      "float32_max_absolute_error": 0.0039054834778653458,
-      "float32_max_relative_error": 5.9548800305489396e-08,
+      "float32_max_absolute_error": 0.0039054834633134305,
+      "float32_max_relative_error": 5.954880008345085e-08,
       "float32_underflow_count": 0
     },
     {
@@ -92,7 +91,7 @@
     {
       "category": "dynamic",
       "field_name": "individuals.employee_income",
-      "maximum_absolute": 60251.66314380257,
+      "maximum_absolute": 60251.66314380254,
       "minimum_nonzero_absolute": 3000.238414819819,
       "float32_max_absolute_error": 0.001953105856955517,
       "float32_max_relative_error": 5.9543355705141075e-08,
@@ -101,7 +100,7 @@
     {
       "category": "dynamic",
       "field_name": "individuals.reservation_wage",
-      "maximum_absolute": 60251.66314380257,
+      "maximum_absolute": 60251.66314380254,
       "minimum_nonzero_absolute": 1200.0,
       "float32_max_absolute_error": 0.001953105856955517,
       "float32_max_relative_error": 5.9543355705141075e-08,
@@ -109,11 +108,29 @@
     },
     {
       "category": "dynamic",
+      "field_name": "firms.desired_labour_inputs",
+      "maximum_absolute": 223.75311276830752,
+      "minimum_nonzero_absolute": 19.783301638156033,
+      "float32_max_absolute_error": 7.629287097188353e-06,
+      "float32_max_relative_error": 5.948880534448501e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
       "field_name": "firms.wage_markup",
-      "maximum_absolute": 0.011433450144175827,
+      "maximum_absolute": 0.011433450144175825,
       "minimum_nonzero_absolute": 0.00013466095553955537,
       "float32_max_absolute_error": 4.6565655151264984e-10,
-      "float32_max_relative_error": 5.943753867872927e-08,
+      "float32_max_relative_error": 5.943753890042038e-08,
+      "float32_underflow_count": 0
+    },
+    {
+      "category": "dynamic",
+      "field_name": "firms.labour_inputs",
+      "maximum_absolute": 220.26279066135083,
+      "minimum_nonzero_absolute": 15.304941400816098,
+      "float32_max_absolute_error": 7.629344850101916e-06,
+      "float32_max_relative_error": 5.9432452071664954e-08,
       "float32_underflow_count": 0
     },
     {

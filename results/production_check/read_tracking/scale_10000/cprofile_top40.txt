@@ -1,0 +1,48 @@
+         57985193 function calls (57520766 primitive calls) in 31.207 seconds
+
+   Ordered by: cumulative time
+   List reduced from 3943 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000   31.215   31.215 production_check/macro-main/macromodel/simulation.py:400(run)
+       60    0.005    0.000   31.215    0.520 production_check/macro-main/macromodel/simulation.py:284(iterate)
+       60    0.000    0.000   18.586    0.310 production_check/macro-main/macromodel/simulation.py:253(run_prehooks)
+       60    0.002    0.000   18.585    0.310 production_check/profile_macromodel.py:224(measure)
+       60    5.165    0.086    9.360    0.156 production_check/profile_macromodel.py:215(retained_history_bytes)
+       60    5.656    0.094    9.218    0.154 production_check/profile_macromodel.py:194(wrap_all)
+       60    0.000    0.000    6.359    0.106 production_check/macro-main/macromodel/country/country.py:538(clear_labour_market)
+       60    0.114    0.002    6.359    0.106 production_check/macro-main/macromodel/markets/labour_market/labour_market.py:193(clear)
+       20    0.000    0.000    6.307    0.315 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:344(_compile_for_args)
+   202/20    0.003    0.000    6.303    0.315 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:862(compile)
+       60    0.042    0.001    6.234    0.104 production_check/macro-main/macromodel/markets/labour_market/func/clearing.py:891(clear)
+     48/8    0.000    0.000    6.152    0.769 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:79(compile)
+     48/8    0.000    0.000    6.152    0.769 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:86(_compile_cached)
+     48/8    0.002    0.000    6.152    0.769 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:101(_compile_core)
+     48/8    0.000    0.000    6.150    0.769 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:713(compile_extra)
+     64/8    0.000    0.000    6.144    0.768 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:433(compile_extra)
+     64/8    0.000    0.000    6.140    0.768 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:500(_compile_bytecode)
+     64/8    0.001    0.000    6.140    0.768 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler.py:456(_compile_core)
+     64/8    0.004    0.000    6.136    0.767 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_machinery.py:342(run)
+ 2064/236    0.007    0.000    6.135    0.026 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_lock.py:32(_acquire_compile_lock)
+ 1728/216    0.040    0.000    6.131    0.028 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_machinery.py:267(_runPass)
+ 5184/648    0.005    0.000    6.105    0.009 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/compiler_machinery.py:271(check)
+    64/42    0.004    0.000    4.757    0.113 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typed_passes.py:439(run_pass)
+ 42643442    4.198    0.000    4.212    0.000 {built-in method builtins.issubclass}
+    64/23    0.001    0.000    3.242    0.141 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typed_passes.py:107(run_pass)
+    64/23    0.002    0.000    3.241    0.141 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typed_passes.py:68(type_inference_stage)
+    64/23    0.000    0.000    3.217    0.140 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typeinfer.py:1064(propagate)
+   131/49    0.005    0.000    3.216    0.066 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typeinfer.py:147(propagate)
+  971/545    0.020    0.000    3.192    0.006 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/types/functions.py:284(get_call_type)
+  895/497    0.006    0.000    3.141    0.006 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typeinfer.py:574(resolve)
+  895/497    0.001    0.000    3.123    0.006 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typeinfer.py:1531(resolve_call)
+  998/515    0.002    0.000    3.123    0.006 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typing/context.py:268(resolve_function_type)
+4201/2372    0.007    0.000    3.119    0.001 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typing/templates.py:356(apply)
+  947/515    0.003    0.000    3.112    0.006 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typing/context.py:320(_resolve_user_function_type)
+ 1400/736    0.003    0.000    3.057    0.004 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typing/templates.py:614(generic)
+ 1400/736    0.005    0.000    3.036    0.004 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typing/templates.py:705(_get_impl)
+   182/98    0.001    0.000    2.969    0.030 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/types/functions.py:534(get_call_type)
+   182/98    0.001    0.000    2.966    0.030 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/dispatcher.py:304(get_call_template)
+   103/41    0.001    0.000    2.963    0.072 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typing/templates.py:756(_build_impl)
+  479/229    0.003    0.000    2.862    0.012 production_check/macro-main/.venv/lib/python3.12/site-packages/numba/core/typeinfer.py:564(__call__)
+
+

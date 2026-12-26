@@ -17,15 +17,15 @@
 
 | Implementation | Median peak increase MiB | Peak IQR MiB | Median final increase MiB | Final IQR MiB | Peak change vs rolling |
 |---|---:|---:|---:|---:|---:|
-| `rolling_history` | 3.8574 | 0.3135 | 3.7129 | 0.2324 | +0.00% |
-| `compact_integer` | 3.9414 | 0.3750 | 3.7422 | 0.1494 | +2.18% |
-| `mixed_precision` | 2.5117 | 0.1514 | 2.5078 | 0.1543 | -34.89% |
+| `rolling_history` | 15.3711 | 3.2930 | 15.3594 | 3.2930 | +0.00% |
+| `compact_integer` | 13.4043 | 0.7168 | 13.3926 | 0.7168 | -12.80% |
+| `mixed_precision` | 8.6211 | 2.0195 | 8.6094 | 2.0195 | -43.91% |
 
 ## Direct Comparisons
 
-- Compact integers changed the median sampled peak increase by +2.18% relative to rolling history.
-- Mixed precision changed the median sampled peak increase by -34.89% relative to rolling history.
-- Mixed precision changed the median sampled peak increase by -36.27% relative to compact integers.
+- Compact integers changed the median sampled peak increase by -12.80% relative to rolling history.
+- Mixed precision changed the median sampled peak increase by -43.91% relative to rolling history.
+- Mixed precision changed the median sampled peak increase by -35.68% relative to compact integers.
 
 ## Measurement Boundary
 

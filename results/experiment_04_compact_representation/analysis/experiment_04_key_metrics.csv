@@ -1,12 +1,12 @@
 metric,value,interpretation
 compact_integer_retained_payload_reduction_percent,2.7235291910550803,Exact integer compaction produced a small total-memory benefit.
-mixed_precision_retained_payload_reduction_percent,48.5943831607384,Primary representation-level memory result.
-mixed_precision_additional_reduction_vs_compact_percent,47.155137915905286,Additional benefit from selected float32 storage.
-mixed_precision_peak_process_reduction_percent,34.88607594936709,Supporting sampled resident-memory result.
-mixed_precision_final_process_reduction_percent,32.45660178853235,Supporting final resident-memory result.
-compact_integer_runtime_change_percent,-3.6516786818178835,Negative values indicate lower median runtime.
-mixed_precision_runtime_change_percent,-9.997270728172053,"Median was lower, but runtime IQRs overlap."
-maximum_relative_l2_trajectory_error,5.4060870317213755e-06,Largest field-level relative trajectory deviation.
-final_total_consumption_relative_error,1.1772329423513732e-08,Final aggregate deviation after 240 months.
+mixed_precision_retained_payload_reduction_percent,49.90760543298814,Primary representation-level memory result.
+mixed_precision_additional_reduction_vs_compact_percent,48.50512754991345,Additional benefit from selected float32 storage.
+mixed_precision_peak_process_reduction_percent,43.9135959339263,Supporting sampled resident-memory result.
+mixed_precision_final_process_reduction_percent,43.9471007121058,Supporting final resident-memory result.
+compact_integer_runtime_change_percent,1.237021657057274,Negative values indicate lower median runtime.
+mixed_precision_runtime_change_percent,39.00695424411187,"Median was lower, but runtime IQRs overlap."
+maximum_relative_l2_trajectory_error,4.5715401720904524e-07,Largest field-level relative trajectory deviation.
+final_total_consumption_relative_error,1.1098793165091048e-08,Final aggregate deviation after 240 months.
 final_total_capital_stock_relative_error,5.797177612382627e-10,Final aggregate deviation after 240 months.
-final_average_reservation_wage_relative_error,5.292850491848439e-09,Final aggregate deviation after 240 months.
+final_average_reservation_wage_relative_error,4.320396565750102e-09,Final aggregate deviation after 240 months.

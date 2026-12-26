@@ -1,0 +1,2705 @@
+commit f9a0aa4e5a1d75d9b0aafe0ae7d68592513ca42c
+Sat Dec 26 08:48:43 CET 2026
+3.12.16 (main, Dec 15 2026, 20:34:55) [Clang 23.1.3 ]
+macOS-26.7.5-x86_64-i386-64bit
+numpy 2.5.5 pandas 3.1.2 psutil 7.2.2 cpus 28 56
+
+=== experiment_01_selective_history/run_01_all.py  Sat Dec 26 08:48:43 CET 2026
+...........................................                              [100%]
+43 passed in 1.17s
+
+Repetition 1: baseline → selective_history
+  baseline: 0.015820 seconds
+  selective_history: 0.015403 seconds
+
+Repetition 2: selective_history → baseline
+  selective_history: 0.015404 seconds
+  baseline: 0.016389 seconds
+
+Repetition 3: baseline → selective_history
+  baseline: 0.015944 seconds
+  selective_history: 0.015807 seconds
+
+Repetition 4: selective_history → baseline
+  selective_history: 0.015298 seconds
+  baseline: 0.017173 seconds
+
+Repetition 5: baseline → selective_history
+  baseline: 0.015991 seconds
+  selective_history: 0.015645 seconds
+
+Repetition 6: selective_history → baseline
+  selective_history: 0.015405 seconds
+  baseline: 0.015976 seconds
+
+Repetition 7: baseline → selective_history
+  baseline: 0.015603 seconds
+  selective_history: 0.015560 seconds
+
+Repetition 8: selective_history → baseline
+  selective_history: 0.015350 seconds
+  baseline: 0.015885 seconds
+
+Repetition 9: baseline → selective_history
+  baseline: 0.015811 seconds
+  selective_history: 0.015582 seconds
+
+Repetition 10: selective_history → baseline
+  selective_history: 0.015552 seconds
+  baseline: 0.015868 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_12_months/raw_measurements.csv
+Summary: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_12_months/summary.csv
+
+Repetition 1: baseline → selective_history
+  baseline: 0.035278 seconds
+  selective_history: 0.034316 seconds
+
+Repetition 2: selective_history → baseline
+  selective_history: 0.034914 seconds
+  baseline: 0.036329 seconds
+
+Repetition 3: baseline → selective_history
+  baseline: 0.034500 seconds
+  selective_history: 0.034905 seconds
+
+Repetition 4: selective_history → baseline
+  selective_history: 0.035052 seconds
+  baseline: 0.038505 seconds
+
+Repetition 5: baseline → selective_history
+  baseline: 0.035465 seconds
+  selective_history: 0.034355 seconds
+
+Repetition 6: selective_history → baseline
+  selective_history: 0.037101 seconds
+  baseline: 0.035279 seconds
+
+Repetition 7: baseline → selective_history
+  baseline: 0.034604 seconds
+  selective_history: 0.034883 seconds
+
+Repetition 8: selective_history → baseline
+  selective_history: 0.035761 seconds
+  baseline: 0.035529 seconds
+
+Repetition 9: baseline → selective_history
+  baseline: 0.035034 seconds
+  selective_history: 0.035305 seconds
+
+Repetition 10: selective_history → baseline
+  selective_history: 0.034959 seconds
+  baseline: 0.036272 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_24_months/raw_measurements.csv
+Summary: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_24_months/summary.csv
+
+Repetition 1: baseline → selective_history
+  baseline: 0.153822 seconds
+  selective_history: 0.140617 seconds
+
+Repetition 2: selective_history → baseline
+  selective_history: 0.135783 seconds
+  baseline: 0.151255 seconds
+
+Repetition 3: baseline → selective_history
+  baseline: 0.143594 seconds
+  selective_history: 0.135971 seconds
+
+Repetition 4: selective_history → baseline
+  selective_history: 0.148220 seconds
+  baseline: 0.141533 seconds
+
+Repetition 5: baseline → selective_history
+  baseline: 0.146510 seconds
+  selective_history: 0.137527 seconds
+
+Repetition 6: selective_history → baseline
+  selective_history: 0.139258 seconds
+  baseline: 0.150393 seconds
+
+Repetition 7: baseline → selective_history
+  baseline: 0.140032 seconds
+  selective_history: 0.134213 seconds
+
+Repetition 8: selective_history → baseline
+  selective_history: 0.132418 seconds
+  baseline: 0.140601 seconds
+
+Repetition 9: baseline → selective_history
+  baseline: 0.146251 seconds
+  selective_history: 0.133009 seconds
+
+Repetition 10: selective_history → baseline
+  selective_history: 0.133557 seconds
+  baseline: 0.146481 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_60_months/raw_measurements.csv
+Summary: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_60_months/summary.csv
+
+Repetition 1: baseline → selective_history
+  baseline: 0.686465 seconds
+  selective_history: 0.605018 seconds
+
+Repetition 2: selective_history → baseline
+  selective_history: 0.604691 seconds
+  baseline: 0.657051 seconds
+
+Repetition 3: baseline → selective_history
+  baseline: 0.659848 seconds
+  selective_history: 0.608914 seconds
+
+Repetition 4: selective_history → baseline
+  selective_history: 0.615387 seconds
+  baseline: 0.660679 seconds
+
+Repetition 5: baseline → selective_history
+  baseline: 0.659191 seconds
+  selective_history: 0.607690 seconds
+
+Repetition 6: selective_history → baseline
+  selective_history: 0.613435 seconds
+  baseline: 0.676437 seconds
+
+Repetition 7: baseline → selective_history
+  baseline: 0.690379 seconds
+  selective_history: 0.610774 seconds
+
+Repetition 8: selective_history → baseline
+  selective_history: 0.607907 seconds
+  baseline: 0.678525 seconds
+
+Repetition 9: baseline → selective_history
+  baseline: 0.664170 seconds
+  selective_history: 0.629293 seconds
+
+Repetition 10: selective_history → baseline
+  selective_history: 0.611542 seconds
+  baseline: 0.659957 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_120_months/raw_measurements.csv
+Summary: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_120_months/summary.csv
+
+Repetition 1: baseline → selective_history
+  baseline: 3.189957 seconds
+  selective_history: 2.799244 seconds
+
+Repetition 2: selective_history → baseline
+  selective_history: 2.803120 seconds
+  baseline: 3.327988 seconds
+
+Repetition 3: baseline → selective_history
+  baseline: 3.227891 seconds
+  selective_history: 2.774886 seconds
+
+Repetition 4: selective_history → baseline
+  selective_history: 2.763613 seconds
+  baseline: 3.157142 seconds
+
+Repetition 5: baseline → selective_history
+  baseline: 3.216234 seconds
+  selective_history: 2.793755 seconds
+
+Repetition 6: selective_history → baseline
+  selective_history: 2.791028 seconds
+  baseline: 3.155000 seconds
+
+Repetition 7: baseline → selective_history
+  baseline: 3.168046 seconds
+  selective_history: 2.759883 seconds
+
+Repetition 8: selective_history → baseline
+  selective_history: 2.772849 seconds
+  baseline: 3.188943 seconds
+
+Repetition 9: baseline → selective_history
+  baseline: 3.169615 seconds
+  selective_history: 2.773473 seconds
+
+Repetition 10: selective_history → baseline
+  selective_history: 2.778864 seconds
+  baseline: 3.197993 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_240_months/raw_measurements.csv
+Summary: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_240_months/summary.csv
+
+============================================================
+Running repeated benchmark: 12 months
+============================================================
+
+12 months:
+  Baseline median: 0.015915 s
+  Selective median: 0.015478 s
+  Runtime reduction: 2.74%
+  Speedup: 1.028x
+
+============================================================
+Running repeated benchmark: 24 months
+============================================================
+
+24 months:
+  Baseline median: 0.035372 s
+  Selective median: 0.034936 s
+  Runtime reduction: 1.23%
+  Speedup: 1.012x
+
+============================================================
+Running repeated benchmark: 60 months
+============================================================
+
+60 months:
+  Baseline median: 0.146366 s
+  Selective median: 0.135877 s
+  Runtime reduction: 7.17%
+  Speedup: 1.077x
+
+============================================================
+Running repeated benchmark: 120 months
+============================================================
+
+120 months:
+  Baseline median: 0.662424 s
+  Selective median: 0.609844 s
+  Runtime reduction: 7.94%
+  Speedup: 1.086x
+
+============================================================
+Running repeated benchmark: 240 months
+============================================================
+
+240 months:
+  Baseline median: 3.189450 s
+  Selective median: 2.776875 s
+  Runtime reduction: 12.94%
+  Speedup: 1.149x
+
+Combined duration comparison: results/development/experiment_01_selective_history/repeated_duration_sweep/duration_comparison_summary.csv
+
+Memory repetition 1: baseline -> selective_history
+  baseline: 13.93 MiB peak, 6.60 MiB retained
+  selective_history: 12.79 MiB peak, 6.60 MiB retained
+
+Memory repetition 2: selective_history -> baseline
+  selective_history: 12.61 MiB peak, 6.60 MiB retained
+  baseline: 11.97 MiB peak, 6.60 MiB retained
+
+Memory repetition 3: baseline -> selective_history
+  baseline: 11.97 MiB peak, 6.60 MiB retained
+  selective_history: 16.54 MiB peak, 6.60 MiB retained
+
+Memory repetition 4: selective_history -> baseline
+  selective_history: 11.96 MiB peak, 6.60 MiB retained
+  baseline: 14.41 MiB peak, 6.60 MiB retained
+
+Memory repetition 5: baseline -> selective_history
+  baseline: 13.87 MiB peak, 6.60 MiB retained
+  selective_history: 14.29 MiB peak, 6.60 MiB retained
+
+Memory repetition 6: selective_history -> baseline
+  selective_history: 14.95 MiB peak, 6.60 MiB retained
+  baseline: 15.58 MiB peak, 6.60 MiB retained
+
+Memory repetition 7: baseline -> selective_history
+  baseline: 12.41 MiB peak, 6.60 MiB retained
+  selective_history: 11.92 MiB peak, 6.60 MiB retained
+
+Memory repetition 8: selective_history -> baseline
+  selective_history: 12.15 MiB peak, 6.60 MiB retained
+  baseline: 13.86 MiB peak, 6.60 MiB retained
+
+Memory repetition 9: baseline -> selective_history
+  baseline: 12.36 MiB peak, 6.60 MiB retained
+  selective_history: 11.96 MiB peak, 6.60 MiB retained
+
+Memory repetition 10: selective_history -> baseline
+  selective_history: 14.27 MiB peak, 6.60 MiB retained
+  baseline: 12.54 MiB peak, 6.60 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_01_selective_history/repeated_memory_sweep/duration_12_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history
+  baseline: 29.75 MiB peak, 12.68 MiB retained
+  selective_history: 39.07 MiB peak, 12.68 MiB retained
+
+Memory repetition 2: selective_history -> baseline
+  selective_history: 35.69 MiB peak, 12.68 MiB retained
+  baseline: 31.57 MiB peak, 12.68 MiB retained
+
+Memory repetition 3: baseline -> selective_history
+  baseline: 35.81 MiB peak, 12.68 MiB retained
+  selective_history: 33.37 MiB peak, 12.68 MiB retained
+
+Memory repetition 4: selective_history -> baseline
+  selective_history: 37.02 MiB peak, 12.68 MiB retained
+  baseline: 32.42 MiB peak, 12.68 MiB retained
+
+Memory repetition 5: baseline -> selective_history
+  baseline: 36.68 MiB peak, 12.68 MiB retained
+  selective_history: 38.12 MiB peak, 12.68 MiB retained
+
+Memory repetition 6: selective_history -> baseline
+  selective_history: 32.82 MiB peak, 12.68 MiB retained
+  baseline: 26.61 MiB peak, 12.68 MiB retained
+
+Memory repetition 7: baseline -> selective_history
+  baseline: 32.77 MiB peak, 12.68 MiB retained
+  selective_history: 27.03 MiB peak, 12.68 MiB retained
+
+Memory repetition 8: selective_history -> baseline
+  selective_history: 26.59 MiB peak, 12.68 MiB retained
+  baseline: 27.10 MiB peak, 12.68 MiB retained
+
+Memory repetition 9: baseline -> selective_history
+  baseline: 36.07 MiB peak, 12.68 MiB retained
+  selective_history: 29.41 MiB peak, 12.68 MiB retained
+
+Memory repetition 10: selective_history -> baseline
+  selective_history: 26.86 MiB peak, 12.68 MiB retained
+  baseline: 33.42 MiB peak, 12.68 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_01_selective_history/repeated_memory_sweep/duration_24_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history
+  baseline: 141.02 MiB peak, 30.95 MiB retained
+  selective_history: 160.03 MiB peak, 30.95 MiB retained
+
+Memory repetition 2: selective_history -> baseline
+  selective_history: 165.82 MiB peak, 30.95 MiB retained
+  baseline: 157.49 MiB peak, 30.95 MiB retained
+
+Memory repetition 3: baseline -> selective_history
+  baseline: 175.22 MiB peak, 30.95 MiB retained
+  selective_history: 176.39 MiB peak, 30.95 MiB retained
+
+Memory repetition 4: selective_history -> baseline
+  selective_history: 179.30 MiB peak, 30.95 MiB retained
+  baseline: 146.02 MiB peak, 30.95 MiB retained
+
+Memory repetition 5: baseline -> selective_history
+  baseline: 155.47 MiB peak, 30.95 MiB retained
+  selective_history: 177.70 MiB peak, 30.95 MiB retained
+
+Memory repetition 6: selective_history -> baseline
+  selective_history: 164.03 MiB peak, 30.95 MiB retained
+  baseline: 138.71 MiB peak, 30.95 MiB retained
+
+Memory repetition 7: baseline -> selective_history
+  baseline: 177.09 MiB peak, 30.95 MiB retained
+  selective_history: 173.26 MiB peak, 30.95 MiB retained
+
+Memory repetition 8: selective_history -> baseline
+  selective_history: 170.79 MiB peak, 30.95 MiB retained
+  baseline: 168.13 MiB peak, 30.95 MiB retained
+
+Memory repetition 9: baseline -> selective_history
+  baseline: 168.20 MiB peak, 30.95 MiB retained
+  selective_history: 181.32 MiB peak, 30.95 MiB retained
+
+Memory repetition 10: selective_history -> baseline
+  selective_history: 173.47 MiB peak, 30.95 MiB retained
+  baseline: 153.72 MiB peak, 30.95 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_01_selective_history/repeated_memory_sweep/duration_60_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history
+  baseline: 1005.39 MiB peak, 61.39 MiB retained
+  selective_history: 980.35 MiB peak, 61.39 MiB retained
+
+Memory repetition 2: selective_history -> baseline
+  selective_history: 977.66 MiB peak, 61.39 MiB retained
+  baseline: 1002.51 MiB peak, 61.39 MiB retained
+
+Memory repetition 3: baseline -> selective_history
+  baseline: 1018.57 MiB peak, 61.39 MiB retained
+  selective_history: 968.73 MiB peak, 61.39 MiB retained
+
+Memory repetition 4: selective_history -> baseline
+  selective_history: 967.60 MiB peak, 61.39 MiB retained
+  baseline: 1000.09 MiB peak, 61.39 MiB retained
+
+Memory repetition 5: baseline -> selective_history
+  baseline: 1005.10 MiB peak, 61.39 MiB retained
+  selective_history: 976.19 MiB peak, 61.39 MiB retained
+
+Memory repetition 6: selective_history -> baseline
+  selective_history: 977.19 MiB peak, 61.39 MiB retained
+  baseline: 996.73 MiB peak, 61.39 MiB retained
+
+Memory repetition 7: baseline -> selective_history
+  baseline: 1004.16 MiB peak, 61.39 MiB retained
+  selective_history: 963.45 MiB peak, 61.39 MiB retained
+
+Memory repetition 8: selective_history -> baseline
+  selective_history: 977.64 MiB peak, 61.39 MiB retained
+  baseline: 1016.12 MiB peak, 61.39 MiB retained
+
+Memory repetition 9: baseline -> selective_history
+  baseline: 998.81 MiB peak, 61.39 MiB retained
+  selective_history: 988.55 MiB peak, 61.39 MiB retained
+
+Memory repetition 10: selective_history -> baseline
+  selective_history: 973.55 MiB peak, 61.39 MiB retained
+  baseline: 1006.39 MiB peak, 61.39 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_01_selective_history/repeated_memory_sweep/duration_120_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history
+  baseline: 2062.46 MiB peak, 122.27 MiB retained
+  selective_history: 2214.33 MiB peak, 122.27 MiB retained
+
+Memory repetition 2: selective_history -> baseline
+  selective_history: 2225.22 MiB peak, 122.27 MiB retained
+  baseline: 2041.55 MiB peak, 122.27 MiB retained
+
+Memory repetition 3: baseline -> selective_history
+  baseline: 2048.09 MiB peak, 122.27 MiB retained
+  selective_history: 2209.14 MiB peak, 122.27 MiB retained
+
+Memory repetition 4: selective_history -> baseline
+  selective_history: 2224.93 MiB peak, 122.27 MiB retained
+  baseline: 2017.50 MiB peak, 122.27 MiB retained
+
+Memory repetition 5: baseline -> selective_history
+  baseline: 2060.75 MiB peak, 122.27 MiB retained
+  selective_history: 2205.96 MiB peak, 122.27 MiB retained
+
+Memory repetition 6: selective_history -> baseline
+  selective_history: 2214.16 MiB peak, 122.27 MiB retained
+  baseline: 2084.80 MiB peak, 122.27 MiB retained
+
+Memory repetition 7: baseline -> selective_history
+  baseline: 2026.56 MiB peak, 122.27 MiB retained
+  selective_history: 2207.32 MiB peak, 122.27 MiB retained
+
+Memory repetition 8: selective_history -> baseline
+  selective_history: 2214.44 MiB peak, 122.27 MiB retained
+  baseline: 2056.16 MiB peak, 122.27 MiB retained
+
+Memory repetition 9: baseline -> selective_history
+  baseline: 2044.01 MiB peak, 122.27 MiB retained
+  selective_history: 2206.37 MiB peak, 122.27 MiB retained
+
+Memory repetition 10: selective_history -> baseline
+  selective_history: 2205.88 MiB peak, 122.27 MiB retained
+  baseline: 2030.69 MiB peak, 122.27 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_01_selective_history/repeated_memory_sweep/duration_240_months/memory_summary.csv
+
+============================================================
+Running repeated memory benchmark: 12 months
+============================================================
+
+12 months:
+  Baseline median peak: 13.20 MiB
+  Selective median peak: 12.70 MiB
+  Peak difference: 0.49 MiB
+  Retained arrays: 6.60 MiB
+
+============================================================
+Running repeated memory benchmark: 24 months
+============================================================
+
+24 months:
+  Baseline median peak: 32.59 MiB
+  Selective median peak: 33.10 MiB
+  Peak difference: -0.50 MiB
+  Retained arrays: 12.68 MiB
+
+============================================================
+Running repeated memory benchmark: 60 months
+============================================================
+
+60 months:
+  Baseline median peak: 156.48 MiB
+  Selective median peak: 173.37 MiB
+  Peak difference: -16.88 MiB
+  Retained arrays: 30.95 MiB
+
+============================================================
+Running repeated memory benchmark: 120 months
+============================================================
+
+120 months:
+  Baseline median peak: 1004.63 MiB
+  Selective median peak: 976.69 MiB
+  Peak difference: 27.94 MiB
+  Retained arrays: 61.39 MiB
+
+============================================================
+Running repeated memory benchmark: 240 months
+============================================================
+
+240 months:
+  Baseline median peak: 2046.05 MiB
+  Selective median peak: 2211.65 MiB
+  Peak difference: -165.60 MiB
+  Retained arrays: 122.27 MiB
+
+Combined memory comparison: results/development/experiment_01_selective_history/repeated_memory_sweep/memory_comparison_summary.csv
+
+12 months:
+  Baseline history cubes materialised: 2.98 MiB
+  Historical data logically required: 0.41 MiB
+  Avoided temporary materialisation: 2.56 MiB
+  Materialisation amplification: 7.22x
+
+24 months:
+  Baseline history cubes materialised: 11.44 MiB
+  Historical data logically required: 0.87 MiB
+  Avoided temporary materialisation: 10.57 MiB
+  Materialisation amplification: 13.16x
+
+60 months:
+  Baseline history cubes materialised: 69.81 MiB
+  Historical data logically required: 2.24 MiB
+  Avoided temporary materialisation: 67.57 MiB
+  Materialisation amplification: 31.12x
+
+120 months:
+  Baseline history cubes materialised: 276.95 MiB
+  Historical data logically required: 4.53 MiB
+  Avoided temporary materialisation: 272.42 MiB
+  Materialisation amplification: 61.11x
+
+240 months:
+  Baseline history cubes materialised: 1103.21 MiB
+  Historical data logically required: 9.11 MiB
+  Avoided temporary materialisation: 1094.10 MiB
+  Materialisation amplification: 121.11x
+
+Saved data-materialisation estimates to: results/development/experiment_01_selective_history/data_materialisation_summary.csv
+Saved runtime figure to: results/development/experiment_01_selective_history/final_figures/runtime_comparison.png
+Saved memory figure to: results/development/experiment_01_selective_history/final_figures/memory_and_data_movement.png
+
+======================================================================
+Running automated tests
+======================================================================
+
+======================================================================
+Running Experiment 1 runtime measurements
+======================================================================
+
+======================================================================
+Running Experiment 1 memory measurements
+======================================================================
+
+======================================================================
+Analysing Experiment 1 results
+======================================================================
+
+Experiment 1 workflow completed successfully.
+
+=== experiment_02_rolling_history/run_02_all.py  Sat Dec 26 08:52:20 CET 2026
+...........................................                              [100%]
+43 passed in 1.04s
+
+Repetition 1: baseline → selective_history → rolling_history
+  baseline: 0.016128 seconds
+  selective_history: 0.015721 seconds
+  rolling_history: 0.011474 seconds
+
+Repetition 2: rolling_history → selective_history → baseline
+  rolling_history: 0.011376 seconds
+  selective_history: 0.015707 seconds
+  baseline: 0.015723 seconds
+
+Repetition 3: baseline → selective_history → rolling_history
+  baseline: 0.015899 seconds
+  selective_history: 0.015616 seconds
+  rolling_history: 0.011427 seconds
+
+Repetition 4: rolling_history → selective_history → baseline
+  rolling_history: 0.011495 seconds
+  selective_history: 0.015745 seconds
+  baseline: 0.016501 seconds
+
+Repetition 5: baseline → selective_history → rolling_history
+  baseline: 0.016111 seconds
+  selective_history: 0.015448 seconds
+  rolling_history: 0.011182 seconds
+
+Repetition 6: rolling_history → selective_history → baseline
+  rolling_history: 0.011438 seconds
+  selective_history: 0.015828 seconds
+  baseline: 0.015990 seconds
+
+Repetition 7: baseline → selective_history → rolling_history
+  baseline: 0.016011 seconds
+  selective_history: 0.015619 seconds
+  rolling_history: 0.011312 seconds
+
+Repetition 8: rolling_history → selective_history → baseline
+  rolling_history: 0.011477 seconds
+  selective_history: 0.015473 seconds
+  baseline: 0.015948 seconds
+
+Repetition 9: baseline → selective_history → rolling_history
+  baseline: 0.015924 seconds
+  selective_history: 0.015796 seconds
+  rolling_history: 0.011504 seconds
+
+Repetition 10: rolling_history → selective_history → baseline
+  rolling_history: 0.011470 seconds
+  selective_history: 0.015780 seconds
+  baseline: 0.015779 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_12_months/raw_measurements.csv
+Summary: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_12_months/summary.csv
+
+Repetition 1: baseline → selective_history → rolling_history
+  baseline: 0.035448 seconds
+  selective_history: 0.034839 seconds
+  rolling_history: 0.021467 seconds
+
+Repetition 2: rolling_history → selective_history → baseline
+  rolling_history: 0.021273 seconds
+  selective_history: 0.034853 seconds
+  baseline: 0.034967 seconds
+
+Repetition 3: baseline → selective_history → rolling_history
+  baseline: 0.034579 seconds
+  selective_history: 0.034558 seconds
+  rolling_history: 0.021486 seconds
+
+Repetition 4: rolling_history → selective_history → baseline
+  rolling_history: 0.021547 seconds
+  selective_history: 0.034936 seconds
+  baseline: 0.034995 seconds
+
+Repetition 5: baseline → selective_history → rolling_history
+  baseline: 0.034729 seconds
+  selective_history: 0.034611 seconds
+  rolling_history: 0.021670 seconds
+
+Repetition 6: rolling_history → selective_history → baseline
+  rolling_history: 0.021285 seconds
+  selective_history: 0.034221 seconds
+  baseline: 0.034465 seconds
+
+Repetition 7: baseline → selective_history → rolling_history
+  baseline: 0.037245 seconds
+  selective_history: 0.034561 seconds
+  rolling_history: 0.023358 seconds
+
+Repetition 8: rolling_history → selective_history → baseline
+  rolling_history: 0.021715 seconds
+  selective_history: 0.034376 seconds
+  baseline: 0.034756 seconds
+
+Repetition 9: baseline → selective_history → rolling_history
+  baseline: 0.035268 seconds
+  selective_history: 0.034761 seconds
+  rolling_history: 0.021784 seconds
+
+Repetition 10: rolling_history → selective_history → baseline
+  rolling_history: 0.021347 seconds
+  selective_history: 0.034919 seconds
+  baseline: 0.035175 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_24_months/raw_measurements.csv
+Summary: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_24_months/summary.csv
+
+Repetition 1: baseline → selective_history → rolling_history
+  baseline: 0.141591 seconds
+  selective_history: 0.132218 seconds
+  rolling_history: 0.051972 seconds
+
+Repetition 2: rolling_history → selective_history → baseline
+  rolling_history: 0.051839 seconds
+  selective_history: 0.131454 seconds
+  baseline: 0.140137 seconds
+
+Repetition 3: baseline → selective_history → rolling_history
+  baseline: 0.140302 seconds
+  selective_history: 0.133550 seconds
+  rolling_history: 0.052092 seconds
+
+Repetition 4: rolling_history → selective_history → baseline
+  rolling_history: 0.050810 seconds
+  selective_history: 0.136906 seconds
+  baseline: 0.139107 seconds
+
+Repetition 5: baseline → selective_history → rolling_history
+  baseline: 0.146048 seconds
+  selective_history: 0.132183 seconds
+  rolling_history: 0.052080 seconds
+
+Repetition 6: rolling_history → selective_history → baseline
+  rolling_history: 0.051405 seconds
+  selective_history: 0.132889 seconds
+  baseline: 0.139404 seconds
+
+Repetition 7: baseline → selective_history → rolling_history
+  baseline: 0.141325 seconds
+  selective_history: 0.132866 seconds
+  rolling_history: 0.051932 seconds
+
+Repetition 8: rolling_history → selective_history → baseline
+  rolling_history: 0.051365 seconds
+  selective_history: 0.132712 seconds
+  baseline: 0.138320 seconds
+
+Repetition 9: baseline → selective_history → rolling_history
+  baseline: 0.139916 seconds
+  selective_history: 0.132408 seconds
+  rolling_history: 0.052405 seconds
+
+Repetition 10: rolling_history → selective_history → baseline
+  rolling_history: 0.051667 seconds
+  selective_history: 0.130843 seconds
+  baseline: 0.144376 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_60_months/raw_measurements.csv
+Summary: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_60_months/summary.csv
+
+Repetition 1: baseline → selective_history → rolling_history
+  baseline: 0.663994 seconds
+  selective_history: 0.624840 seconds
+  rolling_history: 0.100967 seconds
+
+Repetition 2: rolling_history → selective_history → baseline
+  rolling_history: 0.101271 seconds
+  selective_history: 0.605678 seconds
+  baseline: 0.684961 seconds
+
+Repetition 3: baseline → selective_history → rolling_history
+  baseline: 0.691311 seconds
+  selective_history: 0.612096 seconds
+  rolling_history: 0.102103 seconds
+
+Repetition 4: rolling_history → selective_history → baseline
+  rolling_history: 0.101468 seconds
+  selective_history: 0.611059 seconds
+  baseline: 0.686729 seconds
+
+Repetition 5: baseline → selective_history → rolling_history
+  baseline: 0.662277 seconds
+  selective_history: 0.617425 seconds
+  rolling_history: 0.102511 seconds
+
+Repetition 6: rolling_history → selective_history → baseline
+  rolling_history: 0.104493 seconds
+  selective_history: 0.610724 seconds
+  baseline: 0.665047 seconds
+
+Repetition 7: baseline → selective_history → rolling_history
+  baseline: 0.669890 seconds
+  selective_history: 0.610316 seconds
+  rolling_history: 0.102295 seconds
+
+Repetition 8: rolling_history → selective_history → baseline
+  rolling_history: 0.101217 seconds
+  selective_history: 0.620732 seconds
+  baseline: 0.655503 seconds
+
+Repetition 9: baseline → selective_history → rolling_history
+  baseline: 0.677762 seconds
+  selective_history: 0.611561 seconds
+  rolling_history: 0.102174 seconds
+
+Repetition 10: rolling_history → selective_history → baseline
+  rolling_history: 0.101443 seconds
+  selective_history: 0.623712 seconds
+  baseline: 0.659528 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_120_months/raw_measurements.csv
+Summary: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_120_months/summary.csv
+
+Repetition 1: baseline → selective_history → rolling_history
+  baseline: 3.147958 seconds
+  selective_history: 2.764505 seconds
+  rolling_history: 0.202406 seconds
+
+Repetition 2: rolling_history → selective_history → baseline
+  rolling_history: 0.203816 seconds
+  selective_history: 2.790616 seconds
+  baseline: 3.188971 seconds
+
+Repetition 3: baseline → selective_history → rolling_history
+  baseline: 3.207503 seconds
+  selective_history: 2.752619 seconds
+  rolling_history: 0.203023 seconds
+
+Repetition 4: rolling_history → selective_history → baseline
+  rolling_history: 0.202027 seconds
+  selective_history: 2.807076 seconds
+  baseline: 3.177850 seconds
+
+Repetition 5: baseline → selective_history → rolling_history
+  baseline: 3.212849 seconds
+  selective_history: 2.773615 seconds
+  rolling_history: 0.201082 seconds
+
+Repetition 6: rolling_history → selective_history → baseline
+  rolling_history: 0.200835 seconds
+  selective_history: 2.793725 seconds
+  baseline: 3.157061 seconds
+
+Repetition 7: baseline → selective_history → rolling_history
+  baseline: 3.213993 seconds
+  selective_history: 2.774283 seconds
+  rolling_history: 0.201475 seconds
+
+Repetition 8: rolling_history → selective_history → baseline
+  rolling_history: 0.205193 seconds
+  selective_history: 2.767901 seconds
+  baseline: 3.222512 seconds
+
+Repetition 9: baseline → selective_history → rolling_history
+  baseline: 3.171701 seconds
+  selective_history: 2.760450 seconds
+  rolling_history: 0.201446 seconds
+
+Repetition 10: rolling_history → selective_history → baseline
+  rolling_history: 0.204918 seconds
+  selective_history: 2.773631 seconds
+  baseline: 3.195905 seconds
+
+All deterministic output summaries matched.
+Raw measurements: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_240_months/raw_measurements.csv
+Summary: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_240_months/summary.csv
+
+============================================================
+Running Experiment 2 runtime benchmark: 12 months
+============================================================
+
+12 months:
+  Baseline median: 0.015969 s
+  Selective median: 0.015714 s
+  Rolling median: 0.011454 s
+  Rolling reduction vs baseline: 28.28%
+  Rolling reduction vs selective: 27.11%
+  Rolling speedup vs selective: 1.372x
+
+============================================================
+Running Experiment 2 runtime benchmark: 24 months
+============================================================
+
+24 months:
+  Baseline median: 0.034981 s
+  Selective median: 0.034686 s
+  Rolling median: 0.021516 s
+  Rolling reduction vs baseline: 38.49%
+  Rolling reduction vs selective: 37.97%
+  Rolling speedup vs selective: 1.612x
+
+============================================================
+Running Experiment 2 runtime benchmark: 60 months
+============================================================
+
+60 months:
+  Baseline median: 0.140220 s
+  Selective median: 0.132560 s
+  Rolling median: 0.051885 s
+  Rolling reduction vs baseline: 63.00%
+  Rolling reduction vs selective: 60.86%
+  Rolling speedup vs selective: 2.555x
+
+============================================================
+Running Experiment 2 runtime benchmark: 120 months
+============================================================
+
+120 months:
+  Baseline median: 0.667468 s
+  Selective median: 0.611828 s
+  Rolling median: 0.101786 s
+  Rolling reduction vs baseline: 84.75%
+  Rolling reduction vs selective: 83.36%
+  Rolling speedup vs selective: 6.011x
+
+============================================================
+Running Experiment 2 runtime benchmark: 240 months
+============================================================
+
+240 months:
+  Baseline median: 3.192438 s
+  Selective median: 2.773623 s
+  Rolling median: 0.202216 s
+  Rolling reduction vs baseline: 93.67%
+  Rolling reduction vs selective: 92.71%
+  Rolling speedup vs selective: 13.716x
+
+Combined Experiment 2 runtime comparison: results/development/experiment_02_rolling_history/repeated_duration_sweep/duration_comparison_summary.csv
+
+Memory repetition 1: baseline -> selective_history -> rolling_history
+  baseline: 16.12 MiB peak, 6.60 MiB retained
+  selective_history: 12.13 MiB peak, 6.60 MiB retained
+  rolling_history: 7.88 MiB peak, 1.40 MiB retained
+
+Memory repetition 2: rolling_history -> selective_history -> baseline
+  rolling_history: 6.00 MiB peak, 1.40 MiB retained
+  selective_history: 14.64 MiB peak, 6.60 MiB retained
+  baseline: 11.85 MiB peak, 6.60 MiB retained
+
+Memory repetition 3: baseline -> selective_history -> rolling_history
+  baseline: 13.81 MiB peak, 6.60 MiB retained
+  selective_history: 12.34 MiB peak, 6.60 MiB retained
+  rolling_history: 3.48 MiB peak, 1.40 MiB retained
+
+Memory repetition 4: rolling_history -> selective_history -> baseline
+  rolling_history: 4.95 MiB peak, 1.40 MiB retained
+  selective_history: 12.54 MiB peak, 6.60 MiB retained
+  baseline: 12.23 MiB peak, 6.60 MiB retained
+
+Memory repetition 5: baseline -> selective_history -> rolling_history
+  baseline: 14.07 MiB peak, 6.60 MiB retained
+  selective_history: 13.85 MiB peak, 6.60 MiB retained
+  rolling_history: 6.17 MiB peak, 1.40 MiB retained
+
+Memory repetition 6: rolling_history -> selective_history -> baseline
+  rolling_history: 6.53 MiB peak, 1.40 MiB retained
+  selective_history: 14.67 MiB peak, 6.60 MiB retained
+  baseline: 14.39 MiB peak, 6.60 MiB retained
+
+Memory repetition 7: baseline -> selective_history -> rolling_history
+  baseline: 12.64 MiB peak, 6.60 MiB retained
+  selective_history: 11.81 MiB peak, 6.60 MiB retained
+  rolling_history: 7.80 MiB peak, 1.40 MiB retained
+
+Memory repetition 8: rolling_history -> selective_history -> baseline
+  rolling_history: 4.89 MiB peak, 1.40 MiB retained
+  selective_history: 13.93 MiB peak, 6.60 MiB retained
+  baseline: 14.73 MiB peak, 6.60 MiB retained
+
+Memory repetition 9: baseline -> selective_history -> rolling_history
+  baseline: 13.85 MiB peak, 6.60 MiB retained
+  selective_history: 12.41 MiB peak, 6.60 MiB retained
+  rolling_history: 6.50 MiB peak, 1.40 MiB retained
+
+Memory repetition 10: rolling_history -> selective_history -> baseline
+  rolling_history: 5.17 MiB peak, 1.40 MiB retained
+  selective_history: 12.78 MiB peak, 6.60 MiB retained
+  baseline: 12.46 MiB peak, 6.60 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_02_rolling_history/repeated_memory_sweep/duration_12_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history -> rolling_history
+  baseline: 26.28 MiB peak, 12.68 MiB retained
+  selective_history: 38.03 MiB peak, 12.68 MiB retained
+  rolling_history: 7.11 MiB peak, 1.40 MiB retained
+
+Memory repetition 2: rolling_history -> selective_history -> baseline
+  rolling_history: 6.36 MiB peak, 1.40 MiB retained
+  selective_history: 36.75 MiB peak, 12.68 MiB retained
+  baseline: 37.71 MiB peak, 12.68 MiB retained
+
+Memory repetition 3: baseline -> selective_history -> rolling_history
+  baseline: 32.50 MiB peak, 12.68 MiB retained
+  selective_history: 31.21 MiB peak, 12.68 MiB retained
+  rolling_history: 9.28 MiB peak, 1.40 MiB retained
+
+Memory repetition 4: rolling_history -> selective_history -> baseline
+  rolling_history: 6.52 MiB peak, 1.40 MiB retained
+  selective_history: 30.18 MiB peak, 12.68 MiB retained
+  baseline: 31.46 MiB peak, 12.68 MiB retained
+
+Memory repetition 5: baseline -> selective_history -> rolling_history
+  baseline: 38.97 MiB peak, 12.68 MiB retained
+  selective_history: 31.47 MiB peak, 12.68 MiB retained
+  rolling_history: 6.23 MiB peak, 1.40 MiB retained
+
+Memory repetition 6: rolling_history -> selective_history -> baseline
+  rolling_history: 6.31 MiB peak, 1.40 MiB retained
+  selective_history: 37.59 MiB peak, 12.68 MiB retained
+  baseline: 27.07 MiB peak, 12.68 MiB retained
+
+Memory repetition 7: baseline -> selective_history -> rolling_history
+  baseline: 29.07 MiB peak, 12.68 MiB retained
+  selective_history: 30.75 MiB peak, 12.68 MiB retained
+  rolling_history: 7.71 MiB peak, 1.40 MiB retained
+
+Memory repetition 8: rolling_history -> selective_history -> baseline
+  rolling_history: 9.55 MiB peak, 1.40 MiB retained
+  selective_history: 29.94 MiB peak, 12.68 MiB retained
+  baseline: 35.06 MiB peak, 12.68 MiB retained
+
+Memory repetition 9: baseline -> selective_history -> rolling_history
+  baseline: 32.36 MiB peak, 12.68 MiB retained
+  selective_history: 29.85 MiB peak, 12.68 MiB retained
+  rolling_history: 9.04 MiB peak, 1.40 MiB retained
+
+Memory repetition 10: rolling_history -> selective_history -> baseline
+  rolling_history: 6.15 MiB peak, 1.40 MiB retained
+  selective_history: 32.91 MiB peak, 12.68 MiB retained
+  baseline: 30.42 MiB peak, 12.68 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_02_rolling_history/repeated_memory_sweep/duration_24_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history -> rolling_history
+  baseline: 140.34 MiB peak, 30.95 MiB retained
+  selective_history: 157.52 MiB peak, 30.95 MiB retained
+  rolling_history: 3.64 MiB peak, 1.40 MiB retained
+
+Memory repetition 2: rolling_history -> selective_history -> baseline
+  rolling_history: 11.25 MiB peak, 1.40 MiB retained
+  selective_history: 173.10 MiB peak, 30.95 MiB retained
+  baseline: 208.61 MiB peak, 30.95 MiB retained
+
+Memory repetition 3: baseline -> selective_history -> rolling_history
+  baseline: 151.64 MiB peak, 30.95 MiB retained
+  selective_history: 171.36 MiB peak, 30.95 MiB retained
+  rolling_history: 12.29 MiB peak, 1.40 MiB retained
+
+Memory repetition 4: rolling_history -> selective_history -> baseline
+  rolling_history: 20.97 MiB peak, 1.40 MiB retained
+  selective_history: 209.65 MiB peak, 30.95 MiB retained
+  baseline: 164.96 MiB peak, 30.95 MiB retained
+
+Memory repetition 5: baseline -> selective_history -> rolling_history
+  baseline: 190.31 MiB peak, 30.95 MiB retained
+  selective_history: 183.19 MiB peak, 30.95 MiB retained
+  rolling_history: 11.93 MiB peak, 1.40 MiB retained
+
+Memory repetition 6: rolling_history -> selective_history -> baseline
+  rolling_history: 13.43 MiB peak, 1.40 MiB retained
+  selective_history: 186.14 MiB peak, 30.95 MiB retained
+  baseline: 155.83 MiB peak, 30.95 MiB retained
+
+Memory repetition 7: baseline -> selective_history -> rolling_history
+  baseline: 153.75 MiB peak, 30.95 MiB retained
+  selective_history: 164.96 MiB peak, 30.95 MiB retained
+  rolling_history: 9.62 MiB peak, 1.40 MiB retained
+
+Memory repetition 8: rolling_history -> selective_history -> baseline
+  rolling_history: 13.28 MiB peak, 1.40 MiB retained
+  selective_history: 172.52 MiB peak, 30.95 MiB retained
+  baseline: 164.82 MiB peak, 30.95 MiB retained
+
+Memory repetition 9: baseline -> selective_history -> rolling_history
+  baseline: 144.49 MiB peak, 30.95 MiB retained
+  selective_history: 191.61 MiB peak, 30.95 MiB retained
+  rolling_history: 10.52 MiB peak, 1.40 MiB retained
+
+Memory repetition 10: rolling_history -> selective_history -> baseline
+  rolling_history: 9.89 MiB peak, 1.40 MiB retained
+  selective_history: 176.39 MiB peak, 30.95 MiB retained
+  baseline: 179.27 MiB peak, 30.95 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_02_rolling_history/repeated_memory_sweep/duration_60_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history -> rolling_history
+  baseline: 1005.45 MiB peak, 61.39 MiB retained
+  selective_history: 984.08 MiB peak, 61.39 MiB retained
+  rolling_history: 13.43 MiB peak, 1.40 MiB retained
+
+Memory repetition 2: rolling_history -> selective_history -> baseline
+  rolling_history: 13.61 MiB peak, 1.40 MiB retained
+  selective_history: 982.76 MiB peak, 61.39 MiB retained
+  baseline: 1007.09 MiB peak, 61.39 MiB retained
+
+Memory repetition 3: baseline -> selective_history -> rolling_history
+  baseline: 1016.02 MiB peak, 61.39 MiB retained
+  selective_history: 968.95 MiB peak, 61.39 MiB retained
+  rolling_history: 33.90 MiB peak, 1.40 MiB retained
+
+Memory repetition 4: rolling_history -> selective_history -> baseline
+  rolling_history: 10.28 MiB peak, 1.40 MiB retained
+  selective_history: 979.20 MiB peak, 61.39 MiB retained
+  baseline: 1046.59 MiB peak, 61.39 MiB retained
+
+Memory repetition 5: baseline -> selective_history -> rolling_history
+  baseline: 1016.62 MiB peak, 61.39 MiB retained
+  selective_history: 983.04 MiB peak, 61.39 MiB retained
+  rolling_history: 10.81 MiB peak, 1.40 MiB retained
+
+Memory repetition 6: rolling_history -> selective_history -> baseline
+  rolling_history: 10.11 MiB peak, 1.40 MiB retained
+  selective_history: 980.24 MiB peak, 61.39 MiB retained
+  baseline: 1024.83 MiB peak, 61.39 MiB retained
+
+Memory repetition 7: baseline -> selective_history -> rolling_history
+  baseline: 1025.54 MiB peak, 61.39 MiB retained
+  selective_history: 991.45 MiB peak, 61.39 MiB retained
+  rolling_history: 10.64 MiB peak, 1.40 MiB retained
+
+Memory repetition 8: rolling_history -> selective_history -> baseline
+  rolling_history: 11.77 MiB peak, 1.40 MiB retained
+  selective_history: 979.37 MiB peak, 61.39 MiB retained
+  baseline: 1005.70 MiB peak, 61.39 MiB retained
+
+Memory repetition 9: baseline -> selective_history -> rolling_history
+  baseline: 1011.92 MiB peak, 61.39 MiB retained
+  selective_history: 969.35 MiB peak, 61.39 MiB retained
+  rolling_history: 13.73 MiB peak, 1.40 MiB retained
+
+Memory repetition 10: rolling_history -> selective_history -> baseline
+  rolling_history: 17.23 MiB peak, 1.40 MiB retained
+  selective_history: 994.96 MiB peak, 61.39 MiB retained
+  baseline: 1018.56 MiB peak, 61.39 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_02_rolling_history/repeated_memory_sweep/duration_120_months/memory_summary.csv
+
+Memory repetition 1: baseline -> selective_history -> rolling_history
+  baseline: 2164.57 MiB peak, 122.27 MiB retained
+  selective_history: 2203.70 MiB peak, 122.27 MiB retained
+  rolling_history: 11.28 MiB peak, 1.40 MiB retained
+
+Memory repetition 2: rolling_history -> selective_history -> baseline
+  rolling_history: 16.17 MiB peak, 1.40 MiB retained
+  selective_history: 2217.55 MiB peak, 122.27 MiB retained
+  baseline: 2092.53 MiB peak, 122.27 MiB retained
+
+Memory repetition 3: baseline -> selective_history -> rolling_history
+  baseline: 2112.46 MiB peak, 122.27 MiB retained
+  selective_history: 2223.22 MiB peak, 122.27 MiB retained
+  rolling_history: 16.32 MiB peak, 1.40 MiB retained
+
+Memory repetition 4: rolling_history -> selective_history -> baseline
+  rolling_history: 8.34 MiB peak, 1.40 MiB retained
+  selective_history: 2236.86 MiB peak, 122.27 MiB retained
+  baseline: 2075.15 MiB peak, 122.27 MiB retained
+
+Memory repetition 5: baseline -> selective_history -> rolling_history
+  baseline: 2057.08 MiB peak, 122.27 MiB retained
+  selective_history: 2246.57 MiB peak, 122.27 MiB retained
+  rolling_history: 14.29 MiB peak, 1.40 MiB retained
+
+Memory repetition 6: rolling_history -> selective_history -> baseline
+  rolling_history: 16.96 MiB peak, 1.40 MiB retained
+  selective_history: 2244.45 MiB peak, 122.27 MiB retained
+  baseline: 2071.11 MiB peak, 122.27 MiB retained
+
+Memory repetition 7: baseline -> selective_history -> rolling_history
+  baseline: 2034.18 MiB peak, 122.27 MiB retained
+  selective_history: 2228.97 MiB peak, 122.27 MiB retained
+  rolling_history: 19.79 MiB peak, 1.40 MiB retained
+
+Memory repetition 8: rolling_history -> selective_history -> baseline
+  rolling_history: 10.48 MiB peak, 1.40 MiB retained
+  selective_history: 2216.66 MiB peak, 122.27 MiB retained
+  baseline: 2063.49 MiB peak, 122.27 MiB retained
+
+Memory repetition 9: baseline -> selective_history -> rolling_history
+  baseline: 2109.70 MiB peak, 122.27 MiB retained
+  selective_history: 2219.11 MiB peak, 122.27 MiB retained
+  rolling_history: 13.77 MiB peak, 1.40 MiB retained
+
+Memory repetition 10: rolling_history -> selective_history -> baseline
+  rolling_history: 11.91 MiB peak, 1.40 MiB retained
+  selective_history: 2226.20 MiB peak, 122.27 MiB retained
+  baseline: 2037.23 MiB peak, 122.27 MiB retained
+
+All outputs and retained-array payloads matched.
+Memory summary: results/development/experiment_02_rolling_history/repeated_memory_sweep/duration_240_months/memory_summary.csv
+
+============================================================
+Running Experiment 2 memory benchmark: 12 months
+============================================================
+
+12 months:
+  Baseline median peak: 13.83 MiB
+  Selective median peak: 12.66 MiB
+  Rolling median peak: 6.08 MiB
+  Rolling peak reduction vs selective: 51.95%
+  Baseline retained arrays: 6.60 MiB
+  Selective retained arrays: 6.60 MiB
+  Rolling retained arrays: 1.40 MiB
+  Rolling retained reduction vs selective: 78.83%
+
+============================================================
+Running Experiment 2 memory benchmark: 24 months
+============================================================
+
+24 months:
+  Baseline median peak: 31.91 MiB
+  Selective median peak: 31.34 MiB
+  Rolling median peak: 6.82 MiB
+  Rolling peak reduction vs selective: 78.25%
+  Baseline retained arrays: 12.68 MiB
+  Selective retained arrays: 12.68 MiB
+  Rolling retained arrays: 1.40 MiB
+  Rolling retained reduction vs selective: 88.99%
+
+============================================================
+Running Experiment 2 memory benchmark: 60 months
+============================================================
+
+60 months:
+  Baseline median peak: 160.33 MiB
+  Selective median peak: 174.75 MiB
+  Rolling median peak: 11.59 MiB
+  Rolling peak reduction vs selective: 93.37%
+  Baseline retained arrays: 30.95 MiB
+  Selective retained arrays: 30.95 MiB
+  Rolling retained arrays: 1.40 MiB
+  Rolling retained reduction vs selective: 95.49%
+
+============================================================
+Running Experiment 2 memory benchmark: 120 months
+============================================================
+
+120 months:
+  Baseline median peak: 1016.32 MiB
+  Selective median peak: 981.50 MiB
+  Rolling median peak: 12.60 MiB
+  Rolling peak reduction vs selective: 98.72%
+  Baseline retained arrays: 61.39 MiB
+  Selective retained arrays: 61.39 MiB
+  Rolling retained arrays: 1.40 MiB
+  Rolling retained reduction vs selective: 97.73%
+
+============================================================
+Running Experiment 2 memory benchmark: 240 months
+============================================================
+
+240 months:
+  Baseline median peak: 2073.13 MiB
+  Selective median peak: 2224.71 MiB
+  Rolling median peak: 14.03 MiB
+  Rolling peak reduction vs selective: 99.37%
+  Baseline retained arrays: 122.27 MiB
+  Selective retained arrays: 122.27 MiB
+  Rolling retained arrays: 1.40 MiB
+  Rolling retained reduction vs selective: 98.86%
+
+Combined Experiment 2 memory comparison: results/development/experiment_02_rolling_history/repeated_memory_sweep/memory_comparison_summary.csv
+
+Experiment 2 summary
+
+12 months:
+  Rolling runtime reduction vs selective: 27.11%
+  Rolling runtime speedup vs selective: 1.372x
+  Rolling peak-memory reduction vs selective: 51.95%
+  Rolling retained-memory reduction vs selective: 78.83%
+
+24 months:
+  Rolling runtime reduction vs selective: 37.97%
+  Rolling runtime speedup vs selective: 1.612x
+  Rolling peak-memory reduction vs selective: 78.25%
+  Rolling retained-memory reduction vs selective: 88.99%
+
+60 months:
+  Rolling runtime reduction vs selective: 60.86%
+  Rolling runtime speedup vs selective: 2.555x
+  Rolling peak-memory reduction vs selective: 93.37%
+  Rolling retained-memory reduction vs selective: 95.49%
+
+120 months:
+  Rolling runtime reduction vs selective: 83.36%
+  Rolling runtime speedup vs selective: 6.011x
+  Rolling peak-memory reduction vs selective: 98.72%
+  Rolling retained-memory reduction vs selective: 97.73%
+
+240 months:
+  Rolling runtime reduction vs selective: 92.71%
+  Rolling runtime speedup vs selective: 13.716x
+  Rolling peak-memory reduction vs selective: 99.37%
+  Rolling retained-memory reduction vs selective: 98.86%
+
+Saved combined summary to: results/development/experiment_02_rolling_history/experiment_02_summary.csv
+Saved runtime figure to: results/development/experiment_02_rolling_history/final_figures/runtime_comparison.png
+Saved memory figure to: results/development/experiment_02_rolling_history/final_figures/memory_comparison.png
+
+======================================================================
+Running automated tests
+======================================================================
+
+======================================================================
+Running Experiment 2 runtime measurements
+======================================================================
+
+======================================================================
+Running Experiment 2 memory measurements
+======================================================================
+
+======================================================================
+Analysing Experiment 2 results
+======================================================================
+
+Experiment 2 workflow completed successfully.
+
+=== experiment_03_incremental_archival/run_03_all.py  Sat Dec 26 08:56:26 CET 2026
+
+Repetition 1/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 2/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 3/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 4/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 5/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Repetition 6/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 7/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 8/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 9/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 10/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Archive benchmark summary
+
+no_archive:
+  Median end-to-end: 0.011586 s
+  Median archive time: 0.000000 s
+  Stored dynamic bytes: 0
+
+raw_snapshot:
+  Median end-to-end: 0.039785 s
+  Median archive time: 0.027815 s
+  Stored dynamic bytes: 6916000
+  Compression ratio: 1.000x
+  Full reconstruction: 0.003181 s
+
+compressed_snapshot:
+  Median end-to-end: 0.237817 s
+  Median archive time: 0.226031 s
+  Stored dynamic bytes: 6104331
+  Compression ratio: 1.133x
+  Full reconstruction: 0.020438 s
+
+delta:
+  Median end-to-end: 0.420294 s
+  Median archive time: 0.408363 s
+  Stored dynamic bytes: 5806416
+  Compression ratio: 1.191x
+  Full reconstruction: 0.021725 s
+
+checkpointed_delta:
+  Median end-to-end: 0.405546 s
+  Median archive time: 0.393367 s
+  Stored dynamic bytes: 5829629
+  Compression ratio: 1.186x
+  Full reconstruction: 0.021635 s
+
+Raw measurements: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_12_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_12_months/summary.csv
+
+Repetition 1/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 2/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 3/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 4/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 5/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Repetition 6/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 7/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 8/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 9/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 10/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Archive benchmark summary
+
+no_archive:
+  Median end-to-end: 0.021619 s
+  Median archive time: 0.000000 s
+  Stored dynamic bytes: 0
+
+raw_snapshot:
+  Median end-to-end: 0.072285 s
+  Median archive time: 0.047794 s
+  Stored dynamic bytes: 13300000
+  Compression ratio: 1.000x
+  Full reconstruction: 0.006029 s
+
+compressed_snapshot:
+  Median end-to-end: 0.475894 s
+  Median archive time: 0.451209 s
+  Stored dynamic bytes: 11739575
+  Compression ratio: 1.133x
+  Full reconstruction: 0.039739 s
+
+delta:
+  Median end-to-end: 0.834898 s
+  Median archive time: 0.809349 s
+  Stored dynamic bytes: 11164971
+  Compression ratio: 1.191x
+  Full reconstruction: 0.041569 s
+
+checkpointed_delta:
+  Median end-to-end: 0.808289 s
+  Median archive time: 0.783500 s
+  Stored dynamic bytes: 11210840
+  Compression ratio: 1.186x
+  Full reconstruction: 0.041795 s
+
+Raw measurements: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_24_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_24_months/summary.csv
+
+Repetition 1/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 2/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 3/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 4/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 5/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Repetition 6/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 7/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 8/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 9/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 10/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Archive benchmark summary
+
+no_archive:
+  Median end-to-end: 0.061759 s
+  Median archive time: 0.000000 s
+  Stored dynamic bytes: 0
+
+raw_snapshot:
+  Median end-to-end: 0.185145 s
+  Median archive time: 0.116604 s
+  Stored dynamic bytes: 32452000
+  Compression ratio: 1.000x
+  Full reconstruction: 0.016944 s
+
+compressed_snapshot:
+  Median end-to-end: 1.359087 s
+  Median archive time: 1.280019 s
+  Stored dynamic bytes: 28626847
+  Compression ratio: 1.134x
+  Full reconstruction: 0.114308 s
+
+delta:
+  Median end-to-end: 2.465107 s
+  Median archive time: 2.375630 s
+  Stored dynamic bytes: 27225515
+  Compression ratio: 1.192x
+  Full reconstruction: 0.121723 s
+
+checkpointed_delta:
+  Median end-to-end: 2.394332 s
+  Median archive time: 2.300339 s
+  Stored dynamic bytes: 27340357
+  Compression ratio: 1.187x
+  Full reconstruction: 0.124882 s
+
+Raw measurements: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_60_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_60_months/summary.csv
+
+Repetition 1/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 2/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 3/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 4/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 5/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Repetition 6/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 7/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 8/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 9/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 10/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Archive benchmark summary
+
+no_archive:
+  Median end-to-end: 0.122402 s
+  Median archive time: 0.000000 s
+  Stored dynamic bytes: 0
+
+raw_snapshot:
+  Median end-to-end: 0.385243 s
+  Median archive time: 0.252377 s
+  Stored dynamic bytes: 64372000
+  Compression ratio: 1.000x
+  Full reconstruction: 0.032430 s
+
+compressed_snapshot:
+  Median end-to-end: 2.621137 s
+  Median archive time: 2.477310 s
+  Stored dynamic bytes: 56746058
+  Compression ratio: 1.134x
+  Full reconstruction: 0.214635 s
+
+delta:
+  Median end-to-end: 4.654716 s
+  Median archive time: 4.506096 s
+  Stored dynamic bytes: 53977774
+  Compression ratio: 1.193x
+  Full reconstruction: 0.236604 s
+
+checkpointed_delta:
+  Median end-to-end: 4.502807 s
+  Median archive time: 4.351415 s
+  Stored dynamic bytes: 54206322
+  Compression ratio: 1.188x
+  Full reconstruction: 0.229143 s
+
+Raw measurements: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_120_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_120_months/summary.csv
+
+Repetition 1/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 2/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 3/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 4/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 5/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Repetition 6/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 7/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 8/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 9/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 10/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Archive benchmark summary
+
+no_archive:
+  Median end-to-end: 0.203722 s
+  Median archive time: 0.000000 s
+  Stored dynamic bytes: 0
+
+raw_snapshot:
+  Median end-to-end: 0.774029 s
+  Median archive time: 0.544692 s
+  Stored dynamic bytes: 128212000
+  Compression ratio: 1.000x
+  Full reconstruction: 0.056970 s
+
+compressed_snapshot:
+  Median end-to-end: 4.582902 s
+  Median archive time: 4.365712 s
+  Stored dynamic bytes: 112961147
+  Compression ratio: 1.135x
+  Full reconstruction: 0.365014 s
+
+delta:
+  Median end-to-end: 8.000935 s
+  Median archive time: 7.783057 s
+  Stored dynamic bytes: 107452831
+  Compression ratio: 1.193x
+  Full reconstruction: 0.396474 s
+
+checkpointed_delta:
+  Median end-to-end: 7.729546 s
+  Median archive time: 7.511982 s
+  Stored dynamic bytes: 107910807
+  Compression ratio: 1.188x
+  Full reconstruction: 0.397595 s
+
+Raw measurements: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_240_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_240_months/summary.csv
+
+======================================================================
+Running Experiment 3 archive benchmark: 12 months
+======================================================================
+
+12 months:
+
+  no_archive:
+    Median end-to-end: 0.011586 s
+
+  raw_snapshot:
+    Median end-to-end: 0.039785 s
+    Archive overhead: 0.028200 s (243.40%)
+    Stored dynamic data: 6.596 MiB
+    Reduction versus raw: 0.00%
+    Compression ratio: 1.000x
+    Full reconstruction: 0.003181 s
+    Single-month access: 0.000236 s
+
+  compressed_snapshot:
+    Median end-to-end: 0.237817 s
+    Archive overhead: 0.226231 s (1952.67%)
+    Stored dynamic data: 5.822 MiB
+    Reduction versus raw: 11.74%
+    Compression ratio: 1.133x
+    Full reconstruction: 0.020438 s
+    Single-month access: 0.001670 s
+
+  delta:
+    Median end-to-end: 0.420294 s
+    Archive overhead: 0.408708 s (3527.67%)
+    Stored dynamic data: 5.537 MiB
+    Reduction versus raw: 16.04%
+    Compression ratio: 1.191x
+    Full reconstruction: 0.021725 s
+    Single-month access: 0.019941 s
+
+  checkpointed_delta:
+    Median end-to-end: 0.405546 s
+    Archive overhead: 0.393960 s (3400.38%)
+    Stored dynamic data: 5.560 MiB
+    Reduction versus raw: 15.71%
+    Compression ratio: 1.186x
+    Full reconstruction: 0.021635 s
+    Single-month access: 0.019676 s
+
+======================================================================
+Running Experiment 3 archive benchmark: 24 months
+======================================================================
+
+24 months:
+
+  no_archive:
+    Median end-to-end: 0.021619 s
+
+  raw_snapshot:
+    Median end-to-end: 0.072285 s
+    Archive overhead: 0.050667 s (234.37%)
+    Stored dynamic data: 12.684 MiB
+    Reduction versus raw: 0.00%
+    Compression ratio: 1.000x
+    Full reconstruction: 0.006029 s
+    Single-month access: 0.000266 s
+
+  compressed_snapshot:
+    Median end-to-end: 0.475894 s
+    Archive overhead: 0.454276 s (2101.33%)
+    Stored dynamic data: 11.196 MiB
+    Reduction versus raw: 11.73%
+    Compression ratio: 1.133x
+    Full reconstruction: 0.039739 s
+    Single-month access: 0.001649 s
+
+  delta:
+    Median end-to-end: 0.834898 s
+    Archive overhead: 0.813279 s (3761.96%)
+    Stored dynamic data: 10.648 MiB
+    Reduction versus raw: 16.05%
+    Compression ratio: 1.191x
+    Full reconstruction: 0.041569 s
+    Single-month access: 0.038652 s
+
+  checkpointed_delta:
+    Median end-to-end: 0.808289 s
+    Archive overhead: 0.786671 s (3638.88%)
+    Stored dynamic data: 10.691 MiB
+    Reduction versus raw: 15.71%
+    Compression ratio: 1.186x
+    Full reconstruction: 0.041795 s
+    Single-month access: 0.019914 s
+
+======================================================================
+Running Experiment 3 archive benchmark: 60 months
+======================================================================
+
+60 months:
+
+  no_archive:
+    Median end-to-end: 0.061759 s
+
+  raw_snapshot:
+    Median end-to-end: 0.185145 s
+    Archive overhead: 0.123387 s (199.79%)
+    Stored dynamic data: 30.949 MiB
+    Reduction versus raw: 0.00%
+    Compression ratio: 1.000x
+    Full reconstruction: 0.016944 s
+    Single-month access: 0.000293 s
+
+  compressed_snapshot:
+    Median end-to-end: 1.359087 s
+    Archive overhead: 1.297329 s (2100.65%)
+    Stored dynamic data: 27.301 MiB
+    Reduction versus raw: 11.79%
+    Compression ratio: 1.134x
+    Full reconstruction: 0.114308 s
+    Single-month access: 0.001891 s
+
+  delta:
+    Median end-to-end: 2.465107 s
+    Archive overhead: 2.403348 s (3891.53%)
+    Stored dynamic data: 25.964 MiB
+    Reduction versus raw: 16.11%
+    Compression ratio: 1.192x
+    Full reconstruction: 0.121723 s
+    Single-month access: 0.116054 s
+
+  checkpointed_delta:
+    Median end-to-end: 2.394332 s
+    Archive overhead: 2.332573 s (3776.93%)
+    Stored dynamic data: 26.074 MiB
+    Reduction versus raw: 15.75%
+    Compression ratio: 1.187x
+    Full reconstruction: 0.124882 s
+    Single-month access: 0.024252 s
+
+======================================================================
+Running Experiment 3 archive benchmark: 120 months
+======================================================================
+
+120 months:
+
+  no_archive:
+    Median end-to-end: 0.122402 s
+
+  raw_snapshot:
+    Median end-to-end: 0.385243 s
+    Archive overhead: 0.262841 s (214.74%)
+    Stored dynamic data: 61.390 MiB
+    Reduction versus raw: 0.00%
+    Compression ratio: 1.000x
+    Full reconstruction: 0.032430 s
+    Single-month access: 0.000312 s
+
+  compressed_snapshot:
+    Median end-to-end: 2.621137 s
+    Archive overhead: 2.498735 s (2041.41%)
+    Stored dynamic data: 54.117 MiB
+    Reduction versus raw: 11.85%
+    Compression ratio: 1.134x
+    Full reconstruction: 0.214635 s
+    Single-month access: 0.002097 s
+
+  delta:
+    Median end-to-end: 4.654716 s
+    Archive overhead: 4.532314 s (3702.80%)
+    Stored dynamic data: 51.477 MiB
+    Reduction versus raw: 16.15%
+    Compression ratio: 1.193x
+    Full reconstruction: 0.236604 s
+    Single-month access: 0.224485 s
+
+  checkpointed_delta:
+    Median end-to-end: 4.502807 s
+    Archive overhead: 4.380405 s (3578.70%)
+    Stored dynamic data: 51.695 MiB
+    Reduction versus raw: 15.79%
+    Compression ratio: 1.188x
+    Full reconstruction: 0.229143 s
+    Single-month access: 0.022480 s
+
+======================================================================
+Running Experiment 3 archive benchmark: 240 months
+======================================================================
+
+240 months:
+
+  no_archive:
+    Median end-to-end: 0.203722 s
+
+  raw_snapshot:
+    Median end-to-end: 0.774029 s
+    Archive overhead: 0.570307 s (279.94%)
+    Stored dynamic data: 122.272 MiB
+    Reduction versus raw: 0.00%
+    Compression ratio: 1.000x
+    Full reconstruction: 0.056970 s
+    Single-month access: 0.000261 s
+
+  compressed_snapshot:
+    Median end-to-end: 4.582902 s
+    Archive overhead: 4.379180 s (2149.59%)
+    Stored dynamic data: 107.728 MiB
+    Reduction versus raw: 11.90%
+    Compression ratio: 1.135x
+    Full reconstruction: 0.365014 s
+    Single-month access: 0.001650 s
+
+  delta:
+    Median end-to-end: 8.000935 s
+    Archive overhead: 7.797213 s (3827.38%)
+    Stored dynamic data: 102.475 MiB
+    Reduction versus raw: 16.19%
+    Compression ratio: 1.193x
+    Full reconstruction: 0.396474 s
+    Single-month access: 0.379886 s
+
+  checkpointed_delta:
+    Median end-to-end: 7.729546 s
+    Archive overhead: 7.525824 s (3694.16%)
+    Stored dynamic data: 102.912 MiB
+    Reduction versus raw: 15.83%
+    Compression ratio: 1.188x
+    Full reconstruction: 0.397595 s
+    Single-month access: 0.018991 s
+
+Combined Experiment 3 comparison: results/experiment_03_incremental_archival/repeated_duration_sweep/duration_strategy_summary.csv
+
+Repetition 1/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 2/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 3/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 4/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 5/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Repetition 6/10: no_archive, raw_snapshot, compressed_snapshot, delta, checkpointed_delta
+
+Repetition 7/10: raw_snapshot, compressed_snapshot, delta, checkpointed_delta, no_archive
+
+Repetition 8/10: compressed_snapshot, delta, checkpointed_delta, no_archive, raw_snapshot
+
+Repetition 9/10: delta, checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot
+
+Repetition 10/10: checkpointed_delta, no_archive, raw_snapshot, compressed_snapshot, delta
+
+Archive memory benchmark summary
+
+no_archive:
+  Median peak increase: 14.471 MiB
+  Median final increase: 14.459 MiB
+  Retained rolling arrays: 1.396 MiB
+  Buffered dynamic state: 0.000 MiB
+
+raw_snapshot:
+  Median peak increase: 50.318 MiB
+  Median final increase: 50.307 MiB
+  Retained rolling arrays: 1.396 MiB
+  Buffered dynamic state: 0.000 MiB
+
+compressed_snapshot:
+  Median peak increase: 35.994 MiB
+  Median final increase: 35.982 MiB
+  Retained rolling arrays: 1.396 MiB
+  Buffered dynamic state: 0.000 MiB
+
+delta:
+  Median peak increase: 48.543 MiB
+  Median final increase: 48.531 MiB
+  Retained rolling arrays: 1.396 MiB
+  Buffered dynamic state: 0.507 MiB
+
+checkpointed_delta:
+  Median peak increase: 44.408 MiB
+  Median final increase: 44.396 MiB
+  Retained rolling arrays: 1.396 MiB
+  Buffered dynamic state: 0.507 MiB
+
+Raw measurements: results/experiment_03_incremental_archival/memory_240_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/memory_240_months/summary.csv
+
+======================================================================
+Running Experiment 3 memory benchmark
+Duration: 240 months
+Repetitions: 10
+======================================================================
+
+Experiment 3 memory summary: results/experiment_03_incremental_archival/memory_240_months/summary.csv
+
+Repetition 1/10: delta
+
+Repetition 2/10: delta
+
+Repetition 3/10: delta
+
+Repetition 4/10: delta
+
+Repetition 5/10: delta
+
+Repetition 6/10: delta
+
+Repetition 7/10: delta
+
+Repetition 8/10: delta
+
+Repetition 9/10: delta
+
+Repetition 10/10: delta
+
+Archive benchmark summary
+
+delta:
+  Median end-to-end: 8.016067 s
+  Median archive time: 7.797930 s
+  Stored dynamic bytes: 107452831
+  Compression ratio: 1.193x
+  Full reconstruction: 0.398190 s
+
+Raw measurements: results/experiment_03_incremental_archival/checkpoint_interval_sweep/delta_control_240_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/checkpoint_interval_sweep/delta_control_240_months/summary.csv
+
+Repetition 1/10: checkpointed_delta
+
+Repetition 2/10: checkpointed_delta
+
+Repetition 3/10: checkpointed_delta
+
+Repetition 4/10: checkpointed_delta
+
+Repetition 5/10: checkpointed_delta
+
+Repetition 6/10: checkpointed_delta
+
+Repetition 7/10: checkpointed_delta
+
+Repetition 8/10: checkpointed_delta
+
+Repetition 9/10: checkpointed_delta
+
+Repetition 10/10: checkpointed_delta
+
+Archive benchmark summary
+
+checkpointed_delta:
+  Median end-to-end: 6.866564 s
+  Median archive time: 6.649092 s
+  Stored dynamic bytes: 109287278
+  Compression ratio: 1.173x
+  Full reconstruction: 0.388525 s
+
+Raw measurements: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_003_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_003_months/summary.csv
+
+Repetition 1/10: checkpointed_delta
+
+Repetition 2/10: checkpointed_delta
+
+Repetition 3/10: checkpointed_delta
+
+Repetition 4/10: checkpointed_delta
+
+Repetition 5/10: checkpointed_delta
+
+Repetition 6/10: checkpointed_delta
+
+Repetition 7/10: checkpointed_delta
+
+Repetition 8/10: checkpointed_delta
+
+Repetition 9/10: checkpointed_delta
+
+Repetition 10/10: checkpointed_delta
+
+Archive benchmark summary
+
+checkpointed_delta:
+  Median end-to-end: 7.441278 s
+  Median archive time: 7.223427 s
+  Stored dynamic bytes: 108369881
+  Compression ratio: 1.183x
+  Full reconstruction: 0.394587 s
+
+Raw measurements: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_006_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_006_months/summary.csv
+
+Repetition 1/10: checkpointed_delta
+
+Repetition 2/10: checkpointed_delta
+
+Repetition 3/10: checkpointed_delta
+
+Repetition 4/10: checkpointed_delta
+
+Repetition 5/10: checkpointed_delta
+
+Repetition 6/10: checkpointed_delta
+
+Repetition 7/10: checkpointed_delta
+
+Repetition 8/10: checkpointed_delta
+
+Repetition 9/10: checkpointed_delta
+
+Repetition 10/10: checkpointed_delta
+
+Archive benchmark summary
+
+checkpointed_delta:
+  Median end-to-end: 7.722131 s
+  Median archive time: 7.504638 s
+  Stored dynamic bytes: 107910807
+  Compression ratio: 1.188x
+  Full reconstruction: 0.395876 s
+
+Raw measurements: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_012_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_012_months/summary.csv
+
+Repetition 1/10: checkpointed_delta
+
+Repetition 2/10: checkpointed_delta
+
+Repetition 3/10: checkpointed_delta
+
+Repetition 4/10: checkpointed_delta
+
+Repetition 5/10: checkpointed_delta
+
+Repetition 6/10: checkpointed_delta
+
+Repetition 7/10: checkpointed_delta
+
+Repetition 8/10: checkpointed_delta
+
+Repetition 9/10: checkpointed_delta
+
+Repetition 10/10: checkpointed_delta
+
+Archive benchmark summary
+
+checkpointed_delta:
+  Median end-to-end: 7.883627 s
+  Median archive time: 7.666003 s
+  Stored dynamic bytes: 107681653
+  Compression ratio: 1.191x
+  Full reconstruction: 0.398483 s
+
+Raw measurements: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_024_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_024_months/summary.csv
+
+Repetition 1/10: checkpointed_delta
+
+Repetition 2/10: checkpointed_delta
+
+Repetition 3/10: checkpointed_delta
+
+Repetition 4/10: checkpointed_delta
+
+Repetition 5/10: checkpointed_delta
+
+Repetition 6/10: checkpointed_delta
+
+Repetition 7/10: checkpointed_delta
+
+Repetition 8/10: checkpointed_delta
+
+Repetition 9/10: checkpointed_delta
+
+Repetition 10/10: checkpointed_delta
+
+Archive benchmark summary
+
+checkpointed_delta:
+  Median end-to-end: 7.960830 s
+  Median archive time: 7.742386 s
+  Stored dynamic bytes: 107544416
+  Compression ratio: 1.192x
+  Full reconstruction: 0.398806 s
+
+Raw measurements: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_060_months/raw_measurements.csv
+Summary: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpointed_delta_060_months/summary.csv
+
+======================================================================
+Running checkpoint case: delta_control_240_months
+Strategy: delta
+Checkpoint interval: 12
+======================================================================
+
+No checkpoints:
+  Stored dynamic history: 102.475 MiB
+  Storage change vs delta: 0.000%
+  Median archive time: 7.797930 s
+  Full reconstruction: 0.398190 s
+  Single-month access: 0.380255 s
+  Single-month speedup vs delta: 1.000x
+
+======================================================================
+Running checkpoint case: checkpointed_delta_003_months
+Strategy: checkpointed_delta
+Checkpoint interval: 3
+======================================================================
+
+Every 3 months:
+  Stored dynamic history: 104.224 MiB
+  Storage change vs delta: 1.707%
+  Median archive time: 6.649092 s
+  Full reconstruction: 0.388525 s
+  Single-month access: 0.005016 s
+  Single-month speedup vs delta: 75.802x
+
+======================================================================
+Running checkpoint case: checkpointed_delta_006_months
+Strategy: checkpointed_delta
+Checkpoint interval: 6
+======================================================================
+
+Every 6 months:
+  Stored dynamic history: 103.350 MiB
+  Storage change vs delta: 0.853%
+  Median archive time: 7.223427 s
+  Full reconstruction: 0.394587 s
+  Single-month access: 0.010115 s
+  Single-month speedup vs delta: 37.592x
+
+======================================================================
+Running checkpoint case: checkpointed_delta_012_months
+Strategy: checkpointed_delta
+Checkpoint interval: 12
+======================================================================
+
+Every 12 months:
+  Stored dynamic history: 102.912 MiB
+  Storage change vs delta: 0.426%
+  Median archive time: 7.504638 s
+  Full reconstruction: 0.395876 s
+  Single-month access: 0.019346 s
+  Single-month speedup vs delta: 19.655x
+
+======================================================================
+Running checkpoint case: checkpointed_delta_024_months
+Strategy: checkpointed_delta
+Checkpoint interval: 24
+======================================================================
+
+Every 24 months:
+  Stored dynamic history: 102.693 MiB
+  Storage change vs delta: 0.213%
+  Median archive time: 7.666003 s
+  Full reconstruction: 0.398483 s
+  Single-month access: 0.038147 s
+  Single-month speedup vs delta: 9.968x
+
+======================================================================
+Running checkpoint case: checkpointed_delta_060_months
+Strategy: checkpointed_delta
+Checkpoint interval: 60
+======================================================================
+
+Every 60 months:
+  Stored dynamic history: 102.562 MiB
+  Storage change vs delta: 0.085%
+  Median archive time: 7.742386 s
+  Full reconstruction: 0.398806 s
+  Single-month access: 0.095616 s
+  Single-month speedup vs delta: 3.977x
+
+Combined checkpoint comparison: results/experiment_03_incremental_archival/checkpoint_interval_sweep/checkpoint_interval_summary.csv
+Experiment 3 result validation passed.
+
+Experiment 3 analysis complete.
+Tables: results/experiment_03_incremental_archival/analysis/tables
+Plots: results/experiment_03_incremental_archival/analysis/plots
+Analysis report: results/experiment_03_incremental_archival/analysis/experiment_03_analysis.md
+
+Starting complete Experiment 3 workflow.
+
+======================================================================
+Runtime and storage benchmark
+Script: run_03_runtime.py
+======================================================================
+
+======================================================================
+Memory benchmark
+Script: run_03_memory.py
+======================================================================
+
+======================================================================
+Checkpoint-interval benchmark
+Script: run_03_checkpoint_sweep.py
+======================================================================
+
+======================================================================
+Final analysis
+Script: run_03_analyse.py
+======================================================================
+
+======================================================================
+Experiment 3 workflow completed successfully.
+======================================================================
+
+=== experiment_04_compact_representation/run_04_all.py  Sat Dec 26 09:17:39 CET 2026
+Experiment 4 dtype audit complete.
+Detailed field audit: results/development/experiment_04_compact_representation/dtype_audit/field_dtype_audit.csv
+Summary: results/development/experiment_04_compact_representation/dtype_audit/dtype_audit_summary.json
+Report: results/development/experiment_04_compact_representation/dtype_audit/dtype_audit_report.md
+Wrote: results/development/experiment_04_compact_representation/trajectory_validation/trajectory_field_monthly.csv
+Wrote: results/development/experiment_04_compact_representation/trajectory_validation/trajectory_field_summary.csv
+Wrote: results/development/experiment_04_compact_representation/trajectory_validation/trajectory_aggregates.csv
+Wrote: results/development/experiment_04_compact_representation/trajectory_validation/trajectory_summary.json
+Wrote: results/development/experiment_04_compact_representation/trajectory_validation/trajectory_validation_report.md
+Running rolling_history...
+Running compact_integer...
+Running mixed_precision...
+Wrote: results/development/experiment_04_compact_representation/retained_memory/retained_memory_monthly.csv
+Wrote: results/development/experiment_04_compact_representation/retained_memory/retained_memory_final.csv
+Wrote: results/development/experiment_04_compact_representation/retained_memory/retained_memory_fields.csv
+Wrote: results/development/experiment_04_compact_representation/retained_memory/retained_memory_summary.json
+Wrote: results/development/experiment_04_compact_representation/retained_memory/retained_memory_report.md
+
+Runtime repetition 1: rolling_history -> compact_integer -> mixed_precision
+  rolling_history: 0.200296 seconds
+  compact_integer: 0.205734 seconds
+  mixed_precision: 0.279095 seconds
+
+Runtime repetition 2: rolling_history -> mixed_precision -> compact_integer
+  rolling_history: 0.203810 seconds
+  mixed_precision: 0.284317 seconds
+  compact_integer: 0.204919 seconds
+
+Runtime repetition 3: compact_integer -> rolling_history -> mixed_precision
+  compact_integer: 0.203792 seconds
+  rolling_history: 0.201273 seconds
+  mixed_precision: 0.280611 seconds
+
+Runtime repetition 4: compact_integer -> mixed_precision -> rolling_history
+  compact_integer: 0.203981 seconds
+  mixed_precision: 0.279955 seconds
+  rolling_history: 0.200983 seconds
+
+Runtime repetition 5: mixed_precision -> rolling_history -> compact_integer
+  mixed_precision: 0.279905 seconds
+  rolling_history: 0.203103 seconds
+  compact_integer: 0.203536 seconds
+
+Runtime repetition 6: mixed_precision -> compact_integer -> rolling_history
+  mixed_precision: 0.280254 seconds
+  compact_integer: 0.207026 seconds
+  rolling_history: 0.202207 seconds
+
+Runtime repetition 7: rolling_history -> compact_integer -> mixed_precision
+  rolling_history: 0.203185 seconds
+  compact_integer: 0.204491 seconds
+  mixed_precision: 0.283932 seconds
+
+Runtime repetition 8: rolling_history -> mixed_precision -> compact_integer
+  rolling_history: 0.200058 seconds
+  mixed_precision: 0.282742 seconds
+  compact_integer: 0.206745 seconds
+
+Runtime repetition 9: compact_integer -> rolling_history -> mixed_precision
+  compact_integer: 0.201911 seconds
+  rolling_history: 0.199916 seconds
+  mixed_precision: 0.280167 seconds
+
+Runtime repetition 10: compact_integer -> mixed_precision -> rolling_history
+  compact_integer: 0.201882 seconds
+  mixed_precision: 0.280797 seconds
+  rolling_history: 0.202297 seconds
+
+All deterministic and mixed-precision output checks passed.
+Wrote: results/development/experiment_04_compact_representation/runtime/raw_runtime_measurements.csv
+Wrote: results/development/experiment_04_compact_representation/runtime/runtime_summary.csv
+Wrote: results/development/experiment_04_compact_representation/runtime/runtime_summary.json
+Wrote: results/development/experiment_04_compact_representation/runtime/runtime_report.md
+
+Memory repetition 1: rolling_history -> compact_integer -> mixed_precision
+  rolling_history: peak increase 16.5469 MiB
+  compact_integer: peak increase 13.0508 MiB
+  mixed_precision: peak increase 8.9062 MiB
+
+Memory repetition 2: rolling_history -> mixed_precision -> compact_integer
+  rolling_history: peak increase 13.5352 MiB
+  mixed_precision: peak increase 7.2344 MiB
+  compact_integer: peak increase 12.8750 MiB
+
+Memory repetition 3: compact_integer -> rolling_history -> mixed_precision
+  compact_integer: peak increase 10.3359 MiB
+  rolling_history: peak increase 13.3242 MiB
+  mixed_precision: peak increase 7.2812 MiB
+
+Memory repetition 4: compact_integer -> mixed_precision -> rolling_history
+  compact_integer: peak increase 13.3906 MiB
+  mixed_precision: peak increase 12.5820 MiB
+  rolling_history: peak increase 14.1953 MiB
+
+Memory repetition 5: mixed_precision -> rolling_history -> compact_integer
+  mixed_precision: peak increase 8.3359 MiB
+  rolling_history: peak increase 13.4023 MiB
+  compact_integer: peak increase 13.4180 MiB
+
+Memory repetition 6: mixed_precision -> compact_integer -> rolling_history
+  mixed_precision: peak increase 13.1953 MiB
+  compact_integer: peak increase 18.0742 MiB
+  rolling_history: peak increase 16.6992 MiB
+
+Memory repetition 7: rolling_history -> compact_integer -> mixed_precision
+  rolling_history: peak increase 19.9336 MiB
+  compact_integer: peak increase 13.6953 MiB
+  mixed_precision: peak increase 7.1836 MiB
+
+Memory repetition 8: rolling_history -> mixed_precision -> compact_integer
+  rolling_history: peak increase 11.8789 MiB
+  mixed_precision: peak increase 7.3516 MiB
+  compact_integer: peak increase 12.7930 MiB
+
+Memory repetition 9: compact_integer -> rolling_history -> mixed_precision
+  compact_integer: peak increase 18.7656 MiB
+  rolling_history: peak increase 19.5859 MiB
+  mixed_precision: peak increase 9.1133 MiB
+
+Memory repetition 10: compact_integer -> mixed_precision -> rolling_history
+  compact_integer: peak increase 13.4570 MiB
+  mixed_precision: peak increase 9.3867 MiB
+  rolling_history: peak increase 16.7383 MiB
+
+All deterministic and mixed-precision output checks passed.
+Wrote: results/development/experiment_04_compact_representation/process_memory/raw_process_memory_measurements.csv
+Wrote: results/development/experiment_04_compact_representation/process_memory/process_memory_summary.csv
+Wrote: results/development/experiment_04_compact_representation/process_memory/process_memory_summary.json
+Wrote: results/development/experiment_04_compact_representation/process_memory/process_memory_report.md
+Wrote: results/experiment_04_compact_representation/analysis/experiment_04_analysis.json
+Wrote: results/experiment_04_compact_representation/analysis/experiment_04_key_metrics.csv
+Wrote: results/experiment_04_compact_representation/analysis/experiment_04_analysis.md
+Starting Experiment 4 complete workflow.
+Project root: 
+Runtime and process-memory worker reuse: enabled
+
+========================================================================
+Dtype and value-range audit
+========================================================================
+Command: .venv/bin/python -m experiments.experiment_04_compact_representation.run_04_audit
+
+========================================================================
+Trajectory validation
+========================================================================
+Command: .venv/bin/python -m experiments.experiment_04_compact_representation.run_04_trajectory
+
+========================================================================
+Retained-memory comparison
+========================================================================
+Command: .venv/bin/python -m experiments.experiment_04_compact_representation.run_04_retained_memory
+
+========================================================================
+Runtime benchmark
+========================================================================
+Command: .venv/bin/python -m experiments.experiment_04_compact_representation.run_04_runtime
+
+========================================================================
+Process-memory benchmark
+========================================================================
+Command: .venv/bin/python -m experiments.experiment_04_compact_representation.run_04_process_memory
+
+========================================================================
+Consolidated analysis
+========================================================================
+Command: .venv/bin/python -m experiments.experiment_04_compact_representation.run_04_analyse
+
+========================================================================
+Experiment 4 workflow completed successfully.
+========================================================================
+Development results:
+results/development/experiment_04_compact_representation
+Documentation:
+documentation/experiment_04_compact_representation.md
+
+=== experiment_05_equal_output/run_05_all.py  Sat Dec 26 09:18:10 CET 2026
+09:18:10  runtime  rep  0  baseline_no_output
+09:18:14  runtime  rep  0  rolling_no_output
+09:18:14  runtime  rep  0  baseline_export_at_end
+09:18:19  runtime  rep  0  baseline_incremental_raw
+09:18:24  runtime  rep  0  rolling_incremental_raw
+09:18:25  runtime  rep  0  rolling_incremental_delta12
+09:18:36  runtime  rep  1  rolling_no_output
+09:18:36  runtime  rep  1  baseline_export_at_end
+09:18:41  runtime  rep  1  baseline_incremental_raw
+09:18:46  runtime  rep  1  rolling_incremental_raw
+09:18:47  runtime  rep  1  rolling_incremental_delta12
+09:18:57  runtime  rep  1  baseline_no_output
+09:19:01  runtime  rep  2  baseline_export_at_end
+09:19:06  runtime  rep  2  baseline_incremental_raw
+09:19:11  runtime  rep  2  rolling_incremental_raw
+09:19:12  runtime  rep  2  rolling_incremental_delta12
+09:19:22  runtime  rep  2  baseline_no_output
+09:19:26  runtime  rep  2  rolling_no_output
+09:19:27  runtime  rep  3  baseline_incremental_raw
+09:19:31  runtime  rep  3  rolling_incremental_raw
+09:19:33  runtime  rep  3  rolling_incremental_delta12
+09:19:43  runtime  rep  3  baseline_no_output
+09:19:47  runtime  rep  3  rolling_no_output
+09:19:47  runtime  rep  3  baseline_export_at_end
+09:19:52  runtime  rep  4  rolling_incremental_raw
+09:19:53  runtime  rep  4  rolling_incremental_delta12
+09:20:04  runtime  rep  4  baseline_no_output
+09:20:08  runtime  rep  4  rolling_no_output
+09:20:08  runtime  rep  4  baseline_export_at_end
+09:20:13  runtime  rep  4  baseline_incremental_raw
+09:20:17  runtime  rep  5  rolling_incremental_delta12
+09:20:28  runtime  rep  5  baseline_no_output
+09:20:32  runtime  rep  5  rolling_no_output
+09:20:32  runtime  rep  5  baseline_export_at_end
+09:20:37  runtime  rep  5  baseline_incremental_raw
+09:20:41  runtime  rep  5  rolling_incremental_raw
+09:20:43  runtime  rep  6  baseline_no_output
+09:20:47  runtime  rep  6  rolling_no_output
+09:20:47  runtime  rep  6  baseline_export_at_end
+09:20:52  runtime  rep  6  baseline_incremental_raw
+09:20:56  runtime  rep  6  rolling_incremental_raw
+09:20:58  runtime  rep  6  rolling_incremental_delta12
+09:21:08  runtime  rep  7  rolling_no_output
+09:21:09  runtime  rep  7  baseline_export_at_end
+09:21:13  runtime  rep  7  baseline_incremental_raw
+09:21:18  runtime  rep  7  rolling_incremental_raw
+09:21:19  runtime  rep  7  rolling_incremental_delta12
+09:21:30  runtime  rep  7  baseline_no_output
+09:21:34  runtime  rep  8  baseline_export_at_end
+09:21:38  runtime  rep  8  baseline_incremental_raw
+09:21:43  runtime  rep  8  rolling_incremental_raw
+09:21:44  runtime  rep  8  rolling_incremental_delta12
+09:21:55  runtime  rep  8  baseline_no_output
+09:21:59  runtime  rep  8  rolling_no_output
+09:21:59  runtime  rep  9  baseline_incremental_raw
+09:22:04  runtime  rep  9  rolling_incremental_raw
+09:22:05  runtime  rep  9  rolling_incremental_delta12
+09:22:16  runtime  rep  9  baseline_no_output
+09:22:19  runtime  rep  9  rolling_no_output
+09:22:20  runtime  rep  9  baseline_export_at_end
+09:22:24  memory   rep  0  baseline_no_output
+09:22:28  memory   rep  0  rolling_no_output
+09:22:29  memory   rep  0  baseline_export_at_end
+09:22:33  memory   rep  0  baseline_incremental_raw
+09:22:38  memory   rep  0  rolling_incremental_raw
+09:22:40  memory   rep  0  rolling_incremental_delta12
+09:22:50  memory   rep  1  rolling_no_output
+09:22:51  memory   rep  1  baseline_export_at_end
+09:22:55  memory   rep  1  baseline_incremental_raw
+09:23:00  memory   rep  1  rolling_incremental_raw
+09:23:01  memory   rep  1  rolling_incremental_delta12
+09:23:12  memory   rep  1  baseline_no_output
+09:23:16  memory   rep  2  baseline_export_at_end
+09:23:20  memory   rep  2  baseline_incremental_raw
+09:23:25  memory   rep  2  rolling_incremental_raw
+09:23:26  memory   rep  2  rolling_incremental_delta12
+09:23:37  memory   rep  2  baseline_no_output
+09:23:41  memory   rep  2  rolling_no_output
+09:23:41  memory   rep  3  baseline_incremental_raw
+09:23:46  memory   rep  3  rolling_incremental_raw
+09:23:47  memory   rep  3  rolling_incremental_delta12
+09:23:58  memory   rep  3  baseline_no_output
+09:24:02  memory   rep  3  rolling_no_output
+09:24:02  memory   rep  3  baseline_export_at_end
+09:24:07  memory   rep  4  rolling_incremental_raw
+09:24:08  memory   rep  4  rolling_incremental_delta12
+09:24:19  memory   rep  4  baseline_no_output
+09:24:23  memory   rep  4  rolling_no_output
+09:24:23  memory   rep  4  baseline_export_at_end
+09:24:28  memory   rep  4  baseline_incremental_raw
+09:24:32  memory   rep  5  rolling_incremental_delta12
+09:24:43  memory   rep  5  baseline_no_output
+09:24:47  memory   rep  5  rolling_no_output
+09:24:47  memory   rep  5  baseline_export_at_end
+09:24:52  memory   rep  5  baseline_incremental_raw
+09:24:57  memory   rep  5  rolling_incremental_raw
+09:24:58  memory   rep  6  baseline_no_output
+09:25:02  memory   rep  6  rolling_no_output
+09:25:02  memory   rep  6  baseline_export_at_end
+09:25:07  memory   rep  6  baseline_incremental_raw
+09:25:12  memory   rep  6  rolling_incremental_raw
+09:25:13  memory   rep  6  rolling_incremental_delta12
+09:25:24  memory   rep  7  rolling_no_output
+09:25:24  memory   rep  7  baseline_export_at_end
+09:25:29  memory   rep  7  baseline_incremental_raw
+09:25:34  memory   rep  7  rolling_incremental_raw
+09:25:35  memory   rep  7  rolling_incremental_delta12
+09:25:46  memory   rep  7  baseline_no_output
+09:25:50  memory   rep  8  baseline_export_at_end
+09:25:54  memory   rep  8  baseline_incremental_raw
+09:25:59  memory   rep  8  rolling_incremental_raw
+09:26:00  memory   rep  8  rolling_incremental_delta12
+09:26:11  memory   rep  8  baseline_no_output
+09:26:14  memory   rep  8  rolling_no_output
+09:26:15  memory   rep  9  baseline_incremental_raw
+09:26:20  memory   rep  9  rolling_incremental_raw
+09:26:21  memory   rep  9  rolling_incremental_delta12
+09:26:31  memory   rep  9  baseline_no_output
+09:26:35  memory   rep  9  rolling_no_output
+09:26:36  memory   rep  9  baseline_export_at_end
+09:26:40  traced   rep  0  baseline_no_output
+09:26:44  traced   rep  0  rolling_no_output
+09:26:45  traced   rep  0  baseline_export_at_end
+09:26:51  traced   rep  0  baseline_incremental_raw
+09:26:57  traced   rep  0  rolling_incremental_raw
+09:27:00  traced   rep  0  rolling_incremental_delta12
+09:27:11  traced   rep  1  rolling_no_output
+09:27:12  traced   rep  1  baseline_export_at_end
+09:27:18  traced   rep  1  baseline_incremental_raw
+09:27:24  traced   rep  1  rolling_incremental_raw
+09:27:27  traced   rep  1  rolling_incremental_delta12
+09:27:39  traced   rep  1  baseline_no_output
+09:27:43  traced   rep  2  baseline_export_at_end
+09:27:49  traced   rep  2  baseline_incremental_raw
+09:27:55  traced   rep  2  rolling_incremental_raw
+09:27:58  traced   rep  2  rolling_incremental_delta12
+09:28:10  traced   rep  2  baseline_no_output
+09:28:14  traced   rep  2  rolling_no_output
+09:28:14  traced   rep  3  baseline_incremental_raw
+09:28:21  traced   rep  3  rolling_incremental_raw
+09:28:23  traced   rep  3  rolling_incremental_delta12
+09:28:35  traced   rep  3  baseline_no_output
+09:28:39  traced   rep  3  rolling_no_output
+09:28:40  traced   rep  3  baseline_export_at_end
+09:28:46  traced   rep  4  rolling_incremental_raw
+09:28:48  traced   rep  4  rolling_incremental_delta12
+09:29:00  traced   rep  4  baseline_no_output
+09:29:04  traced   rep  4  rolling_no_output
+09:29:05  traced   rep  4  baseline_export_at_end
+09:29:11  traced   rep  4  baseline_incremental_raw
+09:29:17  traced   rep  5  rolling_incremental_delta12
+09:29:29  traced   rep  5  baseline_no_output
+09:29:33  traced   rep  5  rolling_no_output
+09:29:34  traced   rep  5  baseline_export_at_end
+09:29:40  traced   rep  5  baseline_incremental_raw
+09:29:46  traced   rep  5  rolling_incremental_raw
+09:29:48  traced   rep  6  baseline_no_output
+09:29:52  traced   rep  6  rolling_no_output
+09:29:53  traced   rep  6  baseline_export_at_end
+09:29:59  traced   rep  6  baseline_incremental_raw
+09:30:05  traced   rep  6  rolling_incremental_raw
+09:30:08  traced   rep  6  rolling_incremental_delta12
+09:30:20  traced   rep  7  rolling_no_output
+09:30:20  traced   rep  7  baseline_export_at_end
+09:30:27  traced   rep  7  baseline_incremental_raw
+09:30:33  traced   rep  7  rolling_incremental_raw
+09:30:35  traced   rep  7  rolling_incremental_delta12
+09:30:47  traced   rep  7  baseline_no_output
+09:30:51  traced   rep  8  baseline_export_at_end
+09:30:57  traced   rep  8  baseline_incremental_raw
+09:31:04  traced   rep  8  rolling_incremental_raw
+09:31:06  traced   rep  8  rolling_incremental_delta12
+09:31:18  traced   rep  8  baseline_no_output
+09:31:22  traced   rep  8  rolling_no_output
+09:31:23  traced   rep  9  baseline_incremental_raw
+09:31:29  traced   rep  9  rolling_incremental_raw
+09:31:32  traced   rep  9  rolling_incremental_delta12
+09:31:44  traced   rep  9  baseline_no_output
+09:31:48  traced   rep  9  rolling_no_output
+09:31:48  traced   rep  9  baseline_export_at_end
+
+Experiment 5, equal historical output: 240 months, 10 repetitions
+started 2026-12-26 09:18:10, finished 2026-12-26 09:31:54
+Python 3.12.16, NumPy 2.5.5, macOS-26.7.5-x86_64-i386-64bit, 56 logical CPUs
+equal output across 4 output cases: YES (1 distinct digest(s), archived months [241])
+
+case                            end-to-end s  output s  RSS peak  traced peak  archive MiB  speedup traced ratio
+baseline_no_output                     3.345     0.000   2071.85       159.40         0.00     1.15         1.00
+rolling_no_output                      0.202     0.000     13.86         2.86         0.00    19.00        55.76
+baseline_export_at_end                 3.839     0.510   2072.87       159.40       122.44     1.00         1.00
+baseline_incremental_raw               3.999     0.554   2074.95       159.88       122.44     0.96         1.00
+rolling_incremental_raw                0.740     0.525     26.77         4.07       122.44     5.19        39.20
+rolling_incremental_delta12            7.636     7.421     41.69         6.34       103.08     0.50        25.15
+
+speedup and traced ratio: relative to baseline_export_at_end (same historical output); RSS peak: operating-system resident memory; traced peak: Python and NumPy allocations (tracemalloc)
+
+=== memory_traced/run_traced.py  Sat Dec 26 09:31:55 CET 2026
+history_strategies   12 months  rep 0  baseline
+history_strategies   12 months  rep 0  selective_history
+history_strategies   12 months  rep 0  rolling_history
+history_strategies   12 months  rep 1  selective_history
+history_strategies   12 months  rep 1  rolling_history
+history_strategies   12 months  rep 1  baseline
+history_strategies   12 months  rep 2  rolling_history
+history_strategies   12 months  rep 2  baseline
+history_strategies   12 months  rep 2  selective_history
+history_strategies   12 months  rep 3  baseline
+history_strategies   12 months  rep 3  selective_history
+history_strategies   12 months  rep 3  rolling_history
+history_strategies   12 months  rep 4  selective_history
+history_strategies   12 months  rep 4  rolling_history
+history_strategies   12 months  rep 4  baseline
+history_strategies   24 months  rep 0  baseline
+history_strategies   24 months  rep 0  selective_history
+history_strategies   24 months  rep 0  rolling_history
+history_strategies   24 months  rep 1  selective_history
+history_strategies   24 months  rep 1  rolling_history
+history_strategies   24 months  rep 1  baseline
+history_strategies   24 months  rep 2  rolling_history
+history_strategies   24 months  rep 2  baseline
+history_strategies   24 months  rep 2  selective_history
+history_strategies   24 months  rep 3  baseline
+history_strategies   24 months  rep 3  selective_history
+history_strategies   24 months  rep 3  rolling_history
+history_strategies   24 months  rep 4  selective_history
+history_strategies   24 months  rep 4  rolling_history
+history_strategies   24 months  rep 4  baseline
+history_strategies   60 months  rep 0  baseline
+history_strategies   60 months  rep 0  selective_history
+history_strategies   60 months  rep 0  rolling_history
+history_strategies   60 months  rep 1  selective_history
+history_strategies   60 months  rep 1  rolling_history
+history_strategies   60 months  rep 1  baseline
+history_strategies   60 months  rep 2  rolling_history
+history_strategies   60 months  rep 2  baseline
+history_strategies   60 months  rep 2  selective_history
+history_strategies   60 months  rep 3  baseline
+history_strategies   60 months  rep 3  selective_history
+history_strategies   60 months  rep 3  rolling_history
+history_strategies   60 months  rep 4  selective_history
+history_strategies   60 months  rep 4  rolling_history
+history_strategies   60 months  rep 4  baseline
+history_strategies  120 months  rep 0  baseline
+history_strategies  120 months  rep 0  selective_history
+history_strategies  120 months  rep 0  rolling_history
+history_strategies  120 months  rep 1  selective_history
+history_strategies  120 months  rep 1  rolling_history
+history_strategies  120 months  rep 1  baseline
+history_strategies  120 months  rep 2  rolling_history
+history_strategies  120 months  rep 2  baseline
+history_strategies  120 months  rep 2  selective_history
+history_strategies  120 months  rep 3  baseline
+history_strategies  120 months  rep 3  selective_history
+history_strategies  120 months  rep 3  rolling_history
+history_strategies  120 months  rep 4  selective_history
+history_strategies  120 months  rep 4  rolling_history
+history_strategies  120 months  rep 4  baseline
+history_strategies  240 months  rep 0  baseline
+history_strategies  240 months  rep 0  selective_history
+history_strategies  240 months  rep 0  rolling_history
+history_strategies  240 months  rep 1  selective_history
+history_strategies  240 months  rep 1  rolling_history
+history_strategies  240 months  rep 1  baseline
+history_strategies  240 months  rep 2  rolling_history
+history_strategies  240 months  rep 2  baseline
+history_strategies  240 months  rep 2  selective_history
+history_strategies  240 months  rep 3  baseline
+history_strategies  240 months  rep 3  selective_history
+history_strategies  240 months  rep 3  rolling_history
+history_strategies  240 months  rep 4  selective_history
+history_strategies  240 months  rep 4  rolling_history
+history_strategies  240 months  rep 4  baseline
+compact_representation  240 months  rep 0  rolling_history
+compact_representation  240 months  rep 0  compact_integer
+compact_representation  240 months  rep 0  mixed_precision
+compact_representation  240 months  rep 1  compact_integer
+compact_representation  240 months  rep 1  mixed_precision
+compact_representation  240 months  rep 1  rolling_history
+compact_representation  240 months  rep 2  mixed_precision
+compact_representation  240 months  rep 2  rolling_history
+compact_representation  240 months  rep 2  compact_integer
+compact_representation  240 months  rep 3  rolling_history
+compact_representation  240 months  rep 3  compact_integer
+compact_representation  240 months  rep 3  mixed_precision
+compact_representation  240 months  rep 4  compact_integer
+compact_representation  240 months  rep 4  mixed_precision
+compact_representation  240 months  rep 4  rolling_history
+Traced allocation peaks (tracemalloc), 5 repetitions
+
+history_strategies         12 months  baseline           peak      8.62 MiB [8.62, 8.62]  retained     6.60 MiB
+history_strategies         12 months  selective_history  peak      8.62 MiB [8.62, 8.62]  retained     6.60 MiB
+history_strategies         12 months  rolling_history    peak      2.85 MiB [2.85, 2.85]  retained     1.40 MiB
+history_strategies         24 months  baseline           peak     16.56 MiB [16.56, 16.56]  retained    12.68 MiB
+history_strategies         24 months  selective_history  peak     16.56 MiB [16.56, 16.56]  retained    12.68 MiB
+history_strategies         24 months  rolling_history    peak      2.85 MiB [2.85, 2.85]  retained     1.40 MiB
+history_strategies         60 months  baseline           peak     40.37 MiB [40.37, 40.37]  retained    30.95 MiB
+history_strategies         60 months  selective_history  peak     40.37 MiB [40.37, 40.37]  retained    30.95 MiB
+history_strategies         60 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+history_strategies        120 months  baseline           peak     80.05 MiB [80.05, 80.05]  retained    61.39 MiB
+history_strategies        120 months  selective_history  peak     80.05 MiB [80.05, 80.05]  retained    61.39 MiB
+history_strategies        120 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+history_strategies        240 months  baseline           peak    159.40 MiB [159.40, 159.40]  retained   122.27 MiB
+history_strategies        240 months  selective_history  peak    159.40 MiB [159.40, 159.40]  retained   122.27 MiB
+history_strategies        240 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+compact_representation    240 months  rolling_history    peak      2.86 MiB [2.86, 2.86]  retained     1.40 MiB
+compact_representation    240 months  compact_integer    peak      2.80 MiB [2.80, 2.80]  retained     1.40 MiB
+compact_representation    240 months  mixed_precision    peak      1.47 MiB [1.47, 1.47]  retained     0.70 MiB
+
+all experiments done: Sat Dec 26 09:33:08 CET 2026

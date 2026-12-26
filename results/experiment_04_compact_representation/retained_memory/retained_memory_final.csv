@@ -1,4 +1,4 @@
 implementation,month,array_count,total_bytes,static_arrays,static_bytes,permanent_initial_arrays,permanent_initial_bytes,working_history_arrays,working_history_bytes,saving_vs_rolling_percent,saving_vs_compact_integer_percent
 rolling_history,240,57,2132160,9,136160,11,532000,37,1464000,0.0,-2.7997820731019387
 compact_integer,240,57,2074090,9,78090,11,532000,37,1464000,2.7235291910550803,0.0
-mixed_precision,240,57,1096050,9,70050,11,270000,37,756000,48.5943831607384,47.155137915905286
+mixed_precision,240,57,1068050,9,70050,11,266000,37,732000,49.90760543298814,48.50512754991345
